@@ -1,0 +1,308 @@
+{
+  "date": "29 novembre 2026",
+  "accroche": "Gemini dessine une affiche modifiable, les restos raccrochent au nez des IA",
+  "image_couverture": "https://static.simonwillison.net/static/2026/kakapo-design-card.webp",
+  "items": [
+    {
+      "titre": "Gemini dessine une affiche… que tu peux retoucher",
+      "categorie": "IA",
+      "texte": "Simon Willison, un développeur et blogueur très suivi, a demandé à Gemini 4 Neon, le dernier modèle de Google, une affiche style années 70 sur le kakapo, un perroquet menacé. L'IA a cherché les vrais chiffres, puis a dessiné l'affiche en code (SVG) : chaque texte et chaque forme restent modifiables dans Illustrator. Il a fallu quelques allers-retours pour peaufiner.",
+      "lien": "https://simonwillison.net/2026/Nov/28/code-driven-ai-illustrations/",
+      "image": "https://static.simonwillison.net/static/2026/kakapo-design-card.webp",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "SVG",
+          "Gemini",
+          "Affiche"
+        ]
+      },
+      "ou": "Google AI Studio → Gemini 4 Neon",
+      "titre_tiktok": "Une affiche IA [[100 % modifiable]]",
+      "texte_tiktok": "Gemini 4 Neon dessine l'affiche en code (SVG) : chaque texte et chaque forme s'ouvrent ensuite dans Illustrator. Il faut quelques allers-retours pour peaufiner.",
+      "cadrage": "entier"
+    },
+    {
+      "titre": "Les grands restos raccrochent au nez des IA",
+      "categorie": "IA",
+      "texte": "Au Royaume-Uni, des restaurants reçoivent des appels et des réservations passés par des IA, depuis l'arrivée de Muse, l'assistant de Meta qui téléphone à ta place. Le patron du Bouchon Racine, élu meilleur restaurant du pays, a sermonné un robot au téléphone. D'autres reviennent au téléphone avec un humain, car les bots réservent sans toujours venir.",
+      "lien": "https://www.digitaltrends.com/computing/ai-agents-making-calls-on-your-behalf-are-convenient-for-restaurant-owners-theyre-raising-hell/",
+      "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/11/meta-muse-phone-call-featured.jpg?resize=1200%2C630&ssl=1",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Muse",
+          "Meta",
+          "Resto"
+        ]
+      },
+      "titre_tiktok": "Les restos [[détestent ton IA]]",
+      "texte_tiktok": "Au Royaume-Uni, des restaurants sont submergés d'appels passés par Muse, l'IA de Meta. Certains reviennent aux réservations par téléphone… avec un humain.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Tidal va effacer 27 millions de chansons IA",
+      "categorie": "IA",
+      "texte": "Le service de streaming musical Tidal refusera les morceaux entièrement générés par IA dès le 9 décembre et supprimera ceux déjà en ligne d'ici début 2027. Ils représentent 27 millions de titres, à 94 % créés avec Suno, et 96 % n'ont eu aucune écoute en trois mois. Les artistes qui se servent de l'IA comme simple outil pourront toujours publier.",
+      "lien": "https://www.journaldugeek.com/2026/11/28/tidal-va-virer-des-millions-de-morceaux-generes-par-ia/",
+      "image": "https://www.nme.com/wp-content/uploads/2026/06/tidal@2000x1270.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "27 M",
+        "legende": "de morceaux IA supprimés"
+      },
+      "titre_tiktok": "27 millions de chansons IA [[à la poubelle]]",
+      "texte_tiktok": "Tidal refuse la musique 100 % IA dès le 9 décembre et efface 27 millions de titres d'ici 2027. 96 % n'avaient eu aucune écoute en trois mois.",
+      "cadrage": "plein"
+    },
+    {
+      "titre": "Un robot humanoïde au prix d'une voiture",
+      "categorie": "IA",
+      "texte": "Le constructeur chinois Xpeng a montré la version de série d'IRON, son robot humanoïde de 1,70 m et 62 kg, couvert de plus de 1 500 capteurs tactiles. Il travaillera d'abord comme vendeur dans les boutiques de la marque, puis sera vendu au public au printemps 2027. Son prix serait proche de celui d'une voiture Xpeng, soit environ 16 000 à 42 000 €.",
+      "lien": "https://www.01net.com/actualites/xpeng-revendique-le-premier-robot-humanoide-sorti-a-pied-de-lusine-il-coutera-aussi-cher-quune-voiture.html",
+      "image": "https://www.01net.com/app/uploads/2026/11/Canva1920_1280-36-1600x900.jpeg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "1,70 m",
+        "legende": "pour 62 kg"
+      },
+      "titre_tiktok": "Un robot [[au prix d'une voiture]]",
+      "texte_tiktok": "IRON, le robot humanoïde de Xpeng, sera vendu au public au printemps 2027, pour un prix proche d'une voiture de la marque.",
+      "cadrage": "plein"
+    },
+    {
+      "titre": "Ton Mac reconnaît qui parle dans tes réunions",
+      "categorie": "IA",
+      "texte": "MacWhisper, une appli Mac qui transcrit tes enregistrements, passe en version 16. Elle retient désormais la voix des personnes que tu as déjà nommées et met leur nom toute seule dans les nouvelles transcriptions ; en cas de doute, elle te demande de confirmer. Tout se passe sur l'ordinateur, sans envoyer ta voix sur internet.",
+      "lien": "https://9to5mac.com/2026/11/27/macwhisper-now-remembers-speakers-voices-across-recordings/",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/macwhisper-identity.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "MacWhisper",
+          "Voix",
+          "Mac"
+        ]
+      },
+      "ou": "Mac App Store → MacWhisper",
+      "titre_tiktok": "Ton Mac [[reconnaît les voix]]",
+      "texte_tiktok": "MacWhisper retient la voix de tes collègues et met leur nom tout seul dans les transcriptions. Tout reste sur ton Mac.",
+      "cadrage": "entier"
+    },
+    {
+      "titre": "Agrandis tes images 4 fois, gratuitement",
+      "categorie": "IA",
+      "texte": "Kandinsky Lab a publié ImageSR 2.0, une IA gratuite et ouverte qui agrandit une image 2 ou 4 fois en recréant les détails. Un curseur « créativité » de 0 à 8 règle à quel point elle invente. Une démo se teste dans le navigateur ; la version vidéo existe aussi pour ComfyUI, un logiciel de création par IA, mais il faut une grosse carte graphique.",
+      "lien": "https://huggingface.co/kandinskylab/Kandinsky-ImageSR-2.0",
+      "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/main/news/2026-11-29/kandinsky.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "×4",
+        "legende": "gratuit"
+      },
+      "ou": "huggingface.co/spaces/kandinskylab/Kandinsky-ImageSR-2.0-Demo",
+      "titre_tiktok": "Tes images [[4 fois plus grandes]]",
+      "texte_tiktok": "Kandinsky ImageSR 2.0 agrandit tes images 4 fois en recréant les détails. Gratuit, avec une démo à tester dans le navigateur.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "OpenAI attaque Apple en justice",
+      "categorie": "IA",
+      "texte": "Attaqué cet été par Apple pour vol de secrets industriels, OpenAI, le créateur de ChatGPT, contre-attaque. Il accuse Apple de faire pression sur les fournisseurs qui fabriquent ses futurs appareils et de lui voler, lui aussi, des secrets. Apple parle d'une manœuvre pour détourner l'attention. Le premier procès est prévu en juillet 2027.",
+      "lien": "https://9to5mac.com/2026/11/27/openai-countersues-apple-alleging-trade-secret-theft-and-supplier-threats/",
+      "image": false,
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "OpenAI",
+          "Apple",
+          "Procès"
+        ]
+      },
+      "titre_tiktok": "OpenAI et Apple [[en guerre]]",
+      "texte_tiktok": "OpenAI accuse Apple de menacer les usines qui fabriquent ses futurs appareils. Apple dénonce une diversion. Procès prévu en juillet 2027.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Ton Samsung tombe… et te montre une pub",
+      "categorie": "TECH",
+      "texte": "Des testeurs de la future mise à jour One UI 9.5 de Samsung ont découvert une drôle de fonction : quand le téléphone détecte une chute, il peut afficher une notification qui vante Samsung Care+, l'assurance casse de la marque. La fonction est repérée en version d'essai et ne sera peut-être pas gardée telle quelle.",
+      "lien": "https://www.clubic.com/actualite-641617-one-ui-9-5-cette-fonction-de-samsung-affiche-des-pubs-apres-une-simple-chute-du-telephone.html",
+      "image": "https://pic.clubic.com/v1/images/2481859/raw",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Samsung",
+          "Chute",
+          "Pub"
+        ]
+      },
+      "titre_tiktok": "Ton téléphone tombe, [[une pub s'affiche]]",
+      "texte_tiktok": "Dans la version d'essai de One UI 9.5, un Galaxy qui tombe peut t'afficher une pub pour l'assurance casse de Samsung. Ce n'est pas encore définitif.",
+      "cadrage": "plein",
+      "meme": "sticker:stonks"
+    },
+    {
+      "titre": "Google Docs compare tes fichiers Word",
+      "categorie": "TECH",
+      "texte": "Google Docs sait maintenant comparer deux versions d'un document, même si l'une est un fichier Word, sans le convertir. Il suffit de déposer le .docx dans Drive, puis d'ouvrir l'outil « Comparer les documents » : les différences s'affichent. Pratique pour un contrat ou un devis ; c'est activé pour tout le monde, et Google prépare la même chose pour PowerPoint.",
+      "lien": "https://9to5google.com/2026/11/27/google-docs-microsoft-word-compare-documents/",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/05/google-docs-3.jpg?quality=82&strip=all&resize=1200,628",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Docs",
+          "Word",
+          "Comparer"
+        ]
+      },
+      "ou": "Google Docs → Outils → Comparer les documents",
+      "titre_tiktok": "Docs compare [[tes fichiers Word]]",
+      "texte_tiktok": "Google Docs compare deux versions d'un document, même un fichier Word, sans conversion. Outils → Comparer les documents.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Le nouveau look de Shrek 5 fait hurler les fans",
+      "categorie": "UI/UX",
+      "texte": "Un nouveau teaser de Shrek 5 montre toute la bande, de Fiona à l'Âne en passant par les Trois Petits Cochons, avec un style d'animation plus moderne. Les fans détestent : formes plus rondes, couleurs plus vives, textures différentes. Beaucoup trouvent que ça ressemble à « une pub pour un jeu mobile de contrefaçon ». Le Dragon et le Grand Méchant Loup sont les plus critiqués.",
+      "lien": "https://www.theverge.com/entertainment/1045450/people-are-pissed-about-shrek-5s-new-look",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/Swiz1XyfhcI-HD.jpg?quality=90&strip=all&w=1200",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Shrek 5",
+          "Animation"
+        ]
+      },
+      "titre_tiktok": "Shrek 5 : les fans [[crient au massacre]]",
+      "texte_tiktok": "Le nouveau teaser de Shrek 5 montre des personnages plus ronds et plus colorés. Les fans comparent le style à une pub de jeu mobile.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "YouTube refait son accueil, et ça passe mal",
+      "categorie": "UI/UX",
+      "texte": "Sur téléphone, la page d'accueil de YouTube change : miniatures bord à bord, plus de Shorts (une rangée toutes les trois ou quatre vidéos) et des boutons J'aime, Commenter et Enregistrer directement sous les vidéos, sans les ouvrir. Beaucoup d'utilisateurs trouvent l'écran trop chargé : on ne distingue plus bien vidéos, Shorts et posts.",
+      "lien": "https://www.androidauthority.com/youtube-home-feed-redesign-shorts-engagement-buttons-3740986/",
+      "image": "https://www.androidauthority.com/wp-content/uploads/2026/11/YouTube-new-home-feed-hero.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "YouTube",
+          "Accueil",
+          "Shorts"
+        ]
+      },
+      "titre_tiktok": "YouTube [[change son accueil]]",
+      "texte_tiktok": "Miniatures bord à bord, plus de Shorts, boutons J'aime sans ouvrir la vidéo : le nouvel accueil de YouTube est jugé trop chargé.",
+      "cadrage": "entier"
+    },
+    {
+      "titre": "Un trophée troué pour les Brit Awards",
+      "categorie": "UI/UX",
+      "texte": "L'artiste britannique Rachel Whiteread a dessiné le trophée des Brit Awards 2027, les grands prix de la musique au Royaume-Uni. Sa Britannia, une guerrière casquée, est une statuette argentée minimaliste couverte de trous pour montrer l'intérieur, « comme un artiste le fait avec sa musique ». Elle l'a peinte à la main ; la cérémonie aura lieu en février.",
+      "lien": "https://www.dezeen.com/2026/11/27/rachel-whiteread-2027-brit-award-trophy/",
+      "image": "https://static-2026.dezeen.com/uploads/2026/11/brit-award-2026-rachel-whiteread-news-sq.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Brit",
+          "Trophée"
+        ]
+      },
+      "titre_tiktok": "Un trophée [[plein de trous]]",
+      "texte_tiktok": "Rachel Whiteread a imaginé le trophée des Brit Awards 2027 : une statuette argentée percée de trous pour montrer son intérieur.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Un site web empilé comme des galets",
+      "categorie": "UI/UX",
+      "texte": "Le designer Maximilian Kiepe a créé le site de la musicienne Lonalih : ses liens et ses dates de concert sont des galets bleu cobalt empilés en équilibre sur un fond aquarelle. Au survol de la souris, les pierres se penchent ou se posent à plat, et le texte se déforme avec elles. Une idée simple pour transformer une banale page de liens en petite sculpture.",
+      "lien": "https://abduzeedo.com/lonalih-cairn-stacked-web-design-maximilian-kiepe/",
+      "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_lonalih-hover-states.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Web",
+          "Galets",
+          "SVG"
+        ]
+      },
+      "ou": "lonalih.com",
+      "titre_tiktok": "Un site [[en équilibre]]",
+      "texte_tiktok": "Sur le site de la musicienne Lonalih, les liens sont des galets empilés qui bougent au survol. À voir sur lonalih.com.",
+      "cadrage": "entier"
+    },
+    {
+      "titre": "Des sites qui bougent quand tu scrolles",
+      "categorie": "COMMU",
+      "texte": "Ce skill gratuit pour Claude fabrique des pages web qui s'animent au défilement : caméra qui avance, décors en couches, tracés qui se dessinent seuls. Il part du code complet de neuf vrais sites du studio Scrolltide, les adapte à tes textes et couleurs, puis vérifie le rendu sur ordinateur et téléphone. Il a 153 étoiles sur GitHub, une semaine après sa sortie.",
+      "lien": "https://github.com/scrolltide/ai-studio-skill",
+      "image": "https://raw.githubusercontent.com/scrolltide/ai-studio-skill/HEAD/docs/free-shelf.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "153 ★",
+        "legende": "sur GitHub"
+      },
+      "ou": "github.com/scrolltide/ai-studio-skill",
+      "titre_tiktok": "Des sites qui [[bougent au scroll]]",
+      "texte_tiktok": "Ce skill gratuit pour Claude crée des pages animées au défilement à partir de neuf vrais sites. 153 étoiles sur GitHub.",
+      "cadrage": "entier"
+    },
+    {
+      "titre": "Ton IA monte des vidéos 3D « comment ça marche »",
+      "categorie": "COMMU",
+      "texte": "Trois skills pour Claude fabriquent de courtes vidéos verticales qui expliquent une machine : moteur, fosse septique, piscine. La vue en coupe 3D est construite dans Blender par le code, la voix est générée par IA et les sous-titres suivent chaque mot. Il faut un compte payant Higgsfield, un service de création par IA, branché à Claude. 104 étoiles sur GitHub.",
+      "lien": "https://github.com/davidalfasunarna/3d-engineering-video-claude-skills",
+      "image": "https://raw.githubusercontent.com/davidalfasunarna/3d-engineering-video-claude-skills/HEAD/examples/video03-crv-engine-id/preview/contact_sheet_1.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "104 ★",
+        "legende": "sur GitHub"
+      },
+      "ou": "github.com/davidalfasunarna/3d-engineering-video-claude-skills",
+      "titre_tiktok": "Des vidéos 3D [[qui expliquent tout]]",
+      "texte_tiktok": "Ces skills pour Claude créent des vidéos verticales en 3D qui expliquent une machine, voix et sous-titres compris. Compte Higgsfield payant requis.",
+      "cadrage": "entier"
+    },
+    {
+      "titre": "Des images Nano Banana sans exploser ton budget",
+      "categorie": "COMMU",
+      "texte": "Ce skill gratuit relie Claude Code, Codex ou Cursor à Nano Banana, le générateur d'images de Google. Tu demandes « une image d'accueil pour mon site, en 16:9 » : il écrit le prompt, annonce le prix avant de lancer, puis vérifie le résultat. Il recadre, détoure et suit tes dépenses. Il faut une clé Gemini payante : les modèles d'images n'ont pas d'offre gratuite.",
+      "lien": "https://github.com/jakubcurik/nano-banana",
+      "image": "https://raw.githubusercontent.com/jakubcurik/nano-banana/HEAD/assets/gallery/graphic-poster.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Nano Banana",
+          "Skill"
+        ]
+      },
+      "ou": "github.com/jakubcurik/nano-banana",
+      "titre_tiktok": "Nano Banana [[sans mauvaise surprise]]",
+      "texte_tiktok": "Ce skill gratuit fait générer tes images par Nano Banana depuis Claude Code et annonce le prix avant chaque image. Clé Gemini payante requise.",
+      "cadrage": "entier"
+    }
+  ],
+  "tiktok": [
+    1,
+    10,
+    14,
+    8,
+    4,
+    6,
+    2
+  ],
+  "couverture_tiktok": "Pourquoi les grands restos [[détestent ton IA]] ?",
+  "teaser": 2,
+  "tiktok_aprem": [
+    11,
+    5,
+    15,
+    13,
+    9,
+    16,
+    3
+  ],
+  "couverture_tiktok_aprem": "27 millions de chansons [[vont disparaître]] ?",
+  "teaser_aprem": 3
+}
