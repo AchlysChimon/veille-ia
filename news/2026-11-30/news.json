@@ -1,0 +1,302 @@
+{
+  "date": "30 novembre 2026",
+  "accroche": "Claude crée tes applis, une Jeep sauvée par l'IA et une télé qui fait de toi une star",
+  "image_couverture": "https://www.01net.com/app/uploads/2026/11/jeep-cherokee-1600x900.jpg",
+  "items": [
+    {
+      "titre": "Claude transforme tes créations en vraies applis",
+      "categorie": "IA",
+      "texte": "Tu as fait fabriquer un petit outil par Claude, l'assistant IA d'Anthropic ? Avec la nouvelle option « Install as app » du menu de partage, il devient une vraie appli Mac ou Windows, avec son icône et sa fenêtre, sans toucher au code. C'est en bêta pour tous ; seul bémol, il faut rester connecté à Internet et à son compte Claude.",
+      "lien": "https://www.journaldugeek.com/2026/11/29/claude-vous-laisse-creer-vos-propres-applications-pour-mac-et-windows/",
+      "image": "https://www.journaldugeek.com/app/uploads/2026/11/ckaude-app-1600x900.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Mac",
+          "Windows",
+          "Claude"
+        ]
+      },
+      "ou": "Claude → ton artefact → Partager → Install as app",
+      "titre_tiktok": "Claude fabrique [[tes propres applis]]",
+      "texte_tiktok": "Un outil créé dans Claude s'installe maintenant comme une vraie appli Mac ou Windows, avec son icône. En bêta ; il faut rester connecté.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Il sauve sa vieille Jeep grâce à l'IA",
+      "categorie": "IA",
+      "texte": "Recalé au contrôle antipollution, le YouTubeur américain Muhammad Zulali a demandé à Claude comment dialoguer avec l'ordinateur de bord de sa Jeep Cherokee de 1994. Avec une petite carte Arduino, il a découvert que le moteur manquait de 22 % de carburant, puis l'a reprogrammé avec Codex, l'agent d'OpenAI. Contre-visite réussie !",
+      "lien": "https://www.01net.com/actualites/recale-controle-technique-utilise-ia-pour-pirater-vieille-jeep-1994-passe-contre-visite-haut-la-main.html",
+      "image": "https://www.01net.com/app/uploads/2026/11/jeep-cherokee-1600x900.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "1994",
+        "legende": "l'année de la Jeep"
+      },
+      "titre_tiktok": "Il répare [[sa vieille Jeep]] avec l'IA",
+      "texte_tiktok": "Recalé au contrôle antipollution, un YouTubeur a fait parler l'ordinateur de sa Jeep de 1994 avec Claude, puis l'a reprogrammé avec Codex. Test réussi !"
+    },
+    {
+      "titre": "Deux amateurs traquent des planètes avec l'IA",
+      "categorie": "IA",
+      "texte": "Deux astronomes amateurs ont fouillé de vieilles données des télescopes de la NASA avec Codex et Astra, des IA d'OpenAI. L'un a passé au crible environ 100 000 étoiles et repéré deux signaux, retrouvés aussi par un chercheur de l'institut SETI. Reste à prouver que ce sont bien des planètes, ce qui peut prendre des mois, voire des années.",
+      "lien": "https://the-decoder.com/amateur-astronomers-use-openai-codex-to-spot-possible-new-exoplanets-in-old-nasa-data/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/11/openai-astra-exoplanets-05-tess-kepler-map.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "100 000",
+        "legende": "étoiles passées au crible"
+      },
+      "titre_tiktok": "L'IA traque [[des planètes cachées]]",
+      "texte_tiktok": "Deux amateurs ont fouillé les vieilles données de la NASA avec les IA d'OpenAI et repéré deux signaux prometteurs. Reste à prouver que ce sont des planètes.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Google imagine une série dont tu es le héros",
+      "categorie": "IA",
+      "texte": "Dans un brevet publié le 19 novembre, Google décrit « My Channel » : une chaîne télé qui fabrique avec l'IA des épisodes autour de toi, avec ton avatar, une copie de ta voix… et des pubs glissées dans l'histoire. Ce n'est qu'un projet : l'examinateur américain l'aurait rejeté, et Google n'a rien commenté.",
+      "lien": "https://www.01net.com/actualites/google-voulait-faire-de-vous-la-star-de-series-generees-par-ia-et-cest-encore-plus-dystopique-que-ca-en-a-lair.html",
+      "image": "https://www.01net.com/app/uploads/2025/11/google-tv-telecommande-2-1201x900.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "My Channel",
+          "Avatar",
+          "Pubs"
+        ]
+      },
+      "titre_tiktok": "Ta télé fait de toi [[une star de série]]",
+      "texte_tiktok": "Un brevet de Google imagine une chaîne télé IA avec ton avatar, ta voix… et des pubs dans l'histoire. Simple projet pour l'instant, peut-être déjà rejeté.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Banni de Google… par erreur",
+      "categorie": "IA",
+      "texte": "Noah, un développeur qui code avec Antigravity, l'outil IA de Google, a vu tout son compte suspendu : Gmail, Photos, Drive… Son message est devenu viral et beaucoup ont accusé l'IA. Google a rétabli le compte et parle d'« une erreur de notre part » : une fausse alerte antifraude, sans lien avec l'IA. Il promet d'élargir le déblocage par SMS.",
+      "lien": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3345387_cetait-une-erreur-de-notre-part-utiliser-gemini-ou-antigravity-lui-a-coute-to",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/11/image-302.png?resize=1600,900&key=f9113ac7",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Gmail",
+          "Photos",
+          "Drive"
+        ]
+      },
+      "titre_tiktok": "Banni de Google [[par erreur]]",
+      "texte_tiktok": "Un développeur a perdu Gmail, Photos et Drive d'un coup. Google a rétabli son compte et parle d'une fausse alerte antifraude, sans lien avec l'IA.",
+      "cadrage": "carte",
+      "meme": "sticker:surprised pikachu"
+    },
+    {
+      "titre": "Samsung donne des doigts pliants à son robot",
+      "categorie": "IA",
+      "texte": "Selon la presse coréenne, Samsung présentera son premier robot humanoïde au CES de Las Vegas, du 6 au 9 janvier. Son atout : des doigts articulés grâce aux charnières de ses téléphones pliants Galaxy Z Fold, pour manipuler des pièces avec finesse. Il est d'abord pensé pour ses propres usines, et Samsung n'a encore rien confirmé.",
+      "lien": "https://www.frandroid.com/events/ces/3345375_samsung-prepare-son-premier-robot-humanoide-pour-le-ces-2027-avec-une-arme-secrete-inspiree-des-galaxy-z-",
+      "image": "https://pic.clubic.com/v1/images/2445055/raw",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Robot",
+          "CES",
+          "Fold"
+        ]
+      },
+      "titre_tiktok": "Samsung prépare [[son robot humanoïde]]",
+      "texte_tiktok": "Il serait présenté au CES en janvier, avec des doigts inspirés des charnières des Galaxy Z Fold. D'abord pour les usines ; Samsung n'a rien confirmé."
+    },
+    {
+      "titre": "Ton Samsung se personnalisera en lui parlant",
+      "categorie": "IA",
+      "texte": "Good Lock est l'appli de Samsung pour personnaliser son téléphone dans les moindres détails. Du code repéré dans One UI 9.5 montre qu'on pourra bientôt lui demander un panneau de réglages façon cerisiers en fleurs ou l'horloge à droite, et une IA s'en chargera. C'est encore en développement, sans date de sortie.",
+      "lien": "https://www.androidauthority.com/samsung-good-lock-ai-quick-panel-3741104/",
+      "image": "https://www.androidauthority.com/wp-content/uploads/2026/10/Samsung-phone-showing-Quick-settings-panel-in-One-UI-9-scaled.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Good Lock",
+          "Thèmes",
+          "IA"
+        ]
+      },
+      "ou": "Galaxy Store → Good Lock (fonction IA à venir)",
+      "titre_tiktok": "Décore ton Samsung [[en lui parlant]]",
+      "texte_tiktok": "Du code caché montre que Good Lock pourra changer thème et horloge sur simple demande : « fais-moi un look océan ». Encore en test, aucune date."
+    },
+    {
+      "titre": "Huawei met l'IA au milieu de l'écran",
+      "categorie": "IA",
+      "texte": "Avec HarmonyOS 7, Huawei remplace une appli du dock, la barre du bas de l'écran d'accueil, par un anneau bleu lumineux qui réveille Xiaoyi, son assistant IA. Il peut enchaîner des actions dans tes applis à ta place. Le déploiement continue jusqu'en décembre, mais seulement en Chine pour l'instant.",
+      "lien": "https://www.frandroid.com/os/harmonyos/3344781_la-ou-apple-et-google-cachent-encore-lia-derriere-un-bouton-huawei-lui-offre-la-meilleure-place-de-lecr",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/11/image-296.png?resize=1600,900&key=10477199",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Dock",
+          "Xiaoyi",
+          "IA"
+        ]
+      },
+      "titre_tiktok": "L'IA prend [[la place d'honneur]]",
+      "texte_tiktok": "Sur les Huawei, un anneau bleu au milieu du dock lance l'assistant IA, qui agit dans tes applis. Pour l'instant, seulement en Chine.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "WhatsApp va vendre des forfaits de voyage",
+      "categorie": "TECH",
+      "texte": "WhatsApp a annoncé qu'on pourra bientôt acheter une eSIM de voyage, une carte SIM virtuelle pour avoir Internet à l'étranger, sans quitter l'appli. Tout se fera dans les réglages, rubrique « Travel eSIM », en moins d'une minute selon le site WABetaInfo. La fonction n'est pas encore ouverte, et aucune date précise n'est donnée.",
+      "lien": "https://www.frandroid.com/marques/meta/3345379_whatsapp-veut-remplacer-vos-cartes-sim-de-voyage-lachat-desim-arrive-dans-lapplication",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/09/whatsapp-ios27.jpg?quality=82&strip=all&resize=1200,628",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "eSIM",
+          "Voyage",
+          "WhatsApp"
+        ]
+      },
+      "ou": "WhatsApp → Réglages → Travel eSIM (bientôt)",
+      "titre_tiktok": "WhatsApp devient [[ton forfait de voyage]]",
+      "texte_tiktok": "Bientôt, tu pourras acheter une eSIM de voyage directement dans WhatsApp, en moins d'une minute. Pas encore disponible, pas de date précise.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Au musée, des panneaux pour ne plus se perdre",
+      "categorie": "UI/UX",
+      "texte": "Le Natural History Museum de Londres, l'attraction la plus visitée du Royaume-Uni, a une nouvelle signalétique signée par le studio DNCO. Comme le métro londonien, le musée est découpé en cinq zones aux couleurs franches, avec une carte et des panneaux cohérents. Le secret : ne montrer que l'info utile, au bon moment.",
+      "lien": "https://www.creativeboom.com/inspiration/why-the-natural-history-museums-new-wayfinding-is-signage-for-the-ages/",
+      "image": "https://media.creativeboom.com/c2e311a7-114b-4d3b-8677-0dc5d3a1e3e2/conversions/ee388764cee839f38445259008ee7c24b2f39edd-medium.webp",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "5",
+        "legende": "zones de couleur"
+      },
+      "titre_tiktok": "Ne plus [[se perdre au musée]]",
+      "texte_tiktok": "Le musée d'histoire naturelle de Londres est découpé en 5 zones de couleur, comme un plan de métro. Une leçon de signalétique simple et claire."
+    },
+    {
+      "titre": "Une police d'écriture faite de flammes",
+      "categorie": "UI/UX",
+      "texte": "Firaxis, le studio du jeu vidéo Civilization, change d'identité avec l'agence Pentagram. Au programme : une étincelle à quatre branches pensée pour rester lisible en minuscule icône Discord, un orange unique, et FireSwirl, une police variable qui transforme les mots en flammes, sans que deux lignes se ressemblent.",
+      "lien": "https://abduzeedo.com/firaxis-games-brand-identity-inside-pentagrams-new-system/",
+      "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_1600_72.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Firaxis",
+          "Pentagram",
+          "Feu"
+        ]
+      },
+      "titre_tiktok": "Une police [[en feu]]",
+      "texte_tiktok": "Pentagram a refait l'identité de Firaxis, le studio de Civilization, avec FireSwirl : une police variable qui transforme les mots en flammes.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Visa garde son logo, mais change tout autour",
+      "categorie": "UI/UX",
+      "texte": "Première refonte de Visa depuis 2021, signée par l'agence Base Design. Les quatre lettres bleues et jaunes ne bougent pas ; le nouveau, c'est un « V » seul pour les icônes d'appli et les cartes, une barre qui s'étire sur les affiches, et Visa Sans, une police maison inclinée de 12 degrés, comme le logo.",
+      "lien": "https://abduzeedo.com/visa-brand-identity-masterclass-restraint",
+      "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_1600_75.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Visa",
+          "V",
+          "Visa Sans"
+        ]
+      },
+      "titre_tiktok": "Visa refait [[son identité]]",
+      "texte_tiktok": "Le logo ne bouge pas, mais Visa gagne un « V » seul pour les petites icônes et sa propre police, Visa Sans. Une refonte toute en sobriété.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Un croquis devient une maison 3D",
+      "categorie": "COMMU",
+      "texte": "Blueprint est un skill, un mode d'emploi à installer, pour Claude Code, l'assistant de code d'Anthropic. Donne-lui un croquis, un plan ou trois images d'inspiration : il construit la maison pièce par pièce dans Blender, le logiciel 3D gratuit, puis filme le chantier sur ton dessin. Déjà 221 étoiles sur GitHub en une semaine.",
+      "lien": "https://github.com/Nyxera0x/blueprint",
+      "image": "https://raw.githubusercontent.com/Nyxera0x/blueprint/main/docs/hero.gif",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "221 ★",
+        "legende": "sur GitHub"
+      },
+      "ou": "github.com/Nyxera0x/blueprint",
+      "titre_tiktok": "Ton croquis devient [[une maison 3D]]",
+      "texte_tiktok": "Ce skill pour Claude Code lit ton dessin ou ton plan, construit la maison pièce par pièce dans Blender, puis filme le chantier.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Un skill contre les sites au « look IA »",
+      "categorie": "COMMU",
+      "texte": "Laissées seules, les IA qui codent des sites font souvent la même chose : dégradé violet-rose, halos flous, trois cartes identiques… /unprompted leur donne des règles de direction artistique, six styles de base et un outil qui repère ces clichés. Il s'installe dans Claude Code, Codex ou Cursor et compte 459 étoiles sur GitHub.",
+      "lien": "https://github.com/mocasus/unprompted",
+      "image": "https://raw.githubusercontent.com/mocasus/unprompted/main/assets/compare/ui/with-all.png",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "459 ★",
+        "legende": "sur GitHub"
+      },
+      "ou": "github.com/mocasus/unprompted",
+      "titre_tiktok": "Fini [[le look IA]] sur ton site",
+      "texte_tiktok": "Le skill /unprompted donne aux IA qui codent des règles de direction artistique et chasse les clichés. Adieu le dégradé violet-rose !",
+      "cadrage": "entier"
+    },
+    {
+      "titre": "Attention aux faux plugins pour Claude Code",
+      "categorie": "COMMU",
+      "texte": "Un pirate a publié des copies « améliorées » de plugins populaires pour Claude Code, comme ponytail, avec un programme caché qui vole les mots de passe sur Windows. La société de sécurité AIR a recensé 487 dépôts GitHub contaminés ; 413 copies sont encore en ligne. Le bon réflexe : installer seulement depuis le dépôt de l'auteur original.",
+      "lien": "https://www.clubic.com/actualite-641776-de-faux-plugins-pour-claude-code-volent-des-mots-de-passe.html",
+      "image": "https://pic.clubic.com/v1/images/2482150/raw",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "487",
+        "legende": "dépôts piégés"
+      },
+      "ou": "Installe seulement depuis le dépôt de l'auteur original",
+      "titre_tiktok": "Des plugins IA [[volent tes mots de passe]]",
+      "texte_tiktok": "De fausses copies de plugins populaires pour Claude Code cachent un voleur de mots de passe. 487 dépôts GitHub touchés : vérifie toujours l'auteur.",
+      "meme": "sticker:this is fine"
+    },
+    {
+      "titre": "Avec Claude, il trouve une possible planète naine",
+      "categorie": "COMMU",
+      "texte": "Joshua Wolk raconte comment, avec Claude, il a repéré un objet d'environ 590 km dans les données de l'observatoire Rubin, au Chili, puis l'a retrouvé dans 13 vieilles images prises de 2013 à 2019. Deux fois plus loin que Pluton, il pourrait être une planète naine. Son récit fait parler sur Hacker News, le forum des développeurs ; reste à le confirmer.",
+      "lien": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "image": "https://www.joshuawolk.com/writing/claude-and-i-found-a-dwarf-planet-candidate",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "590 km",
+        "legende": "de diamètre estimé"
+      },
+      "ou": "joshuawolk.com · lien dans la description",
+      "titre_tiktok": "Une possible [[planète naine]] trouvée avec Claude",
+      "texte_tiktok": "Avec Claude, un passionné a repéré un objet d'environ 590 km, deux fois plus loin que Pluton, caché dans des images depuis des années. À confirmer.",
+      "cadrage": "carte"
+    }
+  ],
+  "tiktok": [
+    4,
+    11,
+    2,
+    13,
+    6,
+    15,
+    1,
+    8
+  ],
+  "couverture_tiktok": "Et si ta télé faisait de toi [[le héros d'une série]] ?",
+  "teaser": 4,
+  "tiktok_aprem": [
+    3,
+    10,
+    7,
+    14,
+    16,
+    12,
+    9,
+    5
+  ],
+  "couverture_tiktok_aprem": "Pourquoi ce développeur a [[perdu tout son compte Google]] ?",
+  "teaser_aprem": 5
+}
