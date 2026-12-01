@@ -1,0 +1,293 @@
+{
+  "date": "1er décembre 2026",
+  "accroche": "ChatGPT démasque un artiste de 1808, un chien robot dans les Alpes et Google qui fait marche arrière",
+  "image_couverture": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/Untitled-Design-6-3.jpg",
+  "items": [
+    {
+      "titre": "ChatGPT résout un mystère vieux de 200 ans",
+      "categorie": "IA",
+      "texte": "Un historien canadien a confié à ChatGPT 6.2 Astra, une version en avant-première, un carnet de croquis anonyme de 1808 sur les Grands Lacs. En 20 minutes, l'IA a trouvé l'auteur probable, le vicomte de Chabot, grâce à une note de bas de page dans une thèse de 2014. L'historien a vérifié : le journal du vicomte décrit bien l'un des dessins.",
+      "lien": "https://techcrunch.com/2026/11/30/openais-latest-model-cracked-a-historical-mystery-thats-a-warning-for-the-future/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/11/deChabot.jpg?resize=1200,780",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "20 min",
+        "legende": "pour trouver l'artiste"
+      },
+      "titre_tiktok": "ChatGPT démasque [[un artiste oublié]]",
+      "texte_tiktok": "Un carnet de dessins de 1808 n'avait pas d'auteur connu. En 20 minutes, ChatGPT a trouvé un vicomte français, ce que l'historien a ensuite confirmé.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Un chien robot fait 10 km de rando dans les Alpes",
+      "categorie": "IA",
+      "texte": "ANYmal D, un robot à quatre pattes de l'école polytechnique ETH Zurich, a parcouru 10,1 km de sentiers de montagne en Suisse. Son IA, mise au point avec des chercheurs d'Apple, regarde le terrain, choisit le chemin le plus sûr et avance seule 96,7 % du temps. Des humains ont encore dû l'aider face à certains obstacles.",
+      "lien": "https://interestingengineering.com/ai-robotics/robot-dog-navigate-the-swiss-alps",
+      "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/11/Untitled-Design-6-3.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "10,1 km",
+        "legende": "dans les Alpes"
+      },
+      "titre_tiktok": "Un chien robot [[part en rando]]",
+      "texte_tiktok": "Ce robot suisse a marché 10 km dans les Alpes en choisissant seul son chemin, 96,7 % du temps. Il a encore eu besoin d'un coup de main sur quelques obstacles.",
+      "cadrage": "plein"
+    },
+    {
+      "titre": "Google te laisse refuser d'entraîner son IA",
+      "categorie": "IA",
+      "texte": "Jusqu'ici, pour empêcher Google d'utiliser tes recherches, Maps ou Shopping pour entraîner son IA, il fallait couper tout ton historique. Après les critiques d'associations de consommateurs, Google fait marche arrière : un nouveau réglage permet de garder l'historique tout en refusant l'entraînement. Il arrive dans le monde entier au cours des prochains mois.",
+      "lien": "https://blog.google/products-and-platforms/products/search/search-services-history-controls/",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Search_Control_social.max-1440x810.png",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Recherche",
+          "Maps",
+          "Shopping"
+        ]
+      },
+      "ou": "Ton compte Google → réglages de l'historique de recherche",
+      "titre_tiktok": "Dis non à [[l'IA de Google]]",
+      "texte_tiktok": "Un nouveau réglage permet de garder ton historique de recherche sans qu'il serve à entraîner l'IA de Google. Il arrive partout dans les prochains mois.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Amazon lance son Word et son PowerPoint dopés à l'IA",
+      "categorie": "IA",
+      "texte": "Amazon dévoile Quick Docs, Quick Sheets et Quick Slides, trois applis bureautiques pensées pour travailler avec des agents IA, des assistants qui agissent seuls. On leur confie une retouche, et leurs changements s'affichent en suivi de modifications, à accepter ou refuser. Docs arrive en avant-première en décembre, Sheets et Slides en janvier, dans l'offre pro AWS Quick.",
+      "lien": "https://www.frandroid.com/marques/amazon/3346731_aws-quick-amazon-lance-docs-sheets-et-slides-une-suite-bureautique-pensee-pour-lia-et-concue-avec-lia",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/11/amazon-aws-quick-suite.jpg?resize=1600,900&key=ff8ad6a1",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Docs",
+          "Sheets",
+          "Slides"
+        ]
+      },
+      "ou": "AWS Quick (offre pour les entreprises)",
+      "titre_tiktok": "Amazon attaque [[Word et PowerPoint]]",
+      "texte_tiktok": "Quick Docs, Sheets et Slides : des applis bureautiques où des agents IA retouchent tes fichiers avec toi. Docs arrive en test en décembre, pour les entreprises.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Des écouteurs qui résument tes réunions",
+      "categorie": "IA",
+      "texte": "Nothing, la marque des téléphones transparents, prépare Ear (note) : des écouteurs dont le boîtier sert aussi d'enregistreur, avec un micro qui capte jusqu'à 5 mètres environ. L'appli Essential qui va avec transcrit, reconnaît qui parle, résume et crée des tâches. Sortie le 8 décembre, sur Android, iPhone et ordinateur ; le prix n'est pas encore connu.",
+      "lien": "https://9to5google.com/2026/11/30/nothing-essential-app/",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/nothing-essential-app-ear-note-copy.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Ear (note)",
+          "Essential"
+        ]
+      },
+      "ou": "Appli Nothing Essential, dès le 8 décembre",
+      "titre_tiktok": "Tes écouteurs [[prennent des notes]]",
+      "texte_tiktok": "Les Ear (note) de Nothing enregistrent tes réunions et l'appli Essential les résume, avec qui a dit quoi. Sortie le 8 décembre, prix encore inconnu.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Anthropic freine exprès sa prochaine IA",
+      "categorie": "IA",
+      "texte": "Anthropic, l'entreprise qui crée Claude, repousse d'au moins six semaines, à janvier, l'entraînement de son prochain modèle, pour mieux le protéger et le tester. Son patron, Dario Amodei, réclame une loi : une pause de 60 à 90 jours avant qu'une IA aide à concevoir la suivante. Un pari risqué, alors que les rivaux sortent des modèles à quelques jours d'intervalle.",
+      "lien": "https://www.frandroid.com/culture-tech/intelligence-artificielle/anthropic-claude-ai/3346933_six-semaines-de-retard-anthropic-a-fait-expres-de-repouss",
+      "image": false,
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "6 sem.",
+        "legende": "de retard volontaire"
+      }
+    },
+    {
+      "titre": "Ce robot vide le lave-vaisselle tout seul",
+      "categorie": "IA",
+      "texte": "La jeune pousse Embo présente Cortex, un cerveau IA pour robots humanoïdes qui enchaîne plus de 40 gestes : ouvrir un placard, vider le lave-vaisselle, épousseter une étagère. Le robot se rattrape quand une bouteille tombe ou qu'on le bouscule. Tout n'est pas au point : sortir un bol du lave-vaisselle ne réussit que 24 % du temps.",
+      "lien": "https://interestingengineering.com/ai-robotics/new-humanoid-brain-with-35-billion-parameters",
+      "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/embo.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "40+",
+        "legende": "gestes enchaînés"
+      },
+      "titre_tiktok": "Ce robot [[fait le ménage]]",
+      "texte_tiktok": "Le cerveau IA Cortex enchaîne plus de 40 gestes : placards, lave-vaisselle, poussière. Il se rattrape quand on le bouscule, mais rate encore souvent les bols.",
+      "cadrage": "plein"
+    },
+    {
+      "titre": "Ce volant se replie et disparaît",
+      "categorie": "TECH",
+      "texte": "Le constructeur chinois BYD vend un SUV hybride, le Tai 9, dont le volant se plie en deux puis rentre dans le tableau de bord en 10 secondes environ. C'est possible parce qu'il n'est relié aux roues que par l'électronique. Il ne disparaît qu'à l'arrêt, pour laisser place à une tablette ; la voiture n'est vendue qu'en Chine pour l'instant.",
+      "lien": "https://www.dezeen.com/2026/11/30/byd-tai-9-fangchengbao/",
+      "image": "https://static-2026.dezeen.com/uploads/2026/11/byd-fang-cheng-bao-tai-9_dezeen_2364_col_1.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "10 s",
+        "legende": "pour ranger le volant"
+      },
+      "titre_tiktok": "Le volant [[qui s'escamote]]",
+      "texte_tiktok": "Sur le SUV Tai 9 de BYD, le volant se plie et rentre dans le tableau de bord en 10 secondes, à l'arrêt. Vendu en Chine pour l'instant.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "L'Hyperbaroque, la tendance qui se moque de l'IA",
+      "categorie": "UI/UX",
+      "texte": "Sur X, des créateurs transforment pochettes d'albums et affiches de films en images IA volontairement écœurantes : néons, dorures, écritures chinoises, tout en excès. Cette tendance, l'Hyperbaroque, parodie le « slop », ces contenus IA bâclés qui envahissent les réseaux. Pour le site Creative Bloq, c'est moins un style qu'une protestation.",
+      "lien": "https://www.creativebloq.com/news/what-is-hyperbaroque-the-ai-slop-trend-that-might-actually-be-art",
+      "image": "https://cdn.mos.cms.futurecdn.net/eYks5BTufTPSPdeEimjqJ5-1920-80.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Néons",
+          "Dorures",
+          "Excès"
+        ]
+      },
+      "titre_tiktok": "Des images IA [[moches exprès]]",
+      "texte_tiktok": "L'Hyperbaroque, ce sont des affiches IA saturées de néons et de dorures, faites pour piquer les yeux. Une parodie des images IA bâclées qui inondent les réseaux.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Les pubs trompe-l'œil de ChatGPT font grincer des dents",
+      "categorie": "UI/UX",
+      "texte": "Depuis le milieu de l'année, OpenAI affiche des pubs en trompe-l'œil pour son générateur d'images : des façades « réimaginées par ChatGPT ». Le site Creative Bloq les juge à côté de la plaque : à Miami, un bateau-panneau montrait une fausse mer avec une baleine, devant la vraie. Le message retenu : l'IA remplace le réel au lieu d'aider.",
+      "lien": "https://www.creativebloq.com/news/chatgpts-optical-illusion-ads-give-the-wrong-message-about-ai",
+      "image": "https://cdn.mos.cms.futurecdn.net/uMYHU2TaWYQZqbx3WKsejJ-1920-80.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Trompe-l'œil",
+          "Pub",
+          "ChatGPT"
+        ]
+      },
+      "titre_tiktok": "Une baleine [[cache la vraie mer]]",
+      "texte_tiktok": "À Miami, une pub ChatGPT sur un bateau affichait une fausse mer avec une baleine, devant la vraie. Pour Creative Bloq, la campagne passe à côté.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "YouTube passe à des boutons en verre",
+      "categorie": "UI/UX",
+      "texte": "Sur l'appli mobile, l'onglet actif en haut de l'accueil (Accueil, Abonnements, Musique…) est désormais entouré d'une pastille translucide, comme du verre dépoli, au lieu d'un simple soulignement rouge. Elle prend un reflet chaud en mode clair et un gris fumé en mode sombre. Le look suit celui déjà arrivé sur YouTube pour la télé.",
+      "lien": "https://9to5google.com/2026/11/30/youtube-on-mobile-adds-glassy-pill-navigation-buttons/",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/11/YouTube-glassy-pill-changes-mobile.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Verre",
+          "Pastille",
+          "YouTube"
+        ]
+      },
+      "titre_tiktok": "YouTube se met [[au verre dépoli]]",
+      "texte_tiktok": "En haut de l'accueil de l'appli, l'onglet actif devient une pastille translucide façon verre. Un look déjà vu sur YouTube pour la télé.",
+      "cadrage": "entier"
+    },
+    {
+      "titre": "Le Barbican passe au « néo-kitsch »",
+      "categorie": "UI/UX",
+      "texte": "Le Barbican, grand centre culturel londonien en béton brutaliste, relooke Young Barbican, son abonnement gratuit pour les 16-29 ans qui donne des places à 6 £. L'agence Fluoro© a choisi des couleurs saturées, des typos énormes et des portraits de vrais habitués, avec le slogan « Come as you are » (« Viens comme tu es »).",
+      "lien": "https://www.itsnicethat.com/articles/fluoro-young-barbican-graphic-design-project-301126",
+      "image": "https://m.itsnicethat.com/original_images/fluoro-young-barnican-graphic-design-itsnicethat-9.png?class=w1440",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Fluo",
+          "Typo XXL",
+          "Barbican"
+        ]
+      },
+      "titre_tiktok": "Le béton [[passe au fluo]]",
+      "texte_tiktok": "Le centre culturel londonien Barbican relooke son offre pour les jeunes : couleurs saturées, typos géantes et vrais habitués en photo.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Un skill qui dessine tes icônes sur mesure",
+      "categorie": "COMMU",
+      "texte": "generate-icons est un skill, un mode d'emploi à installer, pour Claude Code, l'assistant de code d'Anthropic. Il lit les couleurs et les polices de ton projet, montre d'abord 6 à 8 icônes dans ton interface, puis dessine toute la bibliothèque en SVG, sans copier les sets existants. Gratuit, déjà 222 étoiles sur GitHub en une semaine.",
+      "lien": "https://github.com/sergiobanhos/generate-icons",
+      "image": "https://raw.githubusercontent.com/sergiobanhos/generate-icons/HEAD/docs/style-gallery.png",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "222 ★",
+        "legende": "sur GitHub"
+      },
+      "ou": "github.com/sergiobanhos/generate-icons",
+      "titre_tiktok": "Tes icônes [[dessinées sur mesure]]",
+      "texte_tiktok": "Ce skill gratuit pour Claude Code lit ton design system et dessine une bibliothèque d'icônes originales en SVG, après t'avoir montré un essai.",
+      "cadrage": "entier"
+    },
+    {
+      "titre": "Tape un texte, obtiens une vidéo verticale",
+      "categorie": "COMMU",
+      "texte": "LumReels, outil gratuit et open source, transforme un texte en vidéo 1080×1920 dans plus de 100 styles : papier découpé, pixel art, 3D low-poly… Claude code chaque scène, puis l'outil ajoute musique, bruitages et voix off. Il s'installe sur ton ordi, et l'interface est encore en vietnamien. 196 étoiles sur GitHub en une semaine.",
+      "lien": "https://github.com/lumtekvn/lumreels",
+      "image": "https://raw.githubusercontent.com/lumtekvn/lumreels/HEAD/docs/img/readme/banner-en.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "100+",
+        "legende": "styles de vidéo"
+      },
+      "ou": "github.com/lumtekvn/lumreels · styles sur reels.lumtek.net",
+      "titre_tiktok": "Ton texte devient [[une vidéo verticale]]",
+      "texte_tiktok": "LumReels transforme un texte en vidéo 9:16 dans plus de 100 styles, avec musique et voix off. Gratuit, à installer ; interface encore en vietnamien.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Prête ton PC pour entraîner une IA commune",
+      "categorie": "COMMU",
+      "texte": "CrowdGPT veut entraîner une IA sans data center, avec les cartes graphiques des PC de joueurs qui ne servent pas. Tu installes l'appli, ton ordi apprend sur de petits morceaux de textes publics, et le modèle obtenu est en téléchargement libre. Le projet a récolté plus de 400 points sur Hacker News, le forum tech de référence.",
+      "lien": "https://www.crowdgpt.net/",
+      "image": "https://raw.githubusercontent.com/Vxtzq/CrowdGPT/refs/heads/main/docs/desktopUI.png",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "400+",
+        "legende": "points sur Hacker News"
+      },
+      "ou": "crowdgpt.net · github.com/Vxtzq/CrowdGPT",
+      "titre_tiktok": "Ton PC entraîne [[une IA collective]]",
+      "texte_tiktok": "Avec CrowdGPT, des PC de joueurs entraînent ensemble une IA gratuite et ouverte, sans data center. Tu peux arrêter quand tu veux.",
+      "cadrage": "entier"
+    },
+    {
+      "titre": "Des morceaux d'interface prêts à copier",
+      "categorie": "COMMU",
+      "texte": "designs.here est une bibliothèque de designs pour React, HTML et Figma : boutons, interrupteurs, sections de page entières, fonds animés et modèles d'e-mails. On ouvre un élément, on le teste en direct, puis on copie le code, sans compte pour les modèles gratuits. Le site vient d'être publié en open source sur GitHub.",
+      "lien": "https://github.com/designs-here/designs.here",
+      "image": "https://raw.githubusercontent.com/designs-here/designs.here/HEAD/.github/assets/site.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "React",
+          "HTML",
+          "Figma"
+        ]
+      },
+      "ou": "designs.here · github.com/designs-here/designs.here"
+    }
+  ],
+  "tiktok": [
+    2,
+    9,
+    4,
+    13,
+    11,
+    8,
+    1
+  ],
+  "couverture_tiktok": "Qui a dessiné [[ce carnet de 1808]] ?",
+  "teaser": 1,
+  "tiktok_aprem": [
+    7,
+    12,
+    5,
+    14,
+    10,
+    15,
+    3
+  ],
+  "couverture_tiktok_aprem": "Tes recherches Google [[nourrissent son IA]] ?",
+  "teaser_aprem": 3
+}
