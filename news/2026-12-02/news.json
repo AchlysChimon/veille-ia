@@ -1,0 +1,268 @@
+{
+ "date": "2 décembre 2026",
+ "accroche": "Le New York Times bannit Photoshop, des pigeons devenus drones et la couleur Pantone 2027",
+ "image_couverture": "https://static-2026.dezeen.com/uploads/2026/11/pantone-colour-of-the-year-aqua-splash-sq.jpg",
+ "tiktok": [
+  8,
+  2,
+  9,
+  14,
+  1,
+  3
+ ],
+ "couverture_tiktok": "Et si ce pigeon [[te filmait]] ?",
+ "teaser": 8,
+ "tiktok_aprem": [
+  4,
+  10,
+  15,
+  11,
+  12,
+  5
+ ],
+ "couverture_tiktok_aprem": "Tes confidences à une IA [[vendues aux enchères]] ?",
+ "teaser_aprem": 5,
+ "items": [
+  {
+   "titre": "Le New York Times interdit le nouveau Photoshop",
+   "categorie": "IA",
+   "texte": "Le grand quotidien américain demande à ses photographes de ne plus utiliser Photoshop 2027, la nouvelle version du logiciel d'Adobe. La raison : certaines fonctions utilisent l'IA générative sans que ce soit évident, or une photo de presse doit coller au réel. Adobe n'a pas répondu ; son concurrent Capture One en profite pour vanter son logiciel, où l'IA reste optionnelle.",
+   "lien": "https://petapixel.com/2026/11/30/as-the-new-york-times-bans-photoshop-capture-one-touts-its-ai-optional-workflow/",
+   "image": "https://images-tv.adobe.com/avp/vr/b3750ea0-c30d-4b5d-b762-db043c5f3f91/d4e51324-aeff-4c10-ab64-1186ce2cbd03/357cdc04_1920x1080.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "2027",
+    "legende": "la version de Photoshop bannie"
+   },
+   "titre_tiktok": "Photoshop [[banni]] du New York Times",
+   "texte_tiktok": "Le journal interdit à ses photographes la nouvelle version de Photoshop : certaines fonctions utilisent l'IA sans prévenir. Adobe n'a pas répondu.",
+   "cadrage": "entier",
+   "meme": "sticker:shocked cat"
+  },
+  {
+   "titre": "Google Photos monte tes vidéos en rythme",
+   "categorie": "IA",
+   "texte": "L'outil de montage « Video maker » de Google Photos s'améliore : tu décris la vidéo que tu veux, et l'appli retrouve les photos et les clips qui collent. Choisis une musique, les coupes se calent toutes seules sur le rythme, et si tu changes de chanson, tout se réajuste. Des modèles avec filtres, polices et musiques sont aussi proposés. Disponible dans le monde entier.",
+   "lien": "https://9to5google.com/2026/12/01/google-photos-video-maker-upgrades/",
+   "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/google-photos-video-maker-1.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Clips",
+     "Musique",
+     "Rythme"
+    ]
+   },
+   "ou": "Appli Google Photos → Video maker",
+   "titre_tiktok": "Google Photos [[monte tes vidéos]]",
+   "texte_tiktok": "Décris la vidéo que tu veux : Google Photos choisit tes clips et cale chaque coupe sur le rythme de la musique. Dispo dans le monde entier.",
+   "cadrage": "entier"
+  },
+  {
+   "titre": "Claude débarque sur l'Apple Watch",
+   "categorie": "IA",
+   "texte": "Anthropic, l'entreprise qui crée l'IA Claude, sort sa première appli pour Apple Watch. Elle s'ouvre directement en mode vocal : tu parles à ton poignet et Claude te répond. Tu peux reprendre une ancienne conversation, choisir la voix et ajouter un raccourci sur le cadran. Il suffit de mettre à jour l'appli Claude sur ton iPhone.",
+   "lien": "https://9to5mac.com/2026/12/01/anthropic-just-released-the-first-claude-app-for-apple-watch/",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/416x521bb.webp",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Voix",
+     "Montre",
+     "Claude"
+    ]
+   },
+   "ou": "App Store → mettre à jour l'appli Claude",
+   "titre_tiktok": "Claude [[sur ta montre]]",
+   "texte_tiktok": "Anthropic sort la première appli Claude pour Apple Watch : tu lui parles, il te répond. Il suffit de mettre à jour l'appli Claude sur ton iPhone.",
+   "image_tiktok": "https://is1-ssl.mzstatic.com/image/thumb/PurpleSource211/v4/2d/83/9e/2d839eb8-88bb-d5ab-0b8c-0fa0db468917/Voice_Mode.png/1000x0w.png",
+   "cadrage": "plein"
+  },
+  {
+   "titre": "Samsung veut changer l'angle de tes photos",
+   "categorie": "IA",
+   "texte": "Dans la version de test de One UI 9.5, le logiciel des téléphones Samsung, une fonction baptisée Recompose a été repérée. Elle transforme une photo déjà prise en scène 3D : tu glisses un doigt pour changer le point de vue, et un curseur rapproche ou éloigne l'arrière-plan. Rien d'officiel pour l'instant, et aucune date de sortie.",
+   "lien": "https://www.theverge.com/tech/1045337/samsung-recompose-ai-camera",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/samsung-galaxy-s26-plus-7.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Photo",
+     "3D",
+     "Angle"
+    ]
+   },
+   "titre_tiktok": "Change l'angle [[après la photo]]",
+   "texte_tiktok": "Samsung teste Recompose : ta photo devient une scène 3D et tu changes le point de vue d'un doigt. Repéré dans une version de test, rien d'officiel.",
+   "cadrage": "plein"
+  },
+  {
+   "titre": "Tes confidences à une IA, vendues aux enchères",
+   "categorie": "IA",
+   "texte": "Character.AI, une appli où l'on discute avec des personnages créés par IA, a fait faillite. Elle veut vendre les données de 21 millions de comptes américains, conversations comprises, pour 10 millions de dollars à un acheteur anonyme. Beaucoup d'utilisateurs s'en servaient comme d'un confident. 42 procureurs américains s'opposent à la vente.",
+   "lien": "https://techcrunch.com/2026/12/01/once-worth-over-1b-bankrupt-character-ai-is-poised-to-sell-user-data-for-10m-to-an-anonymous-bidder/",
+   "image": "https://techcrunch.com/wp-content/uploads/2025/04/Screenshot-2025-04-22-at-1.24.23PM.png",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "21 M",
+    "legende": "de comptes à vendre"
+   },
+   "titre_tiktok": "Tes confidences [[à vendre]]",
+   "texte_tiktok": "Character.AI, en faillite, veut vendre les données de 21 millions de comptes, conversations comprises, pour 10 millions de dollars. 42 procureurs s'y opposent.",
+   "cadrage": "plein"
+  },
+  {
+   "titre": "Trop de jeux : Steam annule son festival",
+   "categorie": "IA",
+   "texte": "Valve, qui gère Steam, la grande boutique de jeux PC, annule son Next Fest de février 2027, un festival de démos très attendu des petits studios. Elle évoque une « forte hausse » des jeux soumis. Selon The Verge, près de la moitié des jeux sortis en octobre déclaraient du contenu généré par IA. La plateforme rivale Itch.io lance aussitôt son propre festival.",
+   "lien": "https://www.theverge.com/games/1047879/steam-next-fest-february-2027-canceled-ai-slop",
+   "image": false,
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "8 000",
+    "legende": "démos au Next Fest d'octobre"
+   }
+  },
+  {
+   "titre": "Les créations IA doivent porter une marque invisible",
+   "categorie": "IA",
+   "texte": "Depuis ce 2 décembre, en Europe, les outils d'IA générative lancés avant août doivent glisser dans chaque image, vidéo ou texte une marque invisible que les logiciels de détection savent lire : un filigrane ou des métadonnées. C'est la règle européenne sur l'IA (AI Act). La tâche revient aux éditeurs comme Midjourney ou ElevenLabs, pas à ceux qui utilisent leurs outils.",
+   "lien": "https://www.blogdumoderateur.com/ai-act-change-2-decembre-2026-marquage-contenus-generes-ia/",
+   "image": false,
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "2 déc.",
+    "legende": "les contenus IA sont marqués"
+   }
+  },
+  {
+   "titre": "Des pigeons transformés en drones",
+   "categorie": "TECH",
+   "texte": "Neiry, une start-up russe, implante des électrodes dans le cerveau de pigeons pour les guider à distance, jusqu'à 100 km. Avec une caméra et un GPS sur le dos, ces « biodrones » photographient villes et infrastructures, et l'un d'eux a volé 10 heures d'affilée. L'entreprise dit suivre un protocole éthique approuvé et veut essayer avec des corbeaux.",
+   "lien": "https://petapixel.com/2026/12/01/neurotech-startup-turns-brain-implanted-pigeons-into-flying-cameras/",
+   "image": "https://petapixel.com/assets/uploads/2026/12/neiry-pigeon-biodrones.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "10 h",
+    "legende": "de vol pour un pigeon"
+   },
+   "titre_tiktok": "Ces pigeons [[sont des drones]]",
+   "texte_tiktok": "Une start-up russe guide des pigeons à distance grâce à des électrodes dans leur cerveau. Avec une caméra sur le dos, ils photographient villes et usines.",
+   "cadrage": "plein"
+  },
+  {
+   "titre": "Pantone 2027 : un bleu-vert contre les écrans",
+   "categorie": "UI/UX",
+   "texte": "Pantone, la référence mondiale des couleurs, a choisi Aqua Splash (14-4812) comme couleur de l'année 2027. Ce bleu-vert évoque l'eau et doit servir d'antidote à la « culture des écrans et de l'IA », selon l'institut. Après le blanc Cloud Dancer et le brun Mocha Mousse, attends-toi à le voir partout : pubs, mode, déco et interfaces.",
+   "lien": "https://www.dezeen.com/2026/12/01/pantone-colour-of-the-year-2027-aqua-splash/",
+   "image": "https://static-2026.dezeen.com/uploads/2026/11/pantone-colour-of-the-year-aqua-splash-sq.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "14-4812",
+    "legende": "Aqua Splash"
+   },
+   "titre_tiktok": "La couleur de 2027 [[est aquatique]]",
+   "texte_tiktok": "Pantone choisit Aqua Splash, un bleu-vert qui évoque l'eau, comme couleur de l'année 2027. Le but : contrer la fatigue des écrans et de l'IA.",
+   "cadrage": "plein"
+  },
+  {
+   "titre": "Google Traduction change de look",
+   "categorie": "UI/UX",
+   "texte": "Sur Android, Google Traduction adopte une barre de navigation flottante en bas de l'écran, avec quatre onglets : Texte, Live, Caméra et Entraînement. Le choix des langues remonte en haut, et l'historique s'ouvre depuis le coin supérieur. Une nouvelle icône en dégradé arrive aussi. Le déploiement est progressif.",
+   "lien": "https://9to5google.com/2026/12/01/google-translate-redesign-icon/",
+   "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Google-Translate-redesign-2.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Texte",
+     "Live",
+     "Caméra"
+    ]
+   },
+   "titre_tiktok": "Google Traduction [[se refait une beauté]]",
+   "texte_tiktok": "Barre flottante, quatre onglets, langues en haut : l'appli Android change de look et reçoit une icône en dégradé. Déploiement progressif.",
+   "cadrage": "entier"
+  },
+  {
+   "titre": "IKEA sort une enceinte en forme de vague",
+   "categorie": "UI/UX",
+   "texte": "Kulturell, la nouvelle enceinte Bluetooth d'IKEA, ressemble plus à une sculpture qu'à un haut-parleur : un ruban de métal chromé et perforé, courbé comme une onde sonore. Sa designer, Johanna Jelinek, s'est inspirée des pochettes de disques des années 70. Elle se pose couchée ou debout, avec une petite lumière réglable dans sa courbe.",
+   "lien": "https://www.dezeen.com/2026/12/01/ikea-speaker-kulturell-metal/",
+   "image": "https://static-2026.dezeen.com/uploads/2026/11/ikea-speaker-kulturell-metal_dezeen_2364_hero_4.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Chrome",
+     "Vague",
+     "Son"
+    ]
+   },
+   "titre_tiktok": "Une enceinte [[en forme de vague]]",
+   "texte_tiktok": "Kulturell, la nouvelle enceinte d'IKEA, est un ruban de métal chromé courbé comme une onde sonore. Elle se pose couchée ou debout, avec une lumière intégrée.",
+   "cadrage": "carte"
+  },
+  {
+   "titre": "Prada change de nom pour « 1913 »",
+   "categorie": "UI/UX",
+   "texte": "Le groupe de luxe italien Prada, qui possède aussi Miu Miu et Versace, s'appelle désormais 1913 Group. Ce nombre rappelle l'année où Mario Prada a ouvert sa première boutique à Milan. Le groupe voulait un nom qui couvre toutes ses marques, pas seulement Prada. Le changement est effectif depuis le 1er décembre.",
+   "lien": "https://www.dezeen.com/2026/12/02/prada-group-changes-name-1913-group/",
+   "image": "https://static-2026.dezeen.com/uploads/2026/12/prada-group-1913-group-name-_dezeen_2364_col_sq.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "1913",
+    "legende": "le nouveau nom du groupe"
+   },
+   "titre_tiktok": "Prada [[change de nom]]",
+   "texte_tiktok": "Le groupe qui possède Prada, Miu Miu et Versace s'appelle désormais 1913 Group : l'année de la toute première boutique Prada, à Milan.",
+   "cadrage": "plein"
+  },
+  {
+   "titre": "Ton IA copie le montage de n'importe quelle vidéo",
+   "categorie": "COMMU",
+   "texte": "claude-copy-style est un skill gratuit, un mode d'emploi à installer, pour Claude Code, l'assistant d'Anthropic qui travaille sur ton ordinateur. Colle le lien d'une vidéo dont tu adores le montage : Claude l'analyse image par image, rédige une fiche de style (couleurs, polices, rythme) puis crée un nouvel exemple de 20 secondes. Plus de 100 étoiles sur GitHub.",
+   "lien": "https://github.com/jasonc00person/claude-copy-style",
+   "image": false,
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Couleurs",
+     "Polices",
+     "Rythme"
+    ]
+   },
+   "ou": "github.com/jasonc00person/claude-copy-style"
+  },
+  {
+   "titre": "Une phrase suffit pour un court-métrage",
+   "categorie": "COMMU",
+   "texte": "make-the-film est un skill pour les assistants de code comme Claude Code ou Codex. Tu décris un film en une phrase, et l'IA écrit elle-même le code qui dessine chaque image (encre, pixel art, pâte à modeler, 3D) et la musique, sans générateur de vidéo. Pour l'installer : npx skills add JamesDimachkie/make-the-film. 255 étoiles sur GitHub.",
+   "lien": "https://github.com/JamesDimachkie/make-the-film",
+   "image": "https://raw.githubusercontent.com/JamesDimachkie/make-the-film/HEAD/.github/media/banner.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "255 ★",
+    "legende": "sur GitHub"
+   },
+   "ou": "github.com/JamesDimachkie/make-the-film",
+   "titre_tiktok": "Une phrase, [[un court-métrage]]",
+   "texte_tiktok": "Ce skill gratuit fait écrire à ton IA le code de chaque image et de la musique : encre, pixel art, pâte à modeler… sans générateur de vidéo.",
+   "cadrage": "entier"
+  },
+  {
+   "titre": "Des animations d'interface prêtes à copier",
+   "categorie": "COMMU",
+   "texte": "UI Moments rassemble plus de 140 petits éléments d'interface animés : interrupteurs, boutons « j'aime » qui éclatent, chargements en papier plié, curseurs élastiques… Chaque carte propose un bouton « Copy prompt » pour le refaire avec ton IA, et certains se téléchargent en HTML. Gratuit, 387 étoiles sur GitHub.",
+   "lien": "https://github.com/guanmo-ai/ui-moments",
+   "image": "https://raw.githubusercontent.com/guanmo-ai/ui-moments/HEAD/docs/gallery-preview.png",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "387 ★",
+    "legende": "sur GitHub"
+   },
+   "ou": "github.com/guanmo-ai/ui-moments",
+   "titre_tiktok": "Des animations d'interface [[à copier]]",
+   "texte_tiktok": "Plus de 140 boutons, interrupteurs et chargements animés, gratuits : un clic donne le prompt pour les refaire avec ton IA.",
+   "cadrage": "entier"
+  }
+ ]
+}
