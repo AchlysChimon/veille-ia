@@ -1,0 +1,288 @@
+{
+ "date": "3 décembre 2026",
+ "accroche": "Un film 100 % IA au cinéma, ChatGPT qui bosse en continu et Instagram qui traque les fausses photos",
+ "image_couverture": "https://variety.com/wp-content/uploads/2026/10/Still-12-1.png",
+ "tiktok": [
+  1,
+  7,
+  5,
+  13,
+  4,
+  6,
+  2
+ ],
+ "couverture_tiktok": "Ce film de cinéma n'a [[ni acteur ni caméra]] ?",
+ "teaser": 2,
+ "tiktok_aprem": [
+  8,
+  11,
+  10,
+  14,
+  15,
+  12,
+  9,
+  3
+ ],
+ "couverture_tiktok_aprem": "Pourquoi Instagram va [[cacher certains posts]] ?",
+ "teaser_aprem": 3,
+ "items": [
+  {
+   "titre": "ChatGPT t'offre un assistant qui bosse en continu",
+   "categorie": "IA",
+   "texte": "Les « Dots » d'OpenAI arrivent dans l'abonnement ChatGPT Plus à 20 $ par mois, partout dans le monde, Europe comprise. Tu leur confies une mission de fond, comme guetter un appartement dans ton budget ou une baisse de prix, et ils continuent de chercher même appli fermée. Bientôt, chacun aura sa propre adresse e-mail ; les achats via ChatGPT Wallet sont réservés aux États-Unis.",
+   "lien": "https://www.androidauthority.com/chatgpt-plus-dots-rollout-3742219/",
+   "image": "https://www.androidauthority.com/wp-content/uploads/2025/09/chatgpt-plus-stock-photo-111-scaled.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "24 h/24",
+    "legende": "un assistant qui ne s'arrête jamais"
+   },
+   "ou": "Appli ChatGPT → onglet Dots (abonnement Plus)",
+   "titre_tiktok": "ChatGPT [[bosse pour toi]] même éteint",
+   "texte_tiktok": "Les « Dots » arrivent dans ChatGPT Plus, Europe comprise : tu leur confies une mission (un appart, une promo) et ils cherchent même appli fermée.",
+   "cadrage": "carte"
+  },
+  {
+   "titre": "Un film 100 % IA débarque au cinéma",
+   "categorie": "IA",
+   "texte": "« Gods Don't Give Gifts », signé par le youtubeur Gossip Goblin, sort en salles à Los Angeles le 4 décembre, avant une sortie plus large aux États-Unis le 22 janvier. Toutes les images sont générées par IA, pour quatre courts récits de science-fiction qui se moquent… de notre rapport à l'IA. Son studio vise même l'Oscar du film d'animation. Pas de date pour la France.",
+   "lien": "https://variety.com/2026/film/news/ai-film-gods-dont-give-gifts-sets-trailer-plans-oscar-bid-1236897843/",
+   "image": "https://variety.com/wp-content/uploads/2026/10/Still-12-1.png",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "100 %",
+    "legende": "des images générées par IA"
+   },
+   "titre_tiktok": "Un film [[100 % IA]] au cinéma",
+   "texte_tiktok": "« Gods Don't Give Gifts » sort à Los Angeles le 4 décembre : toutes ses images sont générées par IA. Il vise l'Oscar du film d'animation. Pas de date en France.",
+   "cadrage": "plein"
+  },
+  {
+   "titre": "Instagram cache les fausses photos non signalées",
+   "categorie": "IA",
+   "texte": "Une image ou une vidéo IA réaliste sans l'étiquette « IA » ne sera plus recommandée aux autres utilisateurs. La règle concerne désormais aussi les photos, plus seulement les vidéos. Les retouches légères et les styles clairement dessinés ou animés y échappent. Les récidivistes risquent de voir tout leur profil disparaître des recommandations.",
+   "lien": "https://thenextweb.com/news/instagram-ai-label-realistic-images-recommendations",
+   "image": "https://thurrott-assets.nyc3.digitaloceanspaces.com/web/wp-content/uploads/sites/2/2026/12/Facebook-unlabeled-AI-content.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Étiquette IA",
+     "Portée",
+     "Recommandations"
+    ]
+   },
+   "titre_tiktok": "Instagram [[punit l'IA]] cachée",
+   "texte_tiktok": "Une photo ou vidéo IA réaliste sans étiquette « IA » ne sera plus recommandée. Les dessins et retouches légères y échappent.",
+   "cadrage": "entier"
+  },
+  {
+   "titre": "CapCut se pilote depuis ChatGPT",
+   "categorie": "IA",
+   "texte": "Le logiciel de montage de TikTok est maintenant disponible comme application dans ChatGPT. Tu importes tes rushs et tu décris ce que tu veux : ChatGPT prépare un premier montage avec coupes, sous-titres et format pour Reels, TikTok ou Shorts. Tu peux ensuite continuer à le modifier en discutant, ou l'ouvrir dans CapCut pour les finitions.",
+   "lien": "https://routenote.com/radar/capcut-launches-chatgpt-plugin-for-ai-powered-video-editing/",
+   "image": "https://routenote.com/radar/wp-content/uploads/2026/12/capcut.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Rushs",
+     "Sous-titres",
+     "Reels"
+    ]
+   },
+   "ou": "ChatGPT → répertoire d'applications → CapCut",
+   "titre_tiktok": "ChatGPT [[monte tes vidéos]] avec CapCut",
+   "texte_tiktok": "Importe tes rushs dans ChatGPT, décris le montage voulu : CapCut prépare coupes et sous-titres. Finitions possibles dans CapCut.",
+   "cadrage": "carte"
+  },
+  {
+   "titre": "Le Spotify Wrapped 2026 danse sur ta musique",
+   "categorie": "UI/UX",
+   "texte": "Le bilan musical de l'année est sorti, avec un nouveau look inspiré du globe terrestre et des courbes de niveau des cartes. Pour la première fois, certains visuels réagissent directement au son et transforment les formes abstraites en musique visible. Six nouveaux « statuts » d'écoute sont illustrés par l'artiste Karan Singh.",
+   "lien": "https://newsroom.spotify.com/2026-12-02/2026-wrapped-user-experience/",
+   "image": "https://storage.googleapis.com/pr-newsroom-wp/1/2026/12/Spotify_26W_PR_TopGenre.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Topographie",
+     "Son",
+     "Couleurs"
+    ]
+   },
+   "ou": "Appli Spotify → Accueil → 2026 Wrapped",
+   "titre_tiktok": "Ton Wrapped [[bouge avec le son]]",
+   "texte_tiktok": "Le bilan Spotify 2026 s'inspire des cartes topographiques, et certains visuels réagissent directement à la musique.",
+   "cadrage": "entier"
+  },
+  {
+   "titre": "Un vélo robot dévale les sentiers tout seul",
+   "categorie": "IA",
+   "texte": "Le RAI Institute, laboratoire fondé par le créateur de Boston Dynamics, a appris à un robot à deux roues à rouler seul sur des chemins de montagne. Caméras et capteur laser cartographient le terrain en direct, et une seule IA gère à la fois le trajet et l'équilibre. Résultat : virages serrés, graviers et bosses à plus de 18 km/h.",
+   "lien": "https://interestingengineering.com/ai-robotics/robot-bike-conquers-rugged-mountain",
+   "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Untitled-Design-1.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "18 km/h",
+    "legende": "sur des sentiers de montagne"
+   },
+   "titre_tiktok": "Un vélo [[sans pilote]] en montagne",
+   "texte_tiktok": "Ce robot à deux roues dévale seul des sentiers à plus de 18 km/h : il cartographie le terrain en direct et garde l'équilibre.",
+   "cadrage": "plein"
+  },
+  {
+   "titre": "Suno remixe les chants de Noël",
+   "categorie": "IA",
+   "texte": "L'appli de musique IA ouvre 40 classiques comme « Jingle Bells » ou « Douce nuit » au remix. Tu peux en faire une reprise dans un autre style, réécrire les paroles, mélanger deux chansons ou les rallonger. Ce sont des morceaux tombés dans le domaine public ; Suno promet ensuite des remix de vrais artistes, s'ils acceptent et sont payés.",
+   "lien": "https://www.billboard.com/pro/suno-launches-holiday-music-ai-remixing-tool/",
+   "image": "https://s.yimg.com/lo/mysterio/api/2cb9405242d7305ba6128f6417f7211e21409ab19d60ff46331cefede1a7853c/lightyear_networkapi/resizefill_w1200%3Bquality_80%3Bformat_jpg/https%3A%2F%2Fmedia.zenfs.com%2Fen%2Fvariety.com%2F3c869fb541e3433df4a4ecaaa9c9d01b.png",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "40",
+    "legende": "chants de Noël à remixer"
+   },
+   "ou": "suno.com → chants de Noël → Remix",
+   "titre_tiktok": "Ton [[Jingle Bells]] version lo-fi",
+   "texte_tiktok": "Suno ouvre 40 chants de Noël au remix : change le style, réécris les paroles ou mélange deux chansons.",
+   "cadrage": "carte",
+   "meme": "sticker:christmas cat"
+  },
+  {
+   "titre": "Gemini te répond (presque) sans attendre",
+   "categorie": "IA",
+   "texte": "Google lance une nouvelle version vocale de Gemini, trois fois plus rapide à répondre. Dans la recherche vocale de Google, elle affichera bientôt des visuels générés en direct pendant qu'elle parle : comparatifs, adresses, étapes. La traduction en direct dans plus de 70 langues démarre aussi deux fois plus vite, dans Google Traduction avec des écouteurs.",
+   "lien": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/Searchlive_thumb.max-1440x810.png",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "x3",
+    "legende": "plus rapide pour répondre"
+   },
+   "ou": "Appli Google → icône Live",
+   "titre_tiktok": "Gemini [[parle 3x plus vite]]",
+   "texte_tiktok": "La voix de Gemini répond trois fois plus vite et affichera des visuels en direct dans la recherche Google. La traduction démarre aussi deux fois plus vite.",
+   "cadrage": "carte"
+  },
+  {
+   "titre": "Apple accuse OpenAI de lui avoir volé 481 secrets",
+   "categorie": "IA",
+   "texte": "Dans une nouvelle plainte, Apple affirme qu'un ancien cadre parti chez OpenAI, le créateur de ChatGPT, a emporté des dizaines de milliers de fichiers : maquettes de futurs produits, coûts de l'iPhone et de l'Apple Watch, salaires. Apple parle de « la partie émergée de l'iceberg ». OpenAI a déjà contre-attaqué en accusant Apple de vol. Rien n'est encore jugé.",
+   "lien": "https://www.engadget.com/2331910/apple-claims-in-court-filing-that-openai-stole-481-trade-secrets/",
+   "image": "https://d.techtimes.co.uk/en/full/1820390/apple.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "481",
+    "legende": "secrets volés selon Apple"
+   },
+   "titre_tiktok": "Apple accuse OpenAI de [[481 vols]]",
+   "texte_tiktok": "Selon Apple, un ex-cadre parti chez OpenAI a emporté maquettes, coûts de l'iPhone et salaires. OpenAI accuse aussi Apple. Rien n'est jugé.",
+   "cadrage": "carte",
+   "meme_aprem": "sticker:popcorn cat"
+  },
+  {
+   "titre": "Des centres de données IA vont partir en orbite",
+   "categorie": "TECH",
+   "texte": "Nvidia, le géant des puces pour l'IA, conçoit avec SpaceX un super-ordinateur compact capable de vivre dans l'espace, avec un premier lancement prévu en 2027. Alimenté au soleil et refroidi par des radiateurs déployables, il analysera les images des satellites sur place, par exemple pour suivre des incendies. Réparer une panne là-haut reste un vrai défi.",
+   "lien": "https://interestingengineering.com/ai-robotics/nvidia-spacex-kyber-galaxy-orbital-data-centers",
+   "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/NVIDIA-Vera-Rubin-and-compact-Kyber-Galaxy-orbital-computing-system.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "2027",
+    "legende": "premier lancement prévu"
+   },
+   "titre_tiktok": "Des ordinateurs IA [[dans l'espace]]",
+   "texte_tiktok": "Nvidia et SpaceX préparent un super-ordinateur alimenté au soleil, en orbite dès 2027, pour analyser les images satellites sur place.",
+   "cadrage": "carte"
+  },
+  {
+   "titre": "Framer : tu ajustes ton site depuis le chat",
+   "categorie": "UI/UX",
+   "texte": "Framer, l'outil pour créer des sites sans coder, ajoute des réglages visuels dans la conversation avec son assistant IA. Demande un changement : des curseurs pour l'espacement, les couleurs, les polices, les ombres ou les transitions apparaissent directement dans le chat. Tu peux même lui demander un réglage sur mesure qui modifie plusieurs éléments d'un coup.",
+   "lien": "https://releasebot.io/updates/framer",
+   "image": "https://framerusercontent.com/assets/QY3KxBceKYvoSI2km4lSvjVsN5k.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Espacement",
+     "Couleurs",
+     "Polices"
+    ]
+   },
+   "ou": "Framer → Agent (panneau de chat)",
+   "titre_tiktok": "Framer met des [[curseurs dans le chat]]",
+   "texte_tiktok": "Demande un changement à l'IA de Framer : des réglages d'espacement, couleurs ou polices apparaissent directement dans la conversation.",
+   "cadrage": "entier"
+  },
+  {
+   "titre": "Un site qui se feuillette comme une montre",
+   "categorie": "UI/UX",
+   "texte": "Pour la maison de production Any Given Moment, le designer Paul Lacour a remplacé le menu classique par un cadran : les noms des projets (Chanel, Prada Beauty, Clinique…) s'alignent sur un arc, comme les graduations d'une montre. L'écran est coupé en deux, texte blanc et épuré à gauche, grande photo à droite, et chaque clic avance d'un cran.",
+   "lien": "https://abduzeedo.com/paul-lacours-radial-dial-web-design-any-given-moment",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_any-given-moment-hover-states.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Cadran",
+     "Arc",
+     "Monospace"
+    ]
+   },
+   "titre_tiktok": "Un menu [[en cadran de montre]]",
+   "texte_tiktok": "Sur ce site, les projets s'alignent sur un arc comme les graduations d'une montre, et chaque clic avance d'un cran.",
+   "cadrage": "entier"
+  },
+  {
+   "titre": "Une IA gratuite vectorise n'importe quelle image",
+   "categorie": "COMMU",
+   "texte": "Unlimited-SVG, publiée en libre accès par le géant chinois Baidu, redessine une image en fichier vectoriel modifiable (SVG), trait par trait, avec des calques séparés. Elle gère logos, schémas, plans et même mises en page de PDF. Plus de 1 400 « j'aime » sur Hugging Face, la grande plateforme de partage d'IA ; une démo en ligne permet de tester sans rien installer.",
+   "lien": "https://huggingface.co/baidu/Unlimited-SVG",
+   "image": "https://x.com/Baidu_Inc/status/2127594465800204412",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Image",
+     "→",
+     "SVG"
+    ]
+   },
+   "ou": "huggingface.co/baidu/Unlimited-SVG",
+   "titre_tiktok": "Ton image [[en vectoriel]] gratuit",
+   "texte_tiktok": "Unlimited-SVG de Baidu redessine une image en SVG modifiable, avec calques. Gratuit, plus de 1 400 « j'aime » sur Hugging Face.",
+   "cadrage": "entier"
+  },
+  {
+   "titre": "Claude nettoie ton téléphone Android",
+   "categorie": "COMMU",
+   "texte": "Clean Your Phone est un skill, un mode d'emploi à installer pour Claude Code, l'assistant d'Anthropic qui travaille sur ton ordinateur. Branche ton Android en USB : Claude te pose des questions, scanne toutes les applis, explique chacune puis supprime les inutiles seulement avec ton accord. Tout est réversible. Plus de 140 étoiles sur GitHub.",
+   "lien": "https://github.com/Mingo07-dev/Clean_your_phone",
+   "image": "https://cdn.mos.cms.futurecdn.net/pt46W24vEJcMXjwjxk46mX.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Scan",
+     "Explique",
+     "Supprime"
+    ]
+   },
+   "ou": "github.com/Mingo07-dev/Clean_your_phone",
+   "titre_tiktok": "Claude [[nettoie ton Android]]",
+   "texte_tiktok": "Ce skill pour Claude Code scanne ton téléphone, explique chaque appli et supprime les inutiles avec ton accord. Tout est réversible.",
+   "cadrage": "carte",
+   "image_tiktok": "https://cdn.mos.cms.futurecdn.net/pt46W24vEJcMXjwjxk46mX.jpg"
+  },
+  {
+   "titre": "Tes schémas IA enfin modifiables",
+   "categorie": "COMMU",
+   "texte": "drawio-design est un skill pour les assistants de code comme Claude Code : demande un schéma et tu obtiens un vrai fichier draw.io, l'outil gratuit de diagrammes, où chaque boîte se déplace avec ses flèches. 52 types de schémas, mode clair ou sombre et profils aux couleurs de ta marque. Export en PNG, SVG ou PDF. Plus de 120 étoiles sur GitHub.",
+   "lien": "https://github.com/MitchStares/drawio-design",
+   "image": "https://raw.githubusercontent.com/MitchStares/drawio-design/HEAD/docs/showcase.png",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "52",
+    "legende": "types de schémas"
+   },
+   "ou": "github.com/MitchStares/drawio-design",
+   "titre_tiktok": "Des schémas IA [[vraiment modifiables]]",
+   "texte_tiktok": "Ce skill fait dessiner à Claude de vrais fichiers draw.io : 52 types de schémas, aux couleurs de ta marque.",
+   "cadrage": "entier"
+  }
+ ]
+}
