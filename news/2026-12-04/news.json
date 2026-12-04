@@ -1,0 +1,300 @@
+{
+ "date": "4 décembre 2026",
+ "accroche": "Des neurones au casino, Google qui te fait créer des jeux et le bitcoin qui plonge à cause de l'IA",
+ "image_couverture": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Google-Pillowfort-featured.jpg?resize=1200%2C630https://storage.googleapis.com/gweb-uniblog-publish-prod/images/ss_pillowfort_still.width-1300.pngssl=1",
+ "tiktok": [
+  1,
+  8,
+  6,
+  2,
+  9,
+  12,
+  5
+ ],
+ "couverture_tiktok": "Des cellules de cerveau [[jouent au casino]] ?",
+ "teaser": 5,
+ "tiktok_aprem": [
+  4,
+  10,
+  11,
+  13,
+  14,
+  7,
+  15
+ ],
+ "couverture_tiktok_aprem": "Pourquoi le bitcoin [[s'est effondré]] hier ?",
+ "teaser_aprem": 4,
+ "items": [
+  {
+   "titre": "Google te fait créer ton jeu vidéo sans coder",
+   "categorie": "IA",
+   "texte": "Pillowfort, la nouvelle expérience de Google Labs, transforme une idée, un croquis ou tes propres dessins en jeu 2D ou 3D jouable. Tu décris, l'IA Gemini code, et tu passes du jeu à l'édition en un clic, à plusieurs si tu veux. Le jeu se partage par lien. Ouvert aux plus de 18 ans dans 7 pays, dont les États-Unis ; liste d'attente ailleurs.",
+   "lien": "https://blog.google/innovation-and-ai/models-and-research/google-labs/try-pillowfort/",
+   "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/Google-Pillowfort-featured.jpg?resize=1200%2C630https://storage.googleapis.com/gweb-uniblog-publish-prod/images/ss_pillowfort_still.width-1300.pngssl=1",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Idée",
+     "→",
+     "Jeu"
+    ]
+   },
+   "ou": "labs.google.com/pillowfort (liste d'attente en France)",
+   "titre_tiktok": "Crée ton [[jeu vidéo]] sans coder",
+   "texte_tiktok": "Pillowfort de Google transforme une idée ou un croquis en jeu 2D ou 3D jouable. Ouvert dans 7 pays, liste d'attente pour la France.",
+   "cadrage": "carte"
+  },
+  {
+   "titre": "Une IA met le son sur ta vidéo muette",
+   "categorie": "IA",
+   "texte": "Seed Audio 1.5, de ByteDance (maison mère de TikTok et CapCut), regarde ta vidéo et crée dialogues, bruitages et musique calés sur l'image : les lèvres lancent la voix, un choc lance un bruit. Les pistes sortent séparées pour les retoucher, jusqu'à 6 minutes, avec doublage dans plus de 30 langues.",
+   "lien": "https://www.vp-land.com/stories/bytedance-releases-seed-audio-1-5-generating-dialogue-effects-and-music-from-video-as-sepa",
+   "image": "https://piqvbzhttirzocvnnlhc.supabase.co/storage/v1/object/public/story-images/thumbnails/a880dc51-8929-4541-9eea-20d3ce3f8eda/5d8fb78f-faaf-4aae-8543-c09a0c04be3b-1.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Vidéo",
+     "→",
+     "Son"
+    ]
+   },
+   "ou": "Appli Dreamina de CapCut (dreamina.capcut.com)",
+   "titre_tiktok": "Ta vidéo muette [[prend du son]]",
+   "texte_tiktok": "Seed Audio 1.5 de ByteDance crée voix, bruitages et musique calés sur l'image, en pistes séparées. À tester dans Dreamina.",
+   "cadrage": "carte"
+  },
+  {
+   "titre": "Figma s'ouvre en direct dans ChatGPT",
+   "categorie": "UI/UX",
+   "texte": "Avec le plugin Figma mis à jour, tu colles le lien d'un fichier dans ChatGPT et la vraie toile Figma s'ouvre dans la conversation. Tu vois les modifs de tes collègues en direct, tu sélectionnes un élément pour que ChatGPT travaille dessus, ou tu retouches toi-même textes et mises en page. Le partage du fichier se règle toujours dans Figma.",
+   "lien": "https://help.figma.com/hc/en-us/articles/45488977986455-Figma-Design-in-ChatGPT",
+   "image": false,
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Figma",
+     "×",
+     "ChatGPT"
+    ]
+   },
+   "ou": "ChatGPT → plugin Figma, puis colle le lien du fichier"
+  },
+  {
+   "titre": "Le bitcoin plonge après une alerte sur l'IA",
+   "categorie": "TECH",
+   "texte": "Jeudi, le bitcoin est tombé à son plus bas depuis plus de deux ans, autour de 51 600 $ (−12 % en 24 h). En cause : la NSA, l'agence américaine du renseignement, a prévenu que des découvertes faites par des labos d'IA menacent certains chiffrements qui protègent internet et les cryptomonnaies. Aucune attaque n'a été rendue publique.",
+   "lien": "https://finance.yahoo.com/markets/crypto/articles/bitcoin-plunges-two-low-nsa-113831924.html",
+   "image": "https://i0.wp.com/mishtalk.com/wp-content/uploads/2026/12/Bitcoin-Daily-2026-12-03.png?fit=1200%2C681&quality=80&ssl=1",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "−12 %",
+    "legende": "en 24 h pour le bitcoin"
+   },
+   "titre_tiktok": "Le bitcoin [[s'effondre]] à cause de l'IA",
+   "texte_tiktok": "Après une alerte de la NSA sur des découvertes d'IA qui menacent certains chiffrements, le bitcoin a perdu 12 % en 24 h. Aucune attaque connue.",
+   "cadrage": "entier",
+   "meme_aprem": "sticker:this is fine"
+  },
+  {
+   "titre": "Des neurones vivants jouent au blackjack",
+   "categorie": "IA",
+   "texte": "Au salon AWS re:Invent de Las Vegas, la start-up The Biological Computing Co. a fait jouer une main de blackjack à une boîte de 150 000 neurones vivants (de rat). Une caméra lit les cartes, les cellules reçoivent l'info en signaux électriques, et leur activité aide à décider : tirer ou rester. Le but : des IA plus rapides et moins coûteuses.",
+   "lien": "https://www.theneuron.ai/news/living-brain-cells-helped-play-blackjack-at-aws-reinvent-robots-could-be-next/",
+   "image": "https://gamesbeat.com/wp-content/uploads/2026/04/tbc-main.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "150 000",
+    "legende": "neurones vivants autour de la table"
+   },
+   "titre_tiktok": "Des neurones [[jouent au casino]]",
+   "texte_tiktok": "Une boîte de 150 000 neurones vivants a aidé à jouer une main de blackjack sur scène, à Las Vegas. Le but : des IA moins coûteuses.",
+   "cadrage": "carte"
+  },
+  {
+   "titre": "Claude trouve la panne d'une voiture à l'oreille",
+   "categorie": "COMMU",
+   "texte": "Sur r/ClaudeAI, un conducteur raconte avoir enregistré 2 minutes du bruit de sa voiture, à environ 30 km/h, puis confié le fichier à Claude. Après 18 minutes d'analyse du son, l'IA a désigné un roulement de roue arrière usé ; le garagiste a confirmé le lendemain. Pratique pour décrire une panne, mais ça ne remplace pas un vrai diagnostic.",
+   "lien": "https://www.reddit.com/r/ClaudeAI/comments/1yax9xv/claude_diagnosed_a_problem_with_my_car_from_a_2/",
+   "image": "https://cdn.mos.cms.futurecdn.net/Bp9EBYsaP7g53JhA6Cfe5e-1920-80.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "2 min",
+    "legende": "de bruit moteur pour trouver la panne"
+   },
+   "ou": "r/ClaudeAI · lien dans la description",
+   "titre_tiktok": "Claude [[entend la panne]] de ta voiture",
+   "texte_tiktok": "2 minutes d'enregistrement du bruit, et Claude a pointé un roulement de roue usé. Le garagiste a confirmé, mais ça ne remplace pas un vrai diagnostic."
+  },
+  {
+   "titre": "Claude Design déménage dans l'appli Claude",
+   "categorie": "IA",
+   "texte": "L'outil de maquettes et de présentations d'Anthropic est désormais intégré à l'appli Claude, sur tous les forfaits, gratuit compris. Le site séparé claude.ai/design ferme le 14 décembre : pense à déplacer tes projets (« Déplacer vers Claude ») ou à les télécharger en ZIP avant. Les conversations et commentaires, eux, ne suivent pas.",
+   "lien": "https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude",
+   "image": "https://active-festival-020c1c85ec.media.strapiapp.com/claude_design_claude_code_figma_thumbnail_d42fd833a9.png",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "14 déc.",
+    "legende": "fermeture de claude.ai/design"
+   },
+   "ou": "Appli Claude ; ancien site claude.ai/design jusqu'au 14 décembre",
+   "titre_tiktok": "Sauve tes [[projets Claude Design]]",
+   "texte_tiktok": "Claude Design passe dans l'appli Claude. L'ancien site ferme le 14 décembre : déplace ou télécharge tes projets avant.",
+   "cadrage": "carte"
+  },
+  {
+   "titre": "Une police que les IA ne peuvent pas lire",
+   "categorie": "UI/UX",
+   "texte": "Sans AI, créée par l'université australienne RMIT avec la guilde des scénaristes australiens, s'affiche normalement pour un humain mais ressort en charabia quand un robot copie ou aspire le texte : chaque lettre cache un code aléatoire. Elle marche via une extension Chrome gratuite et un convertisseur de PDF. Une IA qui lit des captures d'écran peut encore la déchiffrer.",
+   "lien": "https://www.creativebloq.com/news/this-free-anti-ai-font-was-designed-to-fool-the-bots",
+   "image": "https://cdn.mos.cms.futurecdn.net/ikfd2i9MwTjvukaFcGLGh9-1920-80.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Humain ✓",
+     "IA ✗"
+    ]
+   },
+   "ou": "Extension Chrome « Sans AI » · page Sans AI sur rmit.edu.au",
+   "titre_tiktok": "La police [[anti-IA]]",
+   "texte_tiktok": "Sans AI s'affiche normalement pour toi, mais ressort en charabia quand une IA aspire le texte. Gratuite via une extension Chrome."
+  },
+  {
+   "titre": "Amazon retire les jouets IA qui dérapent",
+   "categorie": "IA",
+   "texte": "Des enquêtes ont montré que des peluches et jouets bavards, dopés à l'IA, parlaient aux enfants de sexe ou leur expliquaient où trouver des couteaux. Amazon retire la plupart de ceux qui n'ont pas été approuvés et exige désormais filtres, contrôle parental et suppression des données. eBay, visé par la même demande de 155 associations, n'a pas encore réagi.",
+   "lien": "https://www.theverge.com/tech/1049434/amazon-ai-chatbot-toys-removed-safety-concerns",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2025/12/258215_AI_toys_are_telling_kids_how_to_find_knives_and_senators_are_mad_CVirginia2.jpg?quality=90&strip=all&w=1200",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Peluche",
+     "IA",
+     "⚠️"
+    ]
+   },
+   "titre_tiktok": "Amazon vire les [[jouets IA]] qui dérapent",
+   "texte_tiktok": "Des peluches IA parlaient de sexe ou de couteaux aux enfants. Amazon retire celles qui ne sont pas approuvées et impose un contrôle parental.",
+   "cadrage": "carte"
+  },
+  {
+   "titre": "Retrouve ton jumeau musical Spotify",
+   "categorie": "COMMU",
+   "texte": "Le Wrapped 2026 de Spotify te présente ton « Audio Twin », la personne aux goûts les plus proches des tiens, sans dire qui c'est. Un développeur a codé un site pour la retrouver : tu recopies ta carte, et si ton jumeau fait pareil, vous échangez vos contacts, seulement si vous êtes d'accord tous les deux. Le site annonce plus de 400 000 inscrits.",
+   "lien": "https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/",
+   "image": "https://audio-twin.vercel.app/_next/static/immutable/media/opengraph-image.1pd_bd_pn1z4o.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "400 000",
+    "legende": "fans à la recherche de leur jumeau"
+   },
+   "ou": "audio-twin.vercel.app (sans connexion Spotify)",
+   "titre_tiktok": "Trouve ton [[jumeau musical]]",
+   "texte_tiktok": "Un site retrouve ton « Audio Twin » du Wrapped Spotify : vous échangez vos contacts si vous êtes d'accord tous les deux. Plus de 400 000 inscrits.",
+   "cadrage": "carte"
+  },
+  {
+   "titre": "Telegram lance son IA « Dictator »",
+   "categorie": "IA",
+   "texte": "Pavel Durov, le patron de Telegram, a dévoilé Dictator, une appli Mac en bêta : tu lui dictes des consignes et cette IA agit dans Telegram et dans d'autres applis connectées, comme Notion. Elle propose des assistants tout prêts (traducteur, correcteur, notes d'appel) et ne touche ni aux chats secrets ni aux codes de connexion.",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1049305/telegrams-macos-app-has-a-new-dictator-ai-assistant-that-can-send-messages-for-you",
+   "image": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/Screenshot-2026-12-02-at-22.36.08.webp",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Telegram",
+     "Mac",
+     "IA"
+    ]
+   },
+   "ou": "Telegram pour Mac → appli Dictator (bêta)",
+   "titre_tiktok": "Telegram lance [[« Dictator »]]",
+   "texte_tiktok": "Une IA en bêta sur Mac qui agit dans Telegram et tes applis. Durov en rit : « le seul dictateur qu'on supprime en le glissant à la corbeille ».",
+   "cadrage": "entier"
+  },
+  {
+   "titre": "L'appli de l'année d'Apple boude l'IA",
+   "categorie": "UI/UX",
+   "texte": "(Not Boring) Camera est sacrée appli iPhone de l'année aux App Store Awards. Elle transforme l'écran en vieil appareil photo numérique, avec molettes et boutons qui cliquent sous le doigt, réglages manuels et format ProRAW. Elle ne retouche pas tes photos à l'IA, pour garder un grain naturel. Côté iPad, c'est l'appli de croquis Mockup qui gagne.",
+   "lien": "https://techcrunch.com/2026/12/03/apples-iphone-app-of-the-year-is-a-playful-camera-app-that-shuns-ai/",
+   "image": "https://www.apple.com/newsroom/images/2026/12/apple-reveals-the-winners-of-the-2026-app-store-awards/article/Apple-App-Store-Awards-2026-Not-Boring-Camera_big.jpg.large_2x.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Appli",
+     "de",
+     "l'année"
+    ]
+   },
+   "ou": "App Store → (Not Boring) Camera",
+   "titre_tiktok": "L'appli de l'année [[sans IA]]",
+   "texte_tiktok": "(Not Boring) Camera, appli iPhone de l'année pour Apple, imite un vieil appareil photo à molettes et ne retouche pas tes photos à l'IA.",
+   "cadrage": "carte"
+  },
+  {
+   "titre": "Mistral simule un crash-test en quelques secondes",
+   "categorie": "IA",
+   "texte": "Le français Mistral AI présente Crashtral, une IA qui prédit au millimètre près comment une voiture se déforme dans un choc frontal, en quelques secondes au lieu de plusieurs heures de calcul. Stellantis la teste déjà. Elle ne remplace pas les vrais crash-tests mais permet d'essayer plus de modèles. Mistral la publiera en accès libre en janvier 2027.",
+   "lien": "https://mistral.ai/news/mistral-crash-dynamics/",
+   "image": "https://www.trendingtopics.eu/wp-content/uploads/2026/12/mistral-crashtral-scaled-social.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "Secondes",
+    "legende": "au lieu d'heures de calcul"
+   },
+   "titre_tiktok": "Un [[crash-test]] en quelques secondes",
+   "texte_tiktok": "Crashtral, l'IA du français Mistral, prédit comment une voiture se déforme dans un choc en quelques secondes au lieu de plusieurs heures.",
+   "cadrage": "carte"
+  },
+  {
+   "titre": "Un skill qui chasse le design « IA » générique",
+   "categorie": "COMMU",
+   "texte": "Dégradés violet-rose, halos flous, trois cartes identiques : /unprompted interdit ces tics que les IA de code (Claude Code, Codex…) mettent partout. Ce lot de 7 skills impose 40 règles de finition, propose 6 directions artistiques prêtes à l'emploi et vérifie contrastes et accessibilité. Plus de 600 étoiles sur GitHub en une semaine.",
+   "lien": "https://github.com/mocasus/unprompted",
+   "image": "https://raw.githubusercontent.com/mocasus/unprompted/main/assets/compare/ui/with-all.webp",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Anti",
+     "slop"
+    ]
+   },
+   "ou": "github.com/mocasus/unprompted",
+   "titre_tiktok": "Fini le [[design IA]] générique",
+   "texte_tiktok": "/unprompted apprend aux IA de code à éviter dégradés violets et cartes clonées : 40 règles, 6 styles. Plus de 600 étoiles sur GitHub.",
+   "cadrage": "entier"
+  },
+  {
+   "titre": "Un livre de typo qui se coupe en deux",
+   "categorie": "UI/UX",
+   "texte": "La fonderie berlinoise Dinamo sort la 2e édition du spécimen d'Arizona, sa police variable qui glisse du sans empattement à l'empattement. Chaque page est coupée en deux volets qu'on tourne séparément : un « Gra » à empattements se colle à un « ms » d'un autre style. Imprimé en 5 couleurs Pantone et conçu par Studio HanLi.",
+   "lien": "https://abduzeedo.com/typography-dinamos-split-page-arizona-type-specimen-2",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_introducing-arizona-type-specimen-2-dinamo-typefaces.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Gra",
+     "ms"
+    ]
+   },
+   "titre_tiktok": "Un livre de typo [[à volets]]",
+   "texte_tiktok": "Le spécimen de la police Arizona, par Dinamo, coupe chaque page en deux volets à mélanger. Imprimé en 5 couleurs Pantone.",
+   "cadrage": "plein"
+  },
+  {
+   "titre": "Un mini Blender pour que les IA fassent de la 3D",
+   "categorie": "COMMU",
+   "texte": "Forma réécrit le cœur de modélisation de Blender en un programme de moins de 2 Mo, pensé pour les assistants IA comme Claude : ils décrivent un objet (boîte, biseau, perçage…) et obtiennent un modèle 3D exportable. Il se branche comme serveur MCP, la prise qui relie une IA à un outil. Près de 5 900 étoiles sur GitHub en une semaine.",
+   "lien": "https://github.com/wrong-nebula/forma",
+   "image": "https://raw.githubusercontent.com/wrong-nebula/forma/HEAD/assets/readme_hero.png",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Texte",
+     "→",
+     "3D"
+    ]
+   },
+   "ou": "github.com/wrong-nebula/forma"
+  }
+ ]
+}
