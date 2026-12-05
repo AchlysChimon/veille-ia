@@ -1,0 +1,13 @@
+Comment piéger une IA avec une seule lettre ? 👇
+
+1. Retouche une image en 3 secondes — https://bfl.ai/blog/flux-3-1
+   👉 Où le trouver : flux-tools.bfl.ai/image-studio
+2. Montre une vidéo à Figma — https://www.figma.com/release-notes/
+   👉 Où le trouver : Figma Design → agent Figma → joindre une vidéo
+3. Ton IA fait du pixel art animé — https://github.com/xikhar/pixelcore
+   👉 Où le trouver : github.com/xikhar/pixelcore
+4. YouTube dans ta voiture — https://9to5google.com/2026/12/04/youtube-finally-begins-rolling-out-for-android-auto/
+5. Cette IA craque sur une seule lettre — https://www.creativebloq.com/news/a-new-way-to-detect-ai-bots-is-freaking-people-out
+6. Un robot soldat qui commande des chiens robots — https://interestingengineering.com/ai-robotics/china-humanoid-soldier-robot-wolves
+
+#ia #intelligenceartificielle #veilleia #chatgpt #claude #design #techtok

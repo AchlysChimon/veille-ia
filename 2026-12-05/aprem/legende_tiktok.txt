@@ -1,0 +1,16 @@
+Ton appareil photo peut-il apprendre de nouveaux tours ? 👇
+
+1. Ta porte de garage filme pour l'IA — https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license
+2. Windows code tes applis pour toi — https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/
+   👉 Où le trouver : Appli Copilot (Windows) → onglet Code
+3. Apprends à dessiner comme au Louvre — https://www.creativebloq.com/news/this-beautiful-louvre-inspired-game-helps-you-learn-to-draw
+   👉 Où le trouver : Steam → Figure Drawing Garden (PC)
+4. Ton IA pilote Blender — https://github.com/okimesem1983/blender-ai-mcp-addon
+   👉 Où le trouver : github.com/okimesem1983/blender-ai-mcp-addon
+5. Un navigateur qui range tes onglets — https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/
+   👉 Où le trouver : Dew · Mac à puce Apple (Windows et Linux prévus)
+6. Ils piratent leur appareil photo avec l'IA — https://petapixel.com/2026/12/03/ricoh-warns-photographers-against-vibe-coded-camera-firmware/
+7. L'appli Yo est de retour — https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/
+   👉 Où le trouver : YoAgain · App Store (Android en bêta)
+
+#ia #intelligenceartificielle #veilleia #chatgpt #claude #design #techtok

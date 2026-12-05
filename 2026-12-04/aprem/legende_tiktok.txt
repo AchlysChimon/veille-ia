@@ -1,0 +1,15 @@
+Pourquoi le bitcoin s'est effondré hier ? 👇
+
+1. Trouve ton jumeau musical — https://techcrunch.com/2026/12/02/someone-made-a-website-to-help-you-find-your-spotify-wrapped-audio-twin/
+   👉 Où le trouver : audio-twin.vercel.app (sans connexion Spotify)
+2. Telegram lance « Dictator » — https://www.theverge.com/ai-artificial-intelligence/1049305/telegrams-macos-app-has-a-new-dictator-ai-assistant-that-can-send-messages-for-you
+   👉 Où le trouver : Telegram pour Mac → appli Dictator (bêta)
+3. Un crash-test en quelques secondes — https://mistral.ai/news/mistral-crash-dynamics/
+4. Fini le design IA générique — https://github.com/mocasus/unprompted
+   👉 Où le trouver : github.com/mocasus/unprompted
+5. Sauve tes projets Claude Design — https://support.claude.com/en/articles/17440474-move-from-standalone-claude-design-to-claude
+   👉 Où le trouver : Appli Claude ; ancien site claude.ai/design jusqu'au 14 décembre
+6. Le bitcoin s'effondre à cause de l'IA — https://finance.yahoo.com/markets/crypto/articles/bitcoin-plunges-two-low-nsa-113831924.html
+7. Un livre de typo à volets — https://abduzeedo.com/typography-dinamos-split-page-arizona-type-specimen-2
+
+#ia #intelligenceartificielle #veilleia #chatgpt #claude #design #techtok

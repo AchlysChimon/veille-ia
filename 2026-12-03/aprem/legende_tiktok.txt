@@ -1,0 +1,16 @@
+Pourquoi Instagram va cacher certains posts ? 👇
+
+1. Gemini parle 3x plus vite — https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-4-live-gemini-4-live-translate/
+   👉 Où le trouver : Appli Google → icône Live
+2. Framer met des curseurs dans le chat — https://releasebot.io/updates/framer
+   👉 Où le trouver : Framer → Agent (panneau de chat)
+3. Des ordinateurs IA dans l'espace — https://interestingengineering.com/ai-robotics/nvidia-spacex-kyber-galaxy-orbital-data-centers
+4. Claude nettoie ton Android — https://github.com/Mingo07-dev/Clean_your_phone
+   👉 Où le trouver : github.com/Mingo07-dev/Clean_your_phone
+5. Des schémas IA vraiment modifiables — https://github.com/MitchStares/drawio-design
+   👉 Où le trouver : github.com/MitchStares/drawio-design
+6. Un menu en cadran de montre — https://abduzeedo.com/paul-lacours-radial-dial-web-design-any-given-moment
+7. Instagram punit l'IA cachée — https://thenextweb.com/news/instagram-ai-label-realistic-images-recommendations
+8. Apple accuse OpenAI de 481 vols — https://www.engadget.com/2331910/apple-claims-in-court-filing-that-openai-stole-481-trade-secrets/
+
+#ia #intelligenceartificielle #veilleia #chatgpt #claude #design #techtok
