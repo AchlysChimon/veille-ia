@@ -1,0 +1,308 @@
+{
+  "date": "5 décembre 2026",
+  "accroche": "Une IA « humaine » qui déraille, des images en 3 secondes et un robot soldat qui commande des chiens robots",
+  "image_couverture": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/china-robot-soldier.jpg",
+  "items": [
+    {
+      "titre": "Une IA « humaine » craque sur une simple lettre",
+      "categorie": "IA",
+      "texte": "Emma, un avatar IA de la start-up Nuance Labs, a le visage et la voix d'une vraie actrice qui a vendu son image. Ses vidéos cartonnent sur TikTok. Mais quand on lui demande de répéter « A » 100 fois, elle déraille : grimaces, cris et rires flippants. Une astuce simple pour démasquer un faux humain… du moins pour l'instant.",
+      "lien": "https://www.creativebloq.com/news/a-new-way-to-detect-ai-bots-is-freaking-people-out",
+      "image": "https://cdn.mos.cms.futurecdn.net/7YyGgvDnSGG7yq2WSe9Ckd-1920-80.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "100 × A",
+        "legende": "et l'IA déraille"
+      },
+      "titre_tiktok": "Cette IA craque sur [[une seule lettre]]",
+      "texte_tiktok": "Emma imite une vraie humaine. Demande-lui de répéter « A » 100 fois : elle se met à grimacer, crier et rire. Un test simple pour démasquer un faux humain.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Des images retouchées en 3 secondes",
+      "categorie": "IA",
+      "texte": "FLUX 3.1 Image, le nouveau modèle de Black Forest Labs (un labo allemand spécialiste de l'image), crée ou retouche une image en 3 secondes. Tu peins la zone à changer et tu décris la modif : le reste ne bouge pas. Tu peux même donner un code couleur précis. Il se teste gratuitement en ligne.",
+      "lien": "https://bfl.ai/blog/flux-3-1",
+      "image": "https://bfl.ai/blog/flux-3-1/hero-collage.webp",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "3 s",
+        "legende": "pour créer ou retoucher une image"
+      },
+      "ou": "flux-tools.bfl.ai/image-studio",
+      "titre_tiktok": "Retouche une image [[en 3 secondes]]",
+      "texte_tiktok": "FLUX 3.1 crée ou modifie une image en 3 secondes. Tu peins la zone à changer, tu décris : le reste ne bouge pas. Gratuit à tester en ligne.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Windows te fabrique tes propres applis",
+      "categorie": "IA",
+      "texte": "Avec Copilot Code, dans l'appli Copilot de Windows, tu décris l'outil dont tu rêves (suivi de budget, quiz tiré de tes notes, site d'événement) et l'IA le construit sur ton PC, avec un aperçu en direct. Pas besoin de savoir coder. Pour l'instant, c'est réservé aux testeurs Windows Insider aux États-Unis et au Canada, abonnés à Microsoft 365 Premium ou Pro.",
+      "lien": "https://blogs.windows.com/windows-insider/2026/12/04/copilot-code-preview-now-available-to-windows-insiders-build-the-tool-youve-been-wishing-for/",
+      "image": "https://winblogs.thesourcemediaassets.com/sites/44/2026/12/Copilot-Code-Image.png",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Idée",
+          "→",
+          "Appli"
+        ]
+      },
+      "ou": "Appli Copilot (Windows) → onglet Code",
+      "titre_tiktok": "Windows code [[tes applis]] pour toi",
+      "texte_tiktok": "Copilot Code construit sur ton PC l'outil que tu décris, sans coder. Réservé pour l'instant aux testeurs aux États-Unis et au Canada.",
+      "cadrage": "entier"
+    },
+    {
+      "titre": "La Chine montre un robot soldat",
+      "categorie": "IA",
+      "texte": "La télé d'État chinoise a diffusé les images d'un robot humanoïde en tenue de camouflage. Il rampe sous des obstacles, pose une charge explosive et donne des ordres à trois chiens robots. Il peut aussi copier en direct les gestes d'un humain qui le pilote à distance. Sa première sortie publique est prévue au salon aéronautique de Zhuhai, du 7 au 13 décembre.",
+      "lien": "https://interestingengineering.com/ai-robotics/china-humanoid-soldier-robot-wolves",
+      "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/china-robot-soldier.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Robot",
+          "soldat"
+        ]
+      },
+      "titre_tiktok": "Un [[robot soldat]] qui commande des chiens robots",
+      "texte_tiktok": "La télé chinoise montre un humanoïde qui rampe, pose une charge et guide trois chiens robots. Il sera présenté au public du 7 au 13 décembre.",
+      "cadrage": "plein"
+    },
+    {
+      "titre": "L'agent de Figma regarde tes vidéos",
+      "categorie": "UI/UX",
+      "texte": "Tu peux maintenant glisser une vidéo MP4 (jusqu'à 50 Mo) dans la discussion avec l'agent IA de Figma. Il s'en sert comme modèle pour créer ou modifier un design, ou pour une animation dans Figma Motion. Limites : ça marche seulement dans Figma Design, le son n'est pas pris en compte et la vidéo ne peut pas être placée dans la maquette.",
+      "lien": "https://www.figma.com/release-notes/",
+      "image": "https://cdn.sanity.io/images/599r6htc/regionalized/0af001706582826acba9d406cd47fef233db07e6-3264x1836.png?w=1200&q=70&fit=max&auto=format",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Vidéo",
+          "→",
+          "Design"
+        ]
+      },
+      "ou": "Figma Design → agent Figma → joindre une vidéo",
+      "titre_tiktok": "Montre [[une vidéo]] à Figma",
+      "texte_tiktok": "L'agent IA de Figma accepte tes vidéos MP4 comme modèle pour un design ou une animation. Sans le son, et seulement dans Figma Design.",
+      "cadrage": "entier"
+    },
+    {
+      "titre": "Ta porte de garage pourrait nourrir une IA",
+      "categorie": "IA",
+      "texte": "Chamberlain, géant américain des portes de garage connectées (MyQ, LiftMaster), change ses conditions le 6 janvier. Il s'accorde une licence permanente sur les données de ses appareils, vidéos comprises, pour entraîner son IA, qui apprendra aussi quand ta famille part et rentre. Le site The Verge y voit l'un des textes les plus hostiles aux clients qu'il ait lus.",
+      "lien": "https://www.theverge.com/tech/1050757/chamberlain-garage-door-smart-home-camera-tos-terms-service-train-ai-license",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/ItemImage-104217-fj3v3ps8b7gpc59cxvgkqzk9.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Garage",
+          "→",
+          "IA"
+        ]
+      },
+      "titre_tiktok": "Ta porte de garage [[filme pour l'IA]]",
+      "texte_tiktok": "Chamberlain (MyQ, LiftMaster) s'octroie à vie les vidéos de ses appareils pour entraîner son IA, dès le 6 janvier. Elle saura quand tu pars et rentres.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Ils ajoutent des fonctions à leur appareil photo avec l'IA",
+      "categorie": "IA",
+      "texte": "Grâce aux IA qui codent, des amateurs réécrivent le logiciel interne de leurs appareils photo : un format vidéo pro débloqué sur la caméra Sony FX3, la vidéo ajoutée sur un Hasselblad. Ricoh tire la sonnette d'alarme : panne, perte de données, et réparation payante même sous garantie. Une pratique risquée, à éviter sur un appareil auquel tu tiens.",
+      "lien": "https://petapixel.com/2026/12/03/ricoh-warns-photographers-against-vibe-coded-camera-firmware/",
+      "image": "https://petapixel.com/assets/uploads/2026/12/ricoh-gr-dont-vibe-code.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Firmware",
+          "maison"
+        ]
+      },
+      "titre_tiktok": "Ils piratent leur appareil photo [[avec l'IA]]",
+      "texte_tiktok": "Des amateurs ajoutent des fonctions à leur appareil photo en codant avec l'IA. Ricoh prévient : panne possible et réparation payante, même sous garantie.",
+      "meme_aprem": "sticker:this is fine",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "YouTube arrive enfin dans la voiture",
+      "categorie": "TECH",
+      "texte": "YouTube commence à arriver sur Android Auto, l'écran de bord qui se connecte à ton téléphone Android. Jusqu'ici, il fallait bricoler avec des applis non officielles. Sécurité oblige, les vidéos ne se lancent que voiture à l'arrêt : idéal pendant une recharge ou une attente. Le déploiement se fait petit à petit.",
+      "lien": "https://9to5google.com/2026/12/04/youtube-finally-begins-rolling-out-for-android-auto/",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/YouTube-for-Android-Auto-3.jpg?quality=82&strip=all&resize=1200,628",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "YouTube",
+          "au",
+          "volant"
+        ]
+      },
+      "titre_tiktok": "YouTube [[dans ta voiture]]",
+      "texte_tiktok": "YouTube arrive sur Android Auto, l'écran de bord relié à ton téléphone. Les vidéos ne se lancent qu'à l'arrêt, pratique pendant une recharge.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Un navigateur calme avec des assistants IA",
+      "categorie": "IA",
+      "texte": "Dew est un nouveau navigateur web pensé pour remplacer Arc, qui ferme ce mois-ci. On y retrouve la barre latérale, les espaces de travail et deux sites côte à côte. En plus, l'IA range tes onglets et tes téléchargements, et un assistant peut chercher ou agir sur un site à ta place. Gratuit avec 500 crédits IA par mois, mais seulement sur Mac récent pour l'instant.",
+      "lien": "https://techcrunch.com/2026/12/03/dews-new-web-browser-is-an-arc-alternative-featuring-ai-agents/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/sitesearch-dark.jpeg?resize=1200,777",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Dew"
+        ]
+      },
+      "ou": "Dew · Mac à puce Apple (Windows et Linux prévus)",
+      "titre_tiktok": "Un navigateur qui [[range tes onglets]]",
+      "texte_tiktok": "Dew, successeur d'Arc, trie tes onglets avec l'IA et un assistant agit sur les sites à ta place. Gratuit, sur Mac à puce Apple pour l'instant.",
+      "cadrage": "entier"
+    },
+    {
+      "titre": "WordPress rachète un directeur artistique IA",
+      "categorie": "UI/UX",
+      "texte": "Automattic, la maison mère de WordPress.com, rachète Miles, un agent IA de design. À partir d'une idée, d'un document ou d'un site existant, il propose une direction artistique : thèmes, ambiance, images et mise en page. Tu affines jusqu'au rendu final, puis tu l'exportes en thème WordPress modifiable.",
+      "lien": "https://techcrunch.com/2026/12/03/amid-reorganization-automattic-buys-an-ai-design-tool-for-wordpress/",
+      "image": "https://bymiles.ai/",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Miles"
+        ]
+      },
+      "ou": "bymiles.ai",
+      "titre_tiktok": "Une IA [[directrice artistique]] pour WordPress",
+      "texte_tiktok": "Miles part d'une idée ou d'un site et propose une direction artistique complète, exportable en thème WordPress. WordPress vient de le racheter.",
+      "cadrage": "entier"
+    },
+    {
+      "titre": "L'appli « Yo » fait son grand retour",
+      "categorie": "TECH",
+      "texte": "En 2014, Yo faisait le buzz avec une seule fonction : envoyer « Yo » à un ami. Elle revient sous le nom YoAgain, toujours aussi simple, mais avec des messages chiffrés, un code ouvert à tous et une version Apple Watch. Pas besoin de numéro de téléphone : un pseudo suffit. La version Android est encore en test.",
+      "lien": "https://techcrunch.com/2026/12/04/yo-is-back-to-remind-us-of-a-time-when-the-internet-was-fun/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/yo-logo-phone.jpg?resize=1200,800",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Yo"
+        ]
+      },
+      "ou": "YoAgain · App Store (Android en bêta)",
+      "titre_tiktok": "L'appli [[Yo]] est de retour",
+      "texte_tiktok": "Yo, l'appli culte de 2014 qui envoie juste « Yo », revient : messages chiffrés, Apple Watch, un pseudo suffit. Android encore en test.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Un jeu pour apprendre à dessiner comme au Louvre",
+      "categorie": "UI/UX",
+      "texte": "Figure Drawing Garden te plonge dans un jardin infini rempli de sculptures classiques scannées en 3D, inspiré du jardin de sculptures du Louvre. Tu tournes autour, changes la lumière pour travailler les ombres, et des guides t'aident à poser les formes et la perspective. Le jardin grandit à mesure que tu dessines. Sur PC, via Steam.",
+      "lien": "https://www.creativebloq.com/news/this-beautiful-louvre-inspired-game-helps-you-learn-to-draw",
+      "image": "https://cdn.mos.cms.futurecdn.net/sHzAh9Z8wgvCDKUVbnacSC-1920-80.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Croquis",
+          "3D"
+        ]
+      },
+      "ou": "Steam → Figure Drawing Garden (PC)",
+      "titre_tiktok": "Apprends à dessiner [[comme au Louvre]]",
+      "texte_tiktok": "Figure Drawing Garden : des sculptures classiques en 3D à dessiner, avec lumière réglable et guides pour débuter. Sur PC, via Steam.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "L'Eurovision version Asie mise sur le kaléidoscope",
+      "categorie": "UI/UX",
+      "texte": "L'Eurovision débarque en Asie avec 11 pays et une finale à Bangkok. Son identité visuelle, signée par l'agence NOT Wieden+Kennedy, repose sur un motif de kaléidoscope en mouvement, fait de formes multipliées et superposées. Coloré et sans cliché, il mêle les cultures des pays en compétition.",
+      "lien": "https://www.creativebloq.com/news/eurovision-song-contest-asia-debuts-hynotic-brand-identity",
+      "image": false,
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Kaléido",
+          "scope"
+        ]
+      },
+      "titre_tiktok": "L'Eurovision Asie [[en kaléidoscope]]",
+      "texte_tiktok": "Pour sa version asiatique, l'Eurovision s'offre une identité en kaléidoscope animé, signée NOT Wieden+Kennedy. Finale à Bangkok.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Ton IA fait du pixel art qui s'anime",
+      "categorie": "COMMU",
+      "texte": "pixelcore est un skill (un mode d'emploi qu'on installe dans son IA, comme Claude Code) pour créer du pixel art éclairé et animé : jeux, boucles, affiches, écrans. Tu pars d'une phrase, d'une photo ou d'un croquis, et un moteur calcule la lumière, les ombres et les reflets. Près de 300 étoiles sur GitHub en une semaine.",
+      "lien": "https://github.com/xikhar/pixelcore",
+      "image": "https://raw.githubusercontent.com/xikhar/pixelcore/main/skills/pixelcore/assets/gallery/made-with-engine/glasshouse-afternoon-loop.gif",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Pixel",
+          "art"
+        ]
+      },
+      "ou": "github.com/xikhar/pixelcore",
+      "titre_tiktok": "Ton IA fait du [[pixel art animé]]",
+      "texte_tiktok": "Le skill pixelcore transforme une phrase, une photo ou un croquis en pixel art animé, avec vraie lumière et ombres. Près de 300 étoiles sur GitHub.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Des morceaux d'interface gratuits pour Figma et le web",
+      "categorie": "COMMU",
+      "texte": "designs.here est une bibliothèque de designs d'interface prêts à copier : boutons, sections de page (accueil, tarifs, connexion), fonds animés et modèles d'e-mails. Chaque design existe en clair et en sombre, avec ta couleur, en code React ou HTML et pour Figma. Un bouton copie même le design avec ses instructions pour ton IA. Gratuit sans compte pour une partie.",
+      "lien": "https://github.com/designs-here/designs.here",
+      "image": "https://raw.githubusercontent.com/designs-here/designs.here/main/.github/assets/site.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "UI",
+          "gratuite"
+        ]
+      },
+      "ou": "github.com/designs-here/designs.here",
+      "titre_tiktok": "Des [[designs d'interface]] à copier",
+      "texte_tiktok": "designs.here : boutons, sections de page, fonds animés et e-mails prêts à copier, en clair ou sombre, pour Figma ou le web. Une partie est gratuite.",
+      "cadrage": "entier"
+    },
+    {
+      "titre": "Ton IA prend les commandes de Blender",
+      "categorie": "COMMU",
+      "texte": "Ce module ajoute un assistant IA dans Blender, le logiciel 3D gratuit. Il inspecte ta scène, crée des objets, règle les matériaux et enchaîne des tâches, dans une fenêtre de discussion avec aperçu en direct. Tu choisis l'IA : ChatGPT, Claude, Gemini, ou un modèle sur ton PC. Plus de 400 étoiles sur GitHub, version Windows pour l'instant.",
+      "lien": "https://github.com/okimesem1983/blender-ai-mcp-addon",
+      "image": "https://raw.githubusercontent.com/okimesem1983/blender-ai-mcp-addon/main/docs/images/studio.png",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Blender",
+          "+ IA"
+        ]
+      },
+      "ou": "github.com/okimesem1983/blender-ai-mcp-addon",
+      "titre_tiktok": "Ton IA pilote [[Blender]]",
+      "texte_tiktok": "Un module ajoute un assistant IA dans Blender : il crée des objets et règle les matériaux en discutant. ChatGPT, Claude ou Gemini au choix. Sur Windows.",
+      "cadrage": "entier"
+    }
+  ],
+  "tiktok": [
+    1,
+    2,
+    5,
+    14,
+    8,
+    4
+  ],
+  "couverture_tiktok": "Comment piéger une IA [[avec une seule lettre]] ?",
+  "teaser": 1,
+  "tiktok_aprem": [
+    6,
+    3,
+    12,
+    16,
+    9,
+    11,
+    7
+  ],
+  "couverture_tiktok_aprem": "Ton appareil photo peut-il [[apprendre de nouveaux tours]] ?",
+  "teaser_aprem": 7
+}
