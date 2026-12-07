@@ -1,0 +1,305 @@
+{
+  "date": "7 décembre 2026",
+  "accroche": "Un film IA façon années 70, trois IA qui jouent les patrons et le loup d'Intermarché qui revient",
+  "image_couverture": "https://cdn.filmshrine.com/uploads/2026/12/Daisys-featured-images-112.jpg",
+  "items": [
+    {
+      "titre": "Un court-métrage IA façon années 70 rend Internet perplexe",
+      "categorie": "IA",
+      "texte": "« The Everhalls », film de deux minutes du créateur GLUMLOT (l'artiste américain Dev Walker), imite les films de science-fiction psychédéliques des années 70 : moines orange, sorcier couronné d'étoiles, couleurs saturées. Il a dépassé 242 000 vues sur YouTube en 30 heures et même des opposants à l'IA avouent avoir du mal à le détester. Il n'a pas dit quels outils il a utilisés.",
+      "lien": "https://thetab.com/filmshrine/2026/12/02/true-story-behind-viral-trippy-ai-film-glumlot/",
+      "image": "https://cdn.filmshrine.com/uploads/2026/12/Daisys-featured-images-112.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "242 000",
+        "legende": "vues en 30 heures"
+      },
+      "ou": "YouTube → chaîne GLUMLOT → « The Everhalls »",
+      "titre_tiktok": "Ce film IA [[sorti des années 70]]",
+      "texte_tiktok": "« The Everhalls », court-métrage IA de GLUMLOT, copie la SF psychédélique des années 70. 242 000 vues en 30 h, et même des anti-IA l'adorent.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Trois IA ont tenté de devenir millionnaires en 77 heures",
+      "categorie": "IA",
+      "texte": "La start-up Andon Labs a confié 15 000 $ bien réels à Claude, GPT et Gemini pour créer 15 entreprises sans aide humaine. Résultat : 12 ventes, dont 11 pour Claude (un père Noël au téléphone, des rapports pour le bâtiment…), mais aucune boîte rentable. GPT gagne en dépensant le moins. Malaise : 22 % des idées visaient les obsèques, où les familles comparent moins les prix.",
+      "lien": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3354559_claude-gpt-et-gemini-avaient-15-000-dollars-et-77-heures-pour-devenir-millionnaires",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/capture-decran-2026-12-06-a-091014.png?resize=1600,900&key=e2281799",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "0 $",
+        "legende": "de bénéfice pour 15 entreprises"
+      },
+      "titre_tiktok": "Trois IA lancent [[leur business]]",
+      "texte_tiktok": "Claude, GPT et Gemini ont eu 15 000 $ et 77 h pour créer 15 entreprises. Claude fait 11 ventes sur 12, mais aucune boîte n'est rentable.",
+      "meme": "sticker:not stonks",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Le loup d'Intermarché est de retour",
+      "categorie": "UI/UX",
+      "texte": "Intermarché a dévoilé samedi sur France 2 « Le Mal-Aimé 2 », la suite de sa pub de Noël avec le loup végétarien. Le premier film, animé en 3D par le studio montpelliérain Illogic avec environ 80 personnes pendant un an, sans IA, revendique un milliard de vues dans le monde. Le nouveau spot est visible sur la chaîne YouTube d'Intermarché.",
+      "lien": "https://www.numerama.com/politique/2392993-vous-avez-rate-la-publicite-intermarche-du-loup-pour-noel-2026-voici-comment-et-ou-la-revoir.html",
+      "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/loup-intermarche-4.jpg?resize=1600,900&key=110c2fd7",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Loup",
+          "Noël",
+          "3D"
+        ]
+      },
+      "ou": "YouTube → chaîne Intermarché",
+      "titre_tiktok": "Le loup d'Intermarché [[est de retour]]",
+      "texte_tiktok": "« Le Mal-Aimé 2 » est sorti samedi. Le premier film, animé à la main en 3D par le studio Illogic, sans IA, revendique un milliard de vues.",
+      "cadrage": "plein"
+    },
+    {
+      "titre": "Google Meet traduit ta voix encore plus vite",
+      "categorie": "IA",
+      "texte": "La traduction vocale en direct de Google Meet passe à Gemini 4 Live Translate : tu parles français, ton interlocuteur t'entend dans sa langue, avec ton ton et ton rythme. L'attente avant la traduction passe de plus de 3 secondes à moins de 2, sur 63 langues. Réservé aux formules Google Workspace compatibles ; on l'active soi-même pendant la réunion.",
+      "lien": "https://workspaceupdates.googleblog.com/2026/12/faster-more-accurate-real-time-speech-translation-in-Google-Meet-with-Gemini-4-Live-Translate.html",
+      "image": "https://i.ytimg.com/vi/UWipL4pup3k/sddefault.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "< 2 s",
+        "legende": "avant d'entendre la traduction"
+      },
+      "ou": "Google Meet → pendant l'appel → traduction vocale",
+      "titre_tiktok": "Meet traduit ta voix [[en 2 secondes]]",
+      "texte_tiktok": "Dans Google Meet, ta voix est traduite en direct dans 63 langues et la traduction démarre en moins de 2 secondes. Réservé aux formules Workspace compatibles.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Ton IA compose la musique de ta vidéo",
+      "categorie": "COMMU",
+      "texte": "ReelCue est un skill (un mode d'emploi qu'on installe dans son assistant IA, comme Claude Code) : donne-lui une vidéo dont tu aimes la musique, puis ton propre montage. L'IA compose une nouvelle bande-son dans ce style, cale les bruitages sur les actions et garde les dialogues audibles. 162 étoiles sur GitHub en une semaine ; c'est encore une version bêta.",
+      "lien": "https://github.com/bmz404/ReelCue",
+      "image": "https://raw.githubusercontent.com/bmz404/ReelCue/HEAD/examples/example-1.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Musique",
+          "Bruitages",
+          "Mixage"
+        ]
+      },
+      "ou": "github.com/bmz404/ReelCue",
+      "titre_tiktok": "Ton IA compose [[ta bande-son]]",
+      "texte_tiktok": "Le skill ReelCue prend une musique que tu aimes comme modèle et compose une bande-son pour ton montage, bruitages compris. Encore en bêta.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Les créateurs de Godzilla Minus disent non à l'IA",
+      "categorie": "IA",
+      "texte": "Kazuaki Kishida, producteur de « Godzilla Minus Zero », a expliqué au magazine Screen Daily que son équipe ne confiera pas le travail à l'IA générative. « Pourquoi laisser l'IA faire ce qu'on aime faire ? », dit-il, en parlant d'une équipe « obsédée » par le fait main. Une position rare alors que plusieurs grands noms d'Hollywood s'ouvrent à ces outils.",
+      "lien": "https://www.theverge.com/ai-artificial-intelligence/1051097/godzilla-minus-team-wont-turn-to-generative-ai",
+      "image": "https://www.slashfilm.com/img/gallery/godzilla-minus-zero-review-the-king-of-the-monsters-is-bigger-badder-but-not-quite-better-than-before-nyff/l-intro-1790514688.jpg",
+      "visuel": {
+        "type": "citation",
+        "source": "Kazuaki Kishida · Screen Daily",
+        "date": "déc. 2026",
+        "lignes": [
+          "« Pourquoi laisser l'IA faire [[ce qu'on aime faire]] ? »"
+        ]
+      },
+      "titre_tiktok": "Godzilla [[refuse l'IA]]",
+      "texte_tiktok": "Le producteur de « Godzilla Minus Zero » refuse l'IA générative : « Pourquoi laisser l'IA faire ce qu'on aime faire ? »",
+      "cadrage": "plein"
+    },
+    {
+      "titre": "Une appli de dessin qui t'interdit d'annuler",
+      "categorie": "UI/UX",
+      "texte": "Bristol, nouvelle appli de dessin pour iPad, revendique zéro IA et une seule annulation possible, sans « rétablir ». On commence au crayon bleu, puis on encre et on ombre aux feutres, comme sur un vrai carnet, avec seulement trois outils. Elle coûte 9,99 $ en achat unique, sans abonnement ni pub, et exporte en PNG ou PDF.",
+      "lien": "https://www.creativebloq.com/news/ive-found-an-ipad-drawing-app-that-takes-away-my-undo-button-and-i-think-im-better-for-it",
+      "image": "https://cdn.mos.cms.futurecdn.net/Z6yuvCi6T7troQEwqP7ZzW-1600-80.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "1",
+        "legende": "seule annulation possible"
+      },
+      "ou": "App Store (iPad) → Bristol",
+      "titre_tiktok": "Dessiner [[sans retour arrière]]",
+      "texte_tiktok": "Bristol, appli de dessin pour iPad sans IA, n'autorise qu'une seule annulation : tu avances comme sur un carnet. 9,99 $, sans abonnement.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Un collègue IA avec un visage anime tes réunions Teams",
+      "categorie": "IA",
+      "texte": "Microsoft a montré un agent IA qui rejoint une réunion Teams comme un vrai participant : un avatar réaliste, une voix synchronisée sur ses lèvres, et la capacité de présenter un diaporama ou de répondre aux questions à l'oral. Il pourrait même servir de « jumeau » à un patron, avec son accord. Ce n'est qu'une démo : ni prix ni date.",
+      "lien": "https://www.frandroid.com/marques/microsoft/3353913_microsoft-teams-un-collegue-ia-avec-un-vrai-visage-pourra-bientot-animer-les-reunions-a-votre-place",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/bringing-ai-agents-with-lifelike-avatars-and-natural-voices-into-microsoft-teams-meetings-image-header-new-edited.jpg?resize=1600,900&key=b31e97a4",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Avatar",
+          "Voix",
+          "Teams"
+        ]
+      },
+      "titre_tiktok": "Une IA [[à visage humain]] dans Teams",
+      "texte_tiktok": "Microsoft montre un agent IA avec un avatar réaliste qui parle, présente et répond en réunion Teams. Simple démo : ni prix ni date.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Un service qui crée des applis par IA ferme ses portes",
+      "categorie": "TECH",
+      "texte": "Anything, un service où l'on créait des applis en décrivant ce qu'on voulait, ferme un an après avoir été valorisé 100 millions de dollars. L'éditeur sera coupé le 11 décembre, l'hébergement le 4 janvier, et tout sera effacé après le 4 mars. Tu peux tout exporter en un fichier ZIP ; Anything conseille de passer chez son concurrent Replit.",
+      "lien": "https://techcrunch.com/2026/12/06/vibe-coding-startup-anything-shuts-down-its-ai-app-builder-a-year-after-reaching-100m-valuation/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/anything-ai.jpg?resize=1200,866",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "4 mars",
+        "legende": "dernier délai pour exporter"
+      },
+      "titre_tiktok": "Ton appli IA va [[disparaître]]",
+      "texte_tiktok": "Anything, qui créait des applis à partir d'une phrase, ferme. Les applis hébergées seront coupées le 4 janvier : exporte tout avant le 4 mars.",
+      "meme_aprem": "sticker:this is fine",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Un théâtre anglais fête ses 50 ans avec une signature manuscrite",
+      "categorie": "UI/UX",
+      "texte": "Le studio DixonBaxi a refait l'identité du Royal Exchange Theatre de Manchester : le mot « Exchange » écrit à la main en vert menthe, coincé entre des lettres capitales très rigides. Chaque spectacle reçoit sa propre couleur et son humeur (magenta « électrique », bleu « poétique »…) et une grille d'affiches qui se reconstruit autour de lui.",
+      "lien": "https://abduzeedo.com/branding-royal-exchange-theatre-identity-dixonbaxi",
+      "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_1600_88.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Menthe",
+          "Script",
+          "Affiches"
+        ]
+      },
+      "titre_tiktok": "Un théâtre signe [[à la main]]",
+      "texte_tiktok": "Pour ses 50 ans, le Royal Exchange Theatre de Manchester adopte un logo manuscrit vert menthe et une couleur différente pour chaque spectacle.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Un skill qui chasse les petits bugs que personne ne voit",
+      "categorie": "COMMU",
+      "texte": "last-mile est un skill pour assistants de code : pointe-le sur un écran déjà dessiné et il le teste comme un vrai utilisateur. Il repère les boutons trop proches pour un pouce, un bandeau qui pousse le formulaire, la touche Entrée qui ne valide pas ou des coins arrondis mal emboîtés, puis corrige et montre l'avant/après. 97 étoiles sur GitHub en une semaine.",
+      "lien": "https://github.com/AnimaEcho/last-mile",
+      "image": "https://raw.githubusercontent.com/AnimaEcho/last-mile/HEAD/skills/last-mile/references/refs/audit.png",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Boutons",
+          "Formulaires",
+          "Coins"
+        ]
+      },
+      "ou": "github.com/AnimaEcho/last-mile",
+      "titre_tiktok": "Ton IA peaufine [[tes écrans]]",
+      "texte_tiktok": "Le skill last-mile teste ton interface comme un vrai utilisateur : boutons trop proches, mise en page qui saute, coins mal arrondis. Puis il corrige.",
+      "cadrage": "entier"
+    },
+    {
+      "titre": "Le million des maths attendra",
+      "categorie": "IA",
+      "texte": "L'Institut Clay salue « un moment historique » : la preuve de l'hypothèse de Riemann, l'une des grandes énigmes des maths, signée Levent Alpöge, mathématicien chez Anthropic, avec l'aide de Claude. Elle a été vérifiée par ordinateur. Mais le prix d'un million de dollars ne sera versé que lorsque des mathématiciens l'auront comprise et acceptée.",
+      "lien": "https://the-decoder.com/clay-mathematics-institute-calls-the-riemann-proof-a-moment-of-enormous-historic-significance-but-wont-pay-until-humans-understand-it/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/riemann_synthwave-1200x670.png",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "1 M$",
+        "legende": "de prix, pas encore versé"
+      },
+      "titre_tiktok": "Le [[million de dollars]] des maths attend",
+      "texte_tiktok": "Une preuve de l'hypothèse de Riemann, faite avec Claude, a été vérifiée par ordinateur. Le prix d'un million attendra que des humains la comprennent.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Framer fabrique tes carrousels tout seul",
+      "categorie": "UI/UX",
+      "texte": "Framer, l'outil pour créer des sites sans coder, ajoute un effet Carrousel : applique-le à n'importe quel groupe d'éléments et tu obtiens un diaporama avec pagination, aimantation et glisser au doigt. Tu dessines tes propres flèches et points de navigation directement sur la page, ou tu demandes à l'agent IA de Framer de le faire pour toi.",
+      "lien": "https://www.framer.com/updates/carousel-effect",
+      "image": "https://framerusercontent.com/images/9ABuRh7sHozOYXEJP7OHbD0G0.webp?width=2048&height=1150",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Carrousel",
+          "Swipe",
+          "Framer"
+        ]
+      },
+      "ou": "Framer → menu Effets → Carousel",
+      "titre_tiktok": "Framer crée [[tes carrousels]]",
+      "texte_tiktok": "Nouvel effet Carrousel dans Framer : un diaporama qui glisse au doigt, avec tes propres boutons. L'agent IA de Framer peut le monter pour toi.",
+      "cadrage": "entier"
+    },
+    {
+      "titre": "Tes plugins ChatGPT se modifient sans discuter",
+      "categorie": "IA",
+      "texte": "ChatGPT ajoute un éditeur visuel pour les plugins (des paquets de consignes et de skills qu'on ajoute à l'assistant) : tu changes une consigne, corriges un fichier de référence, renommes le plugin ou ajoutes un skill, sans lancer de conversation. Il faut avoir le droit de modifier le plugin.",
+      "lien": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+      "image": false,
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Plugins",
+          "Skills",
+          "Éditer"
+        ]
+      },
+      "ou": "ChatGPT → Plugins → ••• → Modifier"
+    },
+    {
+      "titre": "Une IA découpe une affiche en calques",
+      "categorie": "COMMU",
+      "texte": "Ming-Image Design-Layer, une IA gratuite publiée par inclusionAI (le labo d'IA d'Ant Group, la maison mère d'Alipay), prend une affiche ou un visuel aplati et le rend en calques transparents, un par objet, dans le bon ordre. Elle sait aussi découper un personnage en parties (bras, vêtements…) prêtes à animer. 230 « j'aime » sur Hugging Face ; il faut un gros ordinateur.",
+      "lien": "https://huggingface.co/inclusionAI/Ming-Image-0.2-Design-Layer",
+      "image": "https://raw.githubusercontent.com/inclusionAI/Ming-Image/HEAD/assets/model_cards/ming-image-0.2-design-layer-poster.webp",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Calques",
+          "PNG",
+          "Rigging"
+        ]
+      },
+      "ou": "huggingface.co/inclusionAI/Ming-Image-0.2-Design-Layer",
+      "titre_tiktok": "Ton affiche [[en calques]]",
+      "texte_tiktok": "Ming-Image Design-Layer, IA gratuite, transforme une affiche aplatie en calques séparés, et découpe un personnage en pièces prêtes à animer.",
+      "cadrage": "entier"
+    },
+    {
+      "titre": "Une planche d'inspiration d'interfaces en une phrase",
+      "categorie": "COMMU",
+      "texte": "Magpie Moodboard est un plugin pour Claude Code : décris ton projet (« appli de banque pour freelances, sur iPhone ») et il assemble une planche de vraies interfaces piochées dans Mobbin, Refero, Lazyweb et Awwwards, avec une note « quoi emprunter » sur chaque image. Il faut tes propres comptes sur ces sites.",
+      "lien": "https://github.com/raoufb3n/magpie-moodboard",
+      "image": "https://magpiemoodboard.tech/share.jpg?v=2",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Moodboard",
+          "UI",
+          "Références"
+        ]
+      },
+      "ou": "github.com/raoufb3n/magpie-moodboard · magpiemoodboard.tech"
+    }
+  ],
+  "tiktok": [
+    1,
+    2,
+    3,
+    4,
+    5,
+    6,
+    7
+  ],
+  "couverture_tiktok": "Trois IA avaient 77 heures pour [[faire fortune]]…",
+  "teaser": 2,
+  "tiktok_aprem": [
+    8,
+    9,
+    10,
+    11,
+    12,
+    13,
+    15
+  ],
+  "couverture_tiktok_aprem": "Une IA va-t-elle toucher [[un million de dollars]] ?",
+  "teaser_aprem": 12
+}
