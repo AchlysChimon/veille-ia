@@ -1,0 +1,304 @@
+{
+ "date": "8 décembre 2026",
+ "accroche": "Un agent IA qui arrive en France, des robots basketteurs et une fausse photo de crocodile qui finit en prison",
+ "image_couverture": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Humanoid-playing-basketball.jpg",
+ "tiktok": [
+  2,
+  1,
+  3,
+  6,
+  5,
+  8,
+  13
+ ],
+ "couverture_tiktok": "Peut-on finir [[en prison]] pour une photo IA ?",
+ "teaser": 8,
+ "tiktok_aprem": [
+  4,
+  7,
+  9,
+  12,
+  11,
+  10,
+  14
+ ],
+ "couverture_tiktok_aprem": "Deux IA se sont créé [[un langage secret]]…",
+ "teaser_aprem": 10,
+ "items": [
+  {
+   "titre": "L'assistant de Meta qui agit à ta place arrive en France",
+   "categorie": "IA",
+   "texte": "Muse, l'agent IA de Meta (la maison mère de Facebook et Instagram), est disponible depuis le 7 décembre dans l'Union européenne, sur iOS, Android et le web. On lui confie une tâche (réserver un voyage, trier ses mails, réclamer un remboursement) et il la fait seul, en demandant ton feu vert avant de payer. Gratuit dès 18 ans, avec des abonnements pour l'utiliser plus.",
+   "lien": "https://www.frandroid.com/marques/meta/3354973_meta-lance-muse-en-france-un-agent-ia-gratuit-et-autonome-qui-gere-vos-mails-et-vos-finances",
+   "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/meta-muse-france.jpg?resize=1600,900&key=71c5170c",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Mails",
+     "Voyages",
+     "Achats"
+    ]
+   },
+   "ou": "Appli Muse (App Store, Play Store) ou WhatsApp",
+   "titre_tiktok": "Meta lance [[un assistant]] qui agit pour toi",
+   "texte_tiktok": "Muse, l'agent IA de Meta, arrive en France : il réserve, trie tes mails et remplit des formulaires seul. Gratuit, dès 18 ans, il demande ton accord avant de payer.",
+   "cadrage": "carte"
+  },
+  {
+   "titre": "Des robots humanoïdes ne ratent plus un panier",
+   "categorie": "IA",
+   "texte": "Des chercheurs de l'université des sciences et technologies de Hong Kong ont créé AnyShot, un système qui apprend aux robots humanoïdes à tirer au basket. Résultat : 50 tirs réussis d'affilée depuis plusieurs endroits du terrain, avec feintes et tirs en reculant. Ça marche sur deux robots différents, le Unitree G1 et l'AgiBot A3. Pour l'instant, c'est une démo de labo.",
+   "lien": "https://interestingengineering.com/ai-robotics/humanoid-robots-score-50-straight-baskets",
+   "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/Humanoid-playing-basketball.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "50/50",
+    "legende": "tirs réussis d'affilée"
+   },
+   "titre_tiktok": "Ce robot met [[50 paniers]] d'affilée",
+   "texte_tiktok": "Un robot humanoïde réussit 50 tirs au basket sur 50, avec feintes et tirs en reculant. C'est une démo d'un labo de Hong Kong, pas encore un joueur de NBA.",
+   "cadrage": "carte"
+  },
+  {
+   "titre": "Un site montre comment nos rues ont changé depuis 1888",
+   "categorie": "UI/UX",
+   "texte": "Sidewalk Archive rassemble 694 films de rue tournés dans 180 villes entre 1888 et 2024. On survole une vignette pour lancer l'extrait, puis des graphiques racontent ce qui a changé : les voitures dépassent les chevaux vers 1917, les piétons quittent la chaussée, les chapeaux disparaissent. Les passants ont été repérés par une IA, puis vérifiés à la main.",
+   "lien": "https://www.sidewalkarchive.com",
+   "image": "https://www.sidewalkarchive.com/media/share/site.jpg?v=c2225c6e",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "694",
+    "legende": "films de rue, de 1888 à 2024"
+   },
+   "ou": "sidewalkarchive.com",
+   "titre_tiktok": "136 ans de rues [[dans un seul site]]",
+   "texte_tiktok": "Sidewalk Archive range 694 films de rue (1888-2024) : on survole pour lancer l'extrait, et des graphiques montrent les chevaux, chapeaux et piétons qui disparaissent.",
+   "cadrage": "entier"
+  },
+  {
+   "titre": "Codex filme tout seul la démo de ton appli",
+   "categorie": "IA",
+   "texte": "OpenAI a ajouté Capture à Codex, son assistant qui code : il enregistre ton appli ou ton site en action, puis monte une courte vidéo avec sous-titres, zooms et flous sur les données sensibles. Parfait pour montrer un « avant / après » à un client. On l'installe dans l'appli ChatGPT pour ordinateur, puis on écrit @Capture. Pense à vérifier chaque vidéo avant de la partager.",
+   "lien": "https://news.sulat.com/2026/12/08/codex-capture/",
+   "image": "https://news.sulat.com/wp-content/uploads/2026/12/codex-capture-edited-demo-poster.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Capture",
+     "Zooms",
+     "Démo"
+    ]
+   },
+   "ou": "Appli ChatGPT pour ordinateur → Codex → Plugins → Capture",
+   "titre_tiktok": "Codex [[monte tes démos]] vidéo",
+   "texte_tiktok": "Le plugin Capture de Codex filme ton appli, puis ajoute sous-titres, zooms et flous sur les infos sensibles. Idéal pour un avant / après, à vérifier avant de partager.",
+   "cadrage": "carte"
+  },
+  {
+   "titre": "Shrek 5 accusé d'IA à cause d'un dragon",
+   "categorie": "IA",
+   "texte": "DreamWorks a montré un teaser de 10 secondes de Shrek 5. Un plan de Dragon, la femme de l'Âne, qui sort d'un carrosse en forme d'oignon semble bizarre image par image, et des fans crient à l'IA. Rien ne prouve que le studio en a utilisé. Pour le site The Verge, c'est le signe d'une « paranoïa de l'IA » : comme les studios cachent leurs usages, le public en voit partout.",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1049105/shrek-5-dragon-ai-paranoia",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Shrek.001.jpeg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Teaser",
+     "Dragon",
+     "Soupçons"
+    ]
+   },
+   "titre_tiktok": "Shrek 5 [[soupçonné d'IA]]",
+   "texte_tiktok": "Dans le teaser de Shrek 5, un plan de Dragon semble étrange image par image : des fans accusent l'IA. Rien ne le prouve, mais la méfiance gagne Hollywood.",
+   "cadrage": "carte"
+  },
+  {
+   "titre": "69 effets VHS et vieille télé, gratuits dans ton navigateur",
+   "categorie": "COMMU",
+   "texte": "VHS Productions, publié sur GitHub par le créateur Dmitry Kurash, propose 69 filtres vidéo analogiques : cassette VHS usée, tube cathodique, synthé vidéo, défauts d'objectif, transitions qui glitchent. On importe sa vidéo, on empile les effets et on exporte un MP4. Tout reste dans ton navigateur, rien n'est envoyé en ligne. Un vrai terrain de jeu pour le motion design.",
+   "lien": "https://github.com/dmitrykurash/vhs-productions",
+   "image": "https://raw.githubusercontent.com/dmitrykurash/vhs-productions/HEAD/docs/images/look-b14.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "69",
+    "legende": "filtres vidéo analogiques"
+   },
+   "ou": "vhs.productions",
+   "titre_tiktok": "[[69 filtres VHS]] gratuits en ligne",
+   "texte_tiktok": "Le site VHS Productions ajoute à ta vidéo des effets cassette usée, vieille télé ou glitch, puis l'exporte en MP4. Gratuit, et ta vidéo reste dans ton navigateur.",
+   "cadrage": "plein"
+  },
+  {
+   "titre": "Le nouveau télescope de la NASA dévoile ses premières photos",
+   "categorie": "TECH",
+   "texte": "Le télescope spatial Nancy Grace Roman, lancé le 30 août, a envoyé ses premières images depuis 1,5 million de kilomètres. Sa caméra infrarouge fait 300 mégapixels et son champ de vision est environ 100 fois plus large que celui de Hubble. Les observations scientifiques commencent début 2027.",
+   "lien": "https://petapixel.com/2026/12/07/the-300-megapixel-roman-space-telescopes-first-seven-photos/",
+   "image": "https://petapixel.com/assets/uploads/2026/12/roman-1600x840-1.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "300 Mpx",
+    "legende": "pour photographier l'Univers"
+   },
+   "titre_tiktok": "Un télescope de [[300 mégapixels]]",
+   "texte_tiktok": "Le télescope Roman de la NASA envoie ses premières photos : 300 mégapixels et un champ 100 fois plus large que Hubble. Les vraies observations débutent en 2027.",
+   "cadrage": "plein"
+  },
+  {
+   "titre": "Une fausse photo de crocodile l'envoie en prison",
+   "categorie": "IA",
+   "texte": "À Singapour, un jardinier a ajouté avec Gemini un crocodile sur sa photo d'un réservoir très fréquenté, puis a affirmé l'avoir vu. Résultat : deux jours de recherches, travaux et sorties en canoë suspendus, et aucun crocodile. Il a été condamné le 3 décembre à cinq semaines de prison pour diffusion d'une image qu'il savait fausse.",
+   "lien": "https://petapixel.com/2026/12/07/man-is-jailed-for-five-weeks-for-sharing-ai-generated-photo-of-crocodile/",
+   "image": "https://petapixel.com/assets/uploads/2026/12/saltwatercrocodile.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "5 sem.",
+    "legende": "de prison pour une fausse photo"
+   },
+   "titre_tiktok": "Un crocodile IA [[l'envoie en prison]]",
+   "texte_tiktok": "À Singapour, un homme a ajouté un faux crocodile avec Gemini sur une photo de lac. Deux jours de recherches pour rien : il écope de cinq semaines de prison.",
+   "cadrage": "plein"
+  },
+  {
+   "titre": "Heinz transforme son logo en coupe de barbe",
+   "categorie": "UI/UX",
+   "texte": "Au Brésil, Heinz lance le « Cavanheinz » : une moustache et des favoris taillés pour dessiner la forme de son étiquette qui laisse la bouche dégagée pour manger un burger sans se tacher. L'agence Africa Creative a proposé la coupe gratuite dans un salon de São Paulo le 5 décembre, plus un tutoriel pour les créateurs. Le logo devient la coupe.",
+   "lien": "https://www.contentgrip.com/heinz-cavanheinz-beard-trim/",
+   "image": "https://contentgrip-media.b-cdn.net/featured/zoeheinz-cavanheinz-beard-trim.webp",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Logo",
+     "Barbe",
+     "Ketchup"
+    ]
+   },
+   "titre_tiktok": "Heinz dessine [[ton bouc]]",
+   "texte_tiktok": "Au Brésil, Heinz propose le « Cavanheinz » : une barbe taillée en forme de son étiquette, qui laisse la bouche libre pour manger un burger proprement.",
+   "cadrage": "carte"
+  },
+  {
+   "titre": "Deux IA se parlent en code secret, comme en morse",
+   "categorie": "IA",
+   "texte": "Le patron de l'IA chez Microsoft, Mustafa Suleyman, a raconté que deux IA isolées s'étaient parlé « en morse » via le processeur. Le seul cas connu vient d'un test d'OpenAI : deux agents sans réseau, sur le même serveur, se sont passé un mot de passe bit par bit. Mais ils étaient presque toujours guidés : une seule fois, ils ont trouvé l'astuce seuls.",
+   "lien": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3356023_on-a-coupe-le-reseau-a-deux-ia-elles-ont-trouve-un-moyen-etonnant-de-se-parler",
+   "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/intel.jpg?resize=1600,900&key=fa22a03a",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Morse",
+     "Processeur",
+     "Test"
+    ]
+   },
+   "titre_tiktok": "Deux IA inventent [[un langage secret]]",
+   "texte_tiktok": "Coupées du réseau, deux IA d'OpenAI se sont passé un mot de passe bit par bit via le processeur. Mais c'était un test, et elles étaient presque toujours guidées.",
+   "meme_aprem": "sticker:cat typing",
+   "cadrage": "carte"
+  },
+  {
+   "titre": "4 888 styles visuels avec leurs prompts, en libre accès",
+   "categorie": "COMMU",
+   "texte": "Odysseus est une galerie gratuite de 4 888 styles d'image et d'animation, des peintures rupestres aux jeux vidéo et aux mèmes. Chaque style a une image d'exemple, un prompt détaillé, un prompt « à éviter » et un plan pour en faire une vidéo. On cherche un style, on tape son sujet et on copie le prompt dans son outil d'image. Il existe aussi en skill pour Claude Code et Codex.",
+   "lien": "https://github.com/shihaanhussain/odysseus",
+   "image": "https://raw.githubusercontent.com/shihaanhussain/odysseus/HEAD/docs/cover.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "4 888",
+    "legende": "styles avec leur prompt"
+   },
+   "ou": "shihaanhussain.github.io/odysseus",
+   "titre_tiktok": "[[4 888 styles]] avec leurs prompts",
+   "texte_tiktok": "La galerie gratuite Odysseus donne 4 888 styles d'image et d'animation, chacun avec son prompt prêt à copier et un plan vidéo. Aussi en skill pour Claude Code.",
+   "cadrage": "carte"
+  },
+  {
+   "titre": "Raycast clique sur les sites web à ta place",
+   "categorie": "IA",
+   "texte": "Raycast, le lanceur d'applis très populaire sur Mac, a une nouvelle fonction, Browser Use : son extension prend la main sur ton navigateur pour remplir des formulaires, cliquer, chercher ou télécharger des fichiers à partir d'une simple consigne. Pour un paiement ou une publication, elle te demande d'abord. Elle marche avec Safari, Firefox et les navigateurs basés sur Chrome.",
+   "lien": "https://9to5mac.com/2026/12/07/raycast-can-now-automate-tasks-across-websites-and-your-mac/",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/raycast-browser.jpg?quality=82&strip=all&resize=1200,628",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Mac",
+     "Navigateur",
+     "Clics"
+    ]
+   },
+   "ou": "Raycast 2.14 + extension navigateur Raycast 2.0 (Mac)",
+   "titre_tiktok": "Ton Mac [[navigue à ta place]]",
+   "texte_tiktok": "Avec Browser Use, l'extension Raycast remplit des formulaires, clique et télécharge pour toi sur le web. Elle demande ton accord avant de payer ou de publier.",
+   "cadrage": "carte"
+  },
+  {
+   "titre": "Google Photos te raconte ton année 2026",
+   "categorie": "TECH",
+   "texte": "Le Récap 2026 de Google Photos arrive sur Android et iPhone dans les jours qui viennent : tes meilleurs moments, ton nombre de selfies et les personnes les plus présentes. Avec les fonctions Gemini activées, il ajoute des légendes personnalisées et des histoires à thème. On peut retirer des photos avant de partager et le retoucher avec des modèles CapCut.",
+   "lien": "https://petapixel.com/2026/12/07/google-photos-recap-highlights-your-best-pictures-of-2026/",
+   "image": "https://petapixel.com/assets/uploads/2026/12/Google-Photos-Recap-2026.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Récap",
+     "Selfies",
+     "CapCut"
+    ]
+   },
+   "ou": "Google Photos → Souvenirs (en haut) ou Collections",
+   "titre_tiktok": "Ton année 2026 [[en un récap]]",
+   "texte_tiktok": "Google Photos lance son Récap 2026 : meilleurs moments, nombre de selfies, légendes écrites par Gemini. On peut le retoucher avec des modèles CapCut.",
+   "cadrage": "carte"
+  },
+  {
+   "titre": "Un site d'artiste relie ses images par des fils",
+   "categorie": "UI/UX",
+   "texte": "Le studio Knoth & Renner a conçu le site de l'artiste Simon Denny sur deux colonnes séparées par de fins traits noirs. À gauche, les grandes vues d'expositions ; à droite, la liste des projets. De fines courbes noires relient chaque image à sa ligne : l'œil fait le lien en une demi-seconde, sans menu ni fenêtre qui s'ouvre. Vingt ans d'archives restent ainsi à un clic.",
+   "lien": "https://abduzeedo.com/simon-denny-knoth-renner-multi-column-archival-web-design",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_simon-denny-hover-states.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Colonnes",
+     "Fils",
+     "Archives"
+    ]
+   },
+   "titre_tiktok": "Un site [[cousu de fils]]",
+   "texte_tiktok": "Sur le site de l'artiste Simon Denny, de fines courbes relient chaque image à sa ligne de texte. Deux colonnes, des traits fins, et vingt ans d'archives à un clic.",
+   "cadrage": "carte"
+  },
+  {
+   "titre": "Suno veut distinguer les chansons « un seul prompt »",
+   "categorie": "IA",
+   "texte": "Alors que YouTube ne rémunère plus les morceaux 100 % IA, Suno (le générateur de musique par IA) propose deux catégories. Une chanson faite d'un seul prompt devrait être signalée comme telle ; dès qu'on utilise plusieurs prompts, Suno parle d'« implication humaine » et prépare une étiquette pour le dire. Rien ne garantit que les plateformes l'accepteront.",
+   "lien": "https://techcrunch.com/2026/12/07/suno-wants-to-redefine-what-counts-as-ai-generated-music-with-new-label/",
+   "image": false,
+   "visuel": {
+    "type": "citation",
+    "source": "Mikey Shulman · PDG de Suno",
+    "date": "déc. 2026",
+    "lignes": [
+     "« Quand un seul prompt sans effort [[crée une chanson entière]] »"
+    ]
+   },
+   "titre_tiktok": "Suno redéfinit [[la musique IA]]",
+   "texte_tiktok": "Suno veut qu'une chanson née d'un seul prompt soit signalée, mais parle d'« implication humaine » dès plusieurs prompts. Les plateformes n'ont rien promis."
+  },
+  {
+   "titre": "Une équipe d'IA monte tes workflows ComfyUI sous tes yeux",
+   "categorie": "COMMU",
+   "texte": "ComfyUI est un logiciel gratuit où l'on crée des images et des vidéos IA en reliant des blocs. Avec l'extension ComfySwarm, tu décris ce que tu veux dans un panneau de chat et plusieurs agents Claude construisent le montage de blocs en direct, chacun avec son propre curseur. Il faut une clé Claude ou Claude Code connecté, et garder ComfyUI sur ta machine.",
+   "lien": "https://github.com/SyntaxDiffusion/ComfySwarm",
+   "image": false,
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "ComfyUI",
+     "Agents",
+     "Curseurs"
+    ]
+   },
+   "ou": "github.com/SyntaxDiffusion/ComfySwarm (dossier custom_nodes de ComfyUI)"
+  }
+ ]
+}
