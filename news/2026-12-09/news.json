@@ -1,0 +1,304 @@
+{
+ "date": "9 décembre 2026",
+ "accroche": "Gemini découpe tes images en calques, une IA tourne 45 secondes de film et GTA VI débarque sans console",
+ "image_couverture": "https://techcrunch.com/wp-content/uploads/2026/12/pdf-page-002-image-01.jpeg",
+ "items": [
+  {
+   "titre": "Gemini découpe tes images en calques",
+   "categorie": "IA",
+   "texte": "Google lance Nano Banana 3, son nouveau modèle d'images. Il sépare une photo en calques (fond, objets, texte), crée des fonds transparents, change une couleur avec un code hexadécimal ou une police en la nommant. On touche un objet pour le modifier sans abîmer le reste. Gratuit dans l'appli Gemini ; dans Docs et Slides, c'est réservé aux abonnés payants.",
+   "lien": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/nano-banana-3/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/pdf-page-002-image-01.jpeg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Calques",
+     "Fond transparent",
+     "Code hex"
+    ]
+   },
+   "ou": "Appli Gemini, Google Search, Adobe, Figma Weave",
+   "titre_tiktok": "Gemini découpe tes images [[en calques]]",
+   "texte_tiktok": "Nano Banana 3 sépare fond, objets et texte en calques, et crée des fonds transparents. Gratuit dans l'appli Gemini, réservé aux abonnés dans Docs et Slides."
+  },
+  {
+   "titre": "Une IA tourne 45 secondes de film d'un coup",
+   "categorie": "IA",
+   "texte": "Alibaba, le géant chinois du commerce en ligne, lance HappyWan, un générateur de vidéos qui crée jusqu'à 45 secondes en une seule fois, avec dialogues, musique et changements de plan. La plupart des outils s'arrêtent vers 15 secondes. On peut lui donner jusqu'à 70 références (images, vidéos, sons). Payant : environ 8 $ les 45 secondes en 1080p.",
+   "lien": "https://technode.com/2026/12/08/alibaba-unveils-happywan-ai-video-model-with-up-to-45-seconds-of-video-generation-in-a-single-run/",
+   "image": "https://technode.com/wp-content/uploads/2026/12/happywan-1.png",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "45 s",
+    "legende": "de vidéo en une seule fois"
+   },
+   "ou": "fal.ai → HappyWan",
+   "titre_tiktok": "[[45 secondes]] de vidéo IA d'un coup",
+   "texte_tiktok": "HappyWan, l'IA vidéo d'Alibaba, crée jusqu'à 45 secondes avec dialogues, musique et plusieurs plans. Payant : environ 8 $ la vidéo en 1080p."
+  },
+  {
+   "titre": "Canva confie tes designs à Cora",
+   "categorie": "UI/UX",
+   "texte": "Canva lance Cora, un nouvel assistant IA qui crée affiches, présentations, sites, vidéos ou tableaux à partir d'une simple demande, même formulée à l'oral. Il connaît les modèles, polices et animations de Canva et respecte ta charte graphique. Tout reste modifiable dans l'éditeur. Il arrive à partir de cette semaine, pour les comptes gratuits comme payants.",
+   "lien": "https://techcrunch.com/2026/12/08/canva-launches-cora-a-new-ai-assistant-after-layoffs-and-slowing-growth/",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Templates.png",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Affiches",
+     "Sites",
+     "Vidéos"
+    ]
+   },
+   "ou": "Canva → assistant Cora",
+   "titre_tiktok": "[[Cora]] devient le designer IA de Canva",
+   "texte_tiktok": "Cora crée affiches, présentations, sites ou vidéos à partir d'une simple demande, et tout reste modifiable. Il arrive cette semaine, même sur les comptes gratuits.",
+   "cadrage": "entier"
+  },
+  {
+   "titre": "Une photo devient une pièce 3D où lancer des ballons",
+   "categorie": "COMMU",
+   "texte": "Playbanana3, un projet gratuit publié sur GitHub, transforme une image et ses cartes de profondeur créées par Nano Banana 3 en scène 3D. On tourne autour, on change la lumière, on lance des ballons de basket ou de peinture qui rebondissent sur les murs, puis on exporte le décor pour Blender. Tout tourne dans le navigateur, avec des scènes d'exemple prêtes à tester.",
+   "lien": "https://github.com/xikhar/playbanana3",
+   "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/main/news/2026-12-09/playbanana3.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Photo",
+     "→ 3D",
+     "Ballons"
+    ]
+   },
+   "ou": "xikhar.github.io/playbanana3",
+   "titre_tiktok": "Ta photo devient [[une scène 3D]]",
+   "texte_tiktok": "Ce site gratuit transforme une image en pièce 3D : tu tournes autour, tu changes la lumière et tu lances des ballons. Des exemples sont prêts à tester.",
+   "cadrage": "carte"
+  },
+  {
+   "titre": "Gemini transforme tes notes en BD",
+   "categorie": "IA",
+   "texte": "Gemini Notebook, l'espace de Google pour ranger notes et sources, sait maintenant en tirer une bande dessinée. Elle raconte une histoire ou explique une notion clé. On choisit le style, la langue, le format et la longueur, puis on retouche avec « Revise ». Ça marche sur le web, Android et iOS ; Google n'a pas précisé si c'est gratuit ni dans quels pays.",
+   "lien": "https://blog.google/innovation-and-ai/products/gemini-notebook/comic/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/blog_hero_comics_2784x1566.max-1440x810.png",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Notes",
+     "→ BD"
+    ]
+   },
+   "ou": "Gemini Notebook → panneau Studio → Comic",
+   "titre_tiktok": "Tes notes deviennent [[une BD]]",
+   "texte_tiktok": "Dans Gemini Notebook, l'option Comic transforme tes notes en bande dessinée, dans le style et la langue de ton choix. Sur web, Android et iOS.",
+   "cadrage": "carte"
+  },
+  {
+   "titre": "GTA VI se joue sur une TV Samsung, sans console",
+   "categorie": "TECH",
+   "texte": "Grand Theft Auto VI arrive sur certaines TV connectées Samsung grâce au jeu en streaming de Xbox (Xbox Cloud Gaming). Il suffit d'avoir le jeu, une manette Bluetooth et une bonne connexion internet. On joue avec l'abonnement Game Pass, en achetant du temps de jeu ou gratuitement avec des pubs. Seuls certains modèles de TV sont compatibles.",
+   "lien": "https://www.theverge.com/news/1052113/grand-theft-auto-6-xbox-cloud-gaming-samsung-smart-tvs",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/11/gta6.png",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "GTA VI",
+     "TV",
+     "Sans console"
+    ]
+   },
+   "ou": "TV Samsung → appli Xbox",
+   "titre_tiktok": "[[GTA VI]] sans console sur ta TV",
+   "texte_tiktok": "Sur certaines TV Samsung, GTA VI se joue en streaming via Xbox, avec juste le jeu et une manette Bluetooth. Une option gratuite avec pubs existe.",
+   "cadrage": "plein"
+  },
+  {
+   "titre": "Le New York Times attaque Grok en justice",
+   "categorie": "IA",
+   "texte": "Le grand quotidien américain porte plainte contre SpaceX, l'entreprise d'Elon Musk qui développe le chatbot Grok. Il l'accuse d'avoir entraîné son IA sur ses articles sans payer et d'en recracher des passages mot pour mot. Le journal avait déjà attaqué OpenAI, Microsoft et Perplexity pour les mêmes raisons. SpaceX n'a pas encore répondu.",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1051811/nyt-sues-elon-musks-spacex-grok-copyright",
+   "image": false,
+   "visuel": {
+    "type": "citation",
+    "source": "Plainte du New York Times · 8 déc. 2026",
+    "date": "8 déc. 2026",
+    "lignes": [
+     "“The existence of generative AI technology and independent journalism are [[not mutually exclusive]].”"
+    ]
+   },
+   "titre_tiktok": "Le New York Times [[attaque Grok]]",
+   "texte_tiktok": "Le journal accuse SpaceX d'avoir entraîné Grok sur ses articles sans payer et d'en recopier des passages mot pour mot. SpaceX n'a pas encore répondu.",
+   "image_tiktok": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/gettyimages-2297254919.jpg?quality=90&strip=all&w=1200",
+   "cadrage": "carte"
+  },
+  {
+   "titre": "Air France-KLM change de nom et Internet rigole",
+   "categorie": "UI/UX",
+   "texte": "Le groupe Air France-KLM s'appelle désormais Aravel, un nom inventé qui évoque « l'art du voyage » et la Caravelle, premier avion de ligne à réaction court-courrier. Son « A » stylisé rappelle le nez d'un avion vu de dessus. Mais beaucoup trouvent que ça sonne comme une marque de lessive. Rassure-toi : Air France et KLM gardent leurs noms et leurs couleurs.",
+   "lien": "https://www.creativebloq.com/news/nobody-noticed-the-new-airfrance-klm-logos-clever-hidden-meaning",
+   "image": "https://cdn.mos.cms.futurecdn.net/2PnpWLskcDppjhD434WPoc-1920-80.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Aravel"
+    ]
+   },
+   "titre_tiktok": "Air France-KLM devient [[Aravel]]",
+   "texte_tiktok": "Le groupe change de nom, et Internet trouve que ça sonne comme une lessive. Les avions gardent leurs noms Air France et KLM.",
+   "meme": "sticker:laughing cat"
+  },
+  {
+   "titre": "Un film d'animation qui se calcule dans ton navigateur",
+   "categorie": "COMMU",
+   "texte": "Le créateur Michael Heina a publié « Last Autumn on Earth », une bande-annonce de 64 secondes rendue en direct dans le navigateur avec Three.js, une bibliothèque 3D pour le web. Il partage aussi le skill qui a servi à la faire : tu donnes une image à ton assistant de code (Claude, Codex, Cursor) et il bâtit une scène au rendu cinéma. Plus de 150 étoiles sur GitHub.",
+   "lien": "https://github.com/michaelheina/threejs-cinematic-skill-for-agents",
+   "image": "https://raw.githubusercontent.com/michaelheina/threejs-cinematic-skill-for-agents/HEAD/docs/images/hero.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "64 s",
+    "legende": "de film calculé en direct"
+   },
+   "ou": "michaelheina.com/lab/last-autumn-on-earth",
+   "titre_tiktok": "Un film qui [[tourne en direct]] sur le web",
+   "texte_tiktok": "Cette bande-annonce de 64 s est calculée en direct dans ton navigateur. Son créateur partage le skill pour que ton IA en fasse autant à partir d'une image.",
+   "cadrage": "plein"
+  },
+  {
+   "titre": "Roblox crée un jeu à partir d'une phrase",
+   "categorie": "IA",
+   "texte": "Avec Build, l'outil IA de Roblox sur mobile, on décrit un jeu (« une aventure douillette dans une forêt dense ») et il le fabrique, prêt à modifier et à partager, sans coder. Plus de 1,3 million de joueurs ont déjà publié plus de 300 000 jeux. Il arrive aux États-Unis après le Canada ou Singapour ; le reste du monde l'aura l'an prochain.",
+   "lien": "https://techcrunch.com/2026/12/08/roblox-brings-its-ai-game-creation-tool-build-to-the-us/",
+   "image": "https://cms-media.roblox.com/assets/fdd63f6f-f835-469b-84a3-233039eefe90.webp",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "300 000",
+    "legende": "jeux publiés avec Build"
+   },
+   "ou": "Appli Roblox → Build (États-Unis)",
+   "titre_tiktok": "Roblox crée ton jeu [[en une phrase]]",
+   "texte_tiktok": "L'outil Build de Roblox fabrique un jeu à partir d'une simple description, sans coder. Aux États-Unis maintenant, dans le reste du monde l'an prochain."
+  },
+  {
+   "titre": "Le prochain Spider-Verse est pensé pour l'IMAX",
+   "categorie": "UI/UX",
+   "texte": "La bande-annonce de Spider-Man: Beyond the Spider-Verse est sortie. C'est le premier long-métrage d'animation entièrement conçu au format IMAX 1.43:1, une image bien plus haute que d'habitude. Le producteur Chris Miller raconte que l'équipe n'avait jamais eu à gérer « autant de ciel ». Sortie au cinéma le 18 juin 2027.",
+   "lien": "https://www.creativebloq.com/news/spider-man-beyond-the-spider-verse-trailer-reveals-a-groundbreaking-first-for-animation",
+   "image": "https://cdn.mos.cms.futurecdn.net/3qxBXh6fLnAwmwoxJ7WCGX-1600-80.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "1.43:1",
+    "legende": "le format IMAX"
+   },
+   "titre_tiktok": "Spider-Verse passe [[en IMAX géant]]",
+   "texte_tiktok": "Le prochain Spider-Verse est le premier film d'animation entièrement conçu au format IMAX, bien plus haut que d'habitude. Sortie le 18 juin 2027.",
+   "cadrage": "plein"
+  },
+  {
+   "titre": "ChatGPT donne une adresse mail à ton assistant",
+   "categorie": "IA",
+   "texte": "Les Dots, les agents personnels de ChatGPT qui accomplissent des tâches à ta place, ont maintenant leur propre adresse e-mail. Tu peux transférer un contrat à relire ou mettre ton Dot en copie d'un échange pour qu'il cale une réunion. Disponible dès maintenant pour les abonnés Pro et Business, et « bientôt » pour les abonnés Plus.",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1052462/openais-dots-can-have-their-own-email-now",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/Family-scheduling.jpeg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Dot",
+     "@",
+     "Réunion calée"
+    ]
+   },
+   "ou": "ChatGPT → Dots (Pro et Business)",
+   "titre_tiktok": "Ton assistant ChatGPT a [[son adresse mail]]",
+   "texte_tiktok": "Mets ton Dot en copie d'un mail et il cale la réunion ou relit le contrat. Pour les abonnés Pro et Business, bientôt pour les abonnés Plus."
+  },
+  {
+   "titre": "Claude fabrique tes personnages 3D depuis le chat",
+   "categorie": "COMMU",
+   "texte": "Just Add Z est un plugin gratuit pour Claude Code. Tu tapes /3d et un atelier s'ouvre : il transforme des dessins en personnage 3D, lui ajoute un squelette, l'anime à partir d'une phrase (« une marche lente et lourde ») et exporte pour les moteurs de jeu. Les moteurs gratuits tournent sur ton PC, et une démo sans IA s'essaie dans le navigateur.",
+   "lien": "https://github.com/lurkar/just-add-z",
+   "image": "https://raw.githubusercontent.com/lurkar/just-add-z/HEAD/docs/screen-model.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "/3d",
+     "Squelette",
+     "Animation"
+    ]
+   },
+   "ou": "github.com/lurkar/just-add-z",
+   "titre_tiktok": "Ton dessin devient [[un perso 3D animé]]",
+   "texte_tiktok": "Avec le plugin Just Add Z, Claude Code transforme tes dessins en personnage 3D et l'anime à partir d'une phrase. Gratuit, sur ton PC.",
+   "cadrage": "carte"
+  },
+  {
+   "titre": "Lego imprime en 3D une horloge qui tourne vraiment",
+   "categorie": "TECH",
+   "texte": "Lego commence à fabriquer des pièces imprimées en 3D avec de petits mécanismes à l'intérieur. La dernière en date : l'horloge du nouveau set Clock Tower à 250 $, dont les aiguilles des heures et des minutes tournent à des vitesses différentes quand on tourne une seule molette. C'est seulement la troisième pièce de ce genre produite en série.",
+   "lien": "https://www.theverge.com/gadgets/1051747/lego-is-beginning-to-ship-3d-printed-parts-like-this-working-clock-gearbox",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/blt54cb90d1b34c7f80-11391_WEB_SEC05_NOBG_35c3c3.webp",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "3e",
+    "legende": "pièce Lego imprimée en 3D en série"
+   },
+   "titre_tiktok": "Lego [[imprime en 3D]] une vraie horloge",
+   "texte_tiktok": "Dans le set Clock Tower à 250 $, une pièce imprimée en 3D fait tourner les deux aiguilles avec une seule molette.",
+   "cadrage": "carte"
+  },
+  {
+   "titre": "Le patron de Netflix défend l'IA dans le film de Fincher",
+   "categorie": "IA",
+   "texte": "Ted Sarandos, codirigeant de Netflix, défend l'usage de l'IA dans « The Further Mis-Adventures of Cliff Booth », le film de David Fincher avec Brad Pitt. Selon lui, elle a rendu le film possible, pas seulement moins cher : rajeunir des acteurs coûtait 40 millions de dollars il y a cinq ans. Il ajoute que la plupart des critiques ne savent pas où elle a servi.",
+   "lien": "https://www.thewrap.com/creative-content/movies/ted-sarandos-ai-made-david-fincher-cliff-booth-possible/",
+   "image": "https://www.thewrap.com/wp-content/uploads/2026/12/Image-82.jpg",
+   "visuel": {
+    "type": "citation",
+    "source": "Ted Sarandos · Netflix",
+    "date": "7 déc. 2026",
+    "lignes": [
+     "“Not just faster, not just cheaper, but [[possible]].”"
+    ]
+   },
+   "titre_tiktok": "Netflix assume [[l'IA de Fincher]]",
+   "texte_tiktok": "Pour le patron de Netflix, l'IA a rendu possible le film Cliff Booth avec Brad Pitt, notamment pour rajeunir les acteurs. Il répond ainsi aux critiques."
+  },
+  {
+   "titre": "Le design du Spotify Wrapped décortiqué image par image",
+   "categorie": "UI/UX",
+   "texte": "Un développeur a mesuré image par image une vidéo d'écran du Spotify Wrapped 2026 pour en tirer un système de design complet : couleurs, typos, courbes d'animation et 29 composants qui fonctionnent. Une page vitrine permet de tout voir bouger, et la méthode se réutilise sur d'autres vidéos. Projet non officiel, déjà plus de 160 étoiles sur GitHub.",
+   "lien": "https://github.com/Dhaiwat10/spotify-wrapped-design-language",
+   "image": "https://raw.githubusercontent.com/Dhaiwat10/spotify-wrapped-design-language/HEAD/showcase.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "29",
+    "legende": "composants recréés"
+   },
+   "ou": "wrapped.dhaiwat.com",
+   "titre_tiktok": "Le design de Wrapped [[décortiqué]]",
+   "texte_tiktok": "Un développeur a recréé tout le design du Spotify Wrapped 2026 : couleurs, typos, animations et 29 composants. Gratuit et non officiel.",
+   "cadrage": "entier"
+  }
+ ],
+ "tiktok": [
+  1,
+  2,
+  3,
+  4,
+  7,
+  10,
+  6
+ ],
+ "couverture_tiktok": "Et si tu jouais à GTA VI [[sans console]] ?",
+ "teaser": 6,
+ "tiktok_aprem": [
+  5,
+  9,
+  11,
+  12,
+  13,
+  14,
+  15,
+  8
+ ],
+ "couverture_tiktok_aprem": "Pourquoi le nouveau nom d'Air France-KLM [[fait rire Internet]] ?",
+ "teaser_aprem": 8
+}
