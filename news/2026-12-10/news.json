@@ -1,0 +1,304 @@
+{
+  "date": "10 décembre 2026",
+  "accroche": "Midjourney dessine en direct, Claude repère un voisin de Pluton et des robots se battent en cage",
+  "image_couverture": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/REK-robot-fight-T800.jpg",
+  "tiktok": [
+    1,
+    7,
+    3,
+    4,
+    6,
+    8,
+    5
+  ],
+  "couverture_tiktok": "Une IA a-t-elle trouvé [[un voisin de Pluton]] ?",
+  "teaser": 5,
+  "tiktok_aprem": [
+    2,
+    9,
+    11,
+    12,
+    13,
+    15,
+    16,
+    10
+  ],
+  "couverture_tiktok_aprem": "Pourquoi Meta veut [[chasser une appli française]] de WhatsApp ?",
+  "teaser_aprem": 10,
+  "items": [
+    {
+      "titre": "Midjourney dessine pendant que tu écris",
+      "categorie": "IA",
+      "texte": "Midjourney, le générateur d'images préféré des créatifs, passe à la version 9. L'image se forme en direct pendant que tu tapes ton prompt, le texte dans les images devient enfin lisible (affiches, paragraphes) et un agrandissement en 4K arrive. V9 est le modèle par défaut depuis hier ; on peut revenir à la V8.2. Les anciens abonnés sans forfait ont 25 images V9 offertes.",
+      "lien": "https://dev.to/paullovelace/midjourney-v9-is-here-live-previews-a-4k-upscaler-and-a-thinking-mode-1ip6",
+      "image": "https://media2.dev.to/dynamic/image/width=1200,height=627,fit=cover,gravity=auto/https%3A%2F%2Ftoolscout-e2i.pages.dev%2Fimg%2Fmidjourney-v9-live-previews-4k-upscaler-thinking-mode-cover.webp",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Aperçu live",
+          "4K",
+          "Texte lisible"
+        ]
+      },
+      "ou": "midjourney.com → modèle V9 (par défaut)",
+      "titre_tiktok": "Midjourney dessine [[pendant que tu écris]]",
+      "texte_tiktok": "La V9 montre l'image en direct pendant que tu tapes, écrit enfin du texte lisible et agrandit en 4K. Les anciens abonnés ont 25 images offertes.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Gemini embauche des petits collègues dans Workspace",
+      "categorie": "IA",
+      "texte": "Google lance l'agent Gemini dans Gmail, Docs, Sheets et Drive : on lui donne un objectif, il enchaîne seul les étapes d'une appli à l'autre. Il arrive avec les « minis », de petits assistants colorés à qui confier une tâche récurrente ; ceux d'équipe ont même leur propre adresse mail. D'abord pour les nouveaux clients Business, les autres suivront dans les semaines à venir.",
+      "lien": "https://www.frandroid.com/marques/google/3358811_google-workspace-passe-aux-agents-gemini-enchaine-desormais-seul-vos-taches-dans-gmail-docs-et-sheets",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Screenshot-2026-12-08-at-4.09.26-PM.png?resize=1200,752",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Gmail",
+          "Docs",
+          "Sheets"
+        ]
+      },
+      "ou": "Google Workspace → Gemini (forfaits Business, déploiement progressif)",
+      "titre_tiktok": "Gemini t'offre [[des mini-collègues]]",
+      "texte_tiktok": "Dans Gmail, Docs et Sheets, l'agent Gemini enchaîne seul les tâches et des « minis » gèrent ton travail répétitif. Forfaits Business d'abord, en plusieurs semaines.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Ferrari reconnaît un raté de couleur",
+      "categorie": "UI/UX",
+      "texte": "La Luce, première Ferrari 100 % électrique dessinée avec LoveFrom, le studio de l'ancien designer d'Apple Jony Ive, a été moquée dès sa sortie : certains l'ont comparée à un aspirateur ou à une souris d'ordinateur. Le patron de Ferrari reconnaît : « On s'est trompés, point. » Selon lui, la faute vient du bleu pastel choisi au lancement, déjà retiré du configurateur.",
+      "lien": "https://www.theverge.com/transportation/1052817/ferrari-ceo-luce-blue",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/05/ferrari_luce4.jpg",
+      "visuel": {
+        "type": "citation",
+        "source": "Benedetto Vigna · patron de Ferrari",
+        "date": "déc. 2026",
+        "lignes": [
+          "« On s'est [[trompés]], point. »"
+        ]
+      },
+      "titre_tiktok": "Ferrari avoue [[un raté de design]]",
+      "texte_tiktok": "La Luce, Ferrari électrique dessinée avec le studio de Jony Ive, a été moquée. Le patron accuse son bleu pastel : « On s'est trompés, point. »",
+      "cadrage": "plein"
+    },
+    {
+      "titre": "Le montage « gros texte derrière toi » en kit pour l'IA",
+      "categorie": "COMMU",
+      "texte": "Une créatrice chinoise partage gratuitement ses « skills » de montage pour Claude Code et Codex. On donne une vidéo face caméra : l'IA coupe, sous-titre et place les mots-clés en grand derrière la personne, ou affiche un schéma de relations avec la personne dans un rond. Elle annonce 6 millions de vues en 30 jours. Usage perso seulement, il faut un Mac.",
+      "lien": "https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills",
+      "image": "https://raw.githubusercontent.com/sakuraoxo-clio/weiyu-vibevideo-skills/main/docs/showcase/02-works-wall.jpg",
+      "image_tiktok": "https://raw.githubusercontent.com/sakuraoxo-clio/weiyu-vibevideo-skills/main/docs/showcase/02-works-wall.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "458 ★",
+        "legende": "sur GitHub en 5 jours"
+      },
+      "ou": "github.com/sakuraoxo-clio/weiyu-vibevideo-skills",
+      "titre_tiktok": "Le montage [[texte derrière toi]] en kit",
+      "texte_tiktok": "Ces skills gratuits pour Claude Code coupent ta vidéo face caméra et placent les mots-clés en géant derrière toi. Usage perso seulement, sur Mac.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Claude repère un voisin de Pluton en 5 heures",
+      "categorie": "IA",
+      "texte": "Un doctorant de Toronto a demandé à Claude, l'IA d'Anthropic, de chercher la mystérieuse « Planète 9 » dans de vieilles images publiques de la NASA. Pas de Planète 9, mais en moins de 5 heures, Claude a repéré un corps glacé de 700 à 900 km au-delà de Neptune, environ un tiers de Pluton. Une équipe du MIT l'a trouvé de son côté. C'est encore une candidate planète naine.",
+      "lien": "https://www.frandroid.com/culture-tech/intelligence-artificielle/anthropic-claude-ai/3358459_planete-9-introuvable-pourtant-claude-et-un-astrophysicien-ont-deniche-un-voisin-de-pluton",
+      "image": "https://cdn.iphoneincanada.ca/wp-content/uploads/2026/12/claude-tess-tno-2-dwarf-planet-comparison.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "< 5 h",
+        "legende": "pour trouver un voisin de Pluton"
+      },
+      "titre_tiktok": "Claude trouve [[un voisin de Pluton]]",
+      "texte_tiktok": "En moins de 5 heures, Claude a repéré dans de vieilles images de la NASA un corps glacé de 700 à 900 km au-delà de Neptune. C'est encore une candidate planète naine.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Tes GPTs personnalisés s'éteignent demain",
+      "categorie": "IA",
+      "texte": "C'est le 11 décembre : les GPTs, ces versions de ChatGPT qu'on configurait avec ses consignes et ses fichiers, s'arrêtent sur tous les forfaits. OpenAI les remplace par des « plugins » : la migration reprend les consignes et les fichiers, mais pas les actions personnalisées. Une pétition demande de les garder. Pense à copier tes consignes avant ce soir.",
+      "lien": "https://www.youraiassistants.uk/insights/custom-gpts-retiring",
+      "image": "https://www.pcworld.com/wp-content/uploads/2026/09/3238025-0-39917800-1789732835-ChatGPT-custom-GPT.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "11 déc.",
+        "legende": "fin des GPTs personnalisés"
+      },
+      "ou": "ChatGPT → GPTs → Mes GPTs → Modifier → Configurer",
+      "titre_tiktok": "Tes GPTs [[s'éteignent demain]]",
+      "texte_tiktok": "Le 11 décembre, les GPTs personnalisés s'arrêtent, remplacés par des plugins. Copie tes consignes et tes fichiers avant ce soir.",
+      "cadrage": "entier",
+      "meme": "sticker:crying cat"
+    },
+    {
+      "titre": "Des robots humanoïdes se battent en cage chez SpaceX",
+      "categorie": "IA",
+      "texte": "REK, une ligue américaine de combats de robots, a organisé un match devant environ 7 000 employés de SpaceX, au Texas. Deux humanoïdes T800 de la marque chinoise EngineAI s'affrontent dans une cage vitrée, coups de pied sautés compris. Ils sont pilotés à distance par des humains ; leur logiciel les aide surtout à garder l'équilibre.",
+      "lien": "https://interestingengineering.com/ai-robotics/chinese-humanoid-robots-fight-at-starbase",
+      "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/REK-robot-fight-T800.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "7 000",
+        "legende": "spectateurs chez SpaceX"
+      },
+      "titre_tiktok": "Des robots [[se battent en cage]]",
+      "texte_tiktok": "Devant 7 000 employés de SpaceX, deux humanoïdes T800 s'affrontent à coups de pied sautés. Ils sont pilotés à distance par des humains.",
+      "cadrage": "plein"
+    },
+    {
+      "titre": "YouTube montre une miniature différente à chacun",
+      "categorie": "TECH",
+      "texte": "Les créateurs peuvent maintenant déposer jusqu'à trois miniatures pour une même vidéo. YouTube affiche à chaque spectateur celle qui a le plus de chances de lui plaire : un nouveau venu ne verra pas forcément la même qu'un abonné fidèle. Pratique pour tester plusieurs visuels sans rien deviner. Déploiement en cours.",
+      "lien": "https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails",
+      "image": "https://www.tubefilter.com/wp-content/uploads/2023/06/youtube-test-compare.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "3",
+        "legende": "miniatures pour une seule vidéo"
+      },
+      "ou": "YouTube Studio → ta vidéo → Miniatures",
+      "titre_tiktok": "YouTube choisit [[ta miniature]] pour toi",
+      "texte_tiktok": "Dépose jusqu'à trois miniatures pour une vidéo : YouTube montre à chacun celle qui lui plaira le plus. Déploiement en cours.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Les 50 polices qui vont marquer 2027",
+      "categorie": "UI/UX",
+      "texte": "Comme chaque année, le magazine Creative Boom a demandé aux designers quelles polices ils comptent utiliser. Söhne arrive en tête, suivie d'Atkinson Hyperlegible Next, gratuite et pensée pour les personnes malvoyantes. Les tendances : des lettres qui ont l'air dessinées à la main, l'accessibilité et, pour la première fois, un vrai rejet de l'IA.",
+      "lien": "https://creativeboom.com/inspiration/top-50-fonts-in-2027",
+      "image": "https://media.creativeboom.com/869aa6a1-2394-4a64-bedb-44fb521b939a/conversions/25b6e019510e51343163f2ac6d49445796bf02f8-medium.webp",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Söhne",
+          "Eiko",
+          "Season"
+        ]
+      },
+      "ou": "creativeboom.com → The 50 fonts that will shape design in 2027",
+      "titre_tiktok": "Les [[50 polices]] de 2027",
+      "texte_tiktok": "Söhne arrive en tête du classement des designers. La tendance : des lettres qui ont l'air faites à la main, et un vrai rejet de l'IA.",
+      "cadrage": "plein"
+    },
+    {
+      "titre": "Meta veut sortir une appli française de WhatsApp",
+      "categorie": "IA",
+      "texte": "Twin, un assistant IA français qui trie tes mails ou réserve un train depuis WhatsApp, a reçu un ultimatum de Meta : quitter WhatsApp d'ici le 4 janvier dans la majeure partie du monde. Trois jours après, Meta lançait en France son propre agent, Muse. Son patron accuse Meta de vouloir tuer la concurrence. La France est épargnée grâce à Bruxelles.",
+      "lien": "https://www.frandroid.com/marques/3359313_meta-donne-30-jours-a-lassistant-ia-francais-twin-pour-quitter-whatsapp-trois-jours-avant-de-lancer-son-propre-agent-muse-en-france",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/image-155.png?resize=1600,900&key=1fa8a610",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "30 jours",
+        "legende": "pour quitter WhatsApp"
+      },
+      "titre_tiktok": "Meta chasse [[une appli française]]",
+      "texte_tiktok": "Twin, assistant IA français dans WhatsApp, doit partir d'ici le 4 janvier dans la plupart des pays. Meta vient de lancer son propre agent, Muse.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Ton texte devient un collage de musée",
+      "categorie": "COMMU",
+      "texte": "Text-to-collage est un « skill » gratuit pour Claude Code ou Codex. Tu lui donnes un article ou un post, il choisit parmi 13 compositions et assemble un collage abstrait avec des œuvres libres de droits de musées. En quelques minutes : une image de 2400 px, cinq formats pour les réseaux et la liste des sources. Aucun générateur d'images ni clé payante.",
+      "lien": "https://github.com/ChefZihengChen/text-to-collage",
+      "image": "https://raw.githubusercontent.com/ChefZihengChen/text-to-collage/main/docs/gallery/hero.jpg",
+      "image_tiktok": "https://raw.githubusercontent.com/ChefZihengChen/text-to-collage/main/docs/gallery/wall-01.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "13",
+        "legende": "compositions de collage"
+      },
+      "ou": "github.com/ChefZihengChen/text-to-collage",
+      "titre_tiktok": "Ton texte devient [[un collage]]",
+      "texte_tiktok": "Ce skill gratuit pour Claude Code crée une couverture en collage avec des œuvres de musées libres de droits. Cinq formats pour les réseaux, sans clé payante.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Claude ouvre une vitrine de créations à réutiliser",
+      "categorie": "IA",
+      "texte": "Anthropic lance « Explore », une page où l'on découvre les mini-applis, tableaux de bord et documents créés avec Claude par ses collègues, pour les reprendre à sa sauce. Une page publique montre aussi des exemples, comme une carte de vœux à signer en équipe. C'est en bêta sur le web et l'ordinateur, mais pas encore dans l'Union européenne.",
+      "lien": "https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/Claude-Explore-floating.jpeg?resize=1200,675",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Explore",
+          "Mini-applis",
+          "Équipe"
+        ]
+      },
+      "ou": "claude.ai → Explore (bêta, hors UE)",
+      "titre_tiktok": "Claude ouvre [[sa vitrine]]",
+      "texte_tiktok": "La page Explore montre les mini-applis créées avec Claude par tes collègues, à reprendre à ta sauce. En bêta, pas encore dans l'Union européenne.",
+      "cadrage": "entier"
+    },
+    {
+      "titre": "Une question à ChatGPT, c'est 15 secondes de télé",
+      "categorie": "IA",
+      "texte": "OpenAI publie enfin ses chiffres : une question typique à ChatGPT consomme 0,33 Wh, autant qu'une télé allumée 15 secondes, et une goutte d'eau de la taille d'une graine de sésame dans le centre de données. Mais la moyenne grimpe à 2,9 Wh, à cause des longues tâches. Et ces calculs maison oublient l'entraînement des modèles et la fabrication des puces.",
+      "lien": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3359359_combien-deau-consomme-vraiment-votre-usage-quotidien-de-chatgpt-openai-donne-enfin-les-chiffres",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/image-157.png?resize=1600,900&key=4fe479fd",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "0,33 Wh",
+        "legende": "par question typique"
+      },
+      "titre_tiktok": "Ce que [[coûte une question]] à ChatGPT",
+      "texte_tiktok": "0,33 Wh pour une question typique, soit 15 secondes de télé. Mais la moyenne monte à 2,9 Wh à cause des longues tâches.",
+      "cadrage": "plein"
+    },
+    {
+      "titre": "L'orchestre de New York se met aux couleurs vives",
+      "categorie": "UI/UX",
+      "texte": "Le New York Philharmonic change d'identité avec l'agence JKR. Son nouveau logo bouge comme les gestes de la baguette du chef, sa police est redessinée à partir d'une pochette de disque des années 60 et l'ancien noir et bleu laisse place à un arc-en-ciel inspiré des racines vénézuéliennes de son chef, Gustavo Dudamel.",
+      "lien": "https://www.creativebloq.com/news/the-new-york-philharmonic-identity-aint-no-stuffy-orchestra-rebrand",
+      "image": "https://cdn.mos.cms.futurecdn.net/3nU7EUsmsVjK86Uzse3s2C-2560-80.png",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Baguette",
+          "Arc-en-ciel",
+          "1960"
+        ]
+      },
+      "titre_tiktok": "Un orchestre [[en arc-en-ciel]]",
+      "texte_tiktok": "Le New York Philharmonic a un logo qui bouge comme la baguette du chef et des couleurs vives inspirées du Venezuela.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Ta présentation devient un court-métrage en 3D",
+      "categorie": "COMMU",
+      "texte": "Cinematic Deck est un « skill » gratuit pour Claude Code et Codex. Il transforme un plan de cours ou de conférence en film interactif : un héros, des décors 3D, une caméra qui bouge, et des slides récap. Le tout tient dans un seul fichier HTML qui marche hors ligne. On peut le présenter étape par étape ou le lancer comme un film.",
+      "lien": "https://github.com/romanticamaj/cinematic-deck",
+      "image": "https://raw.githubusercontent.com/romanticamaj/cinematic-deck/main/docs/media/title.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Slides",
+          "→ Film",
+          "3D"
+        ]
+      },
+      "ou": "romanticamaj.github.io/cinematic-deck (démo) · github.com/romanticamaj/cinematic-deck",
+      "titre_tiktok": "Tes slides deviennent [[un film 3D]]",
+      "texte_tiktok": "Ce skill gratuit pour Claude Code transforme ton plan de cours en film 3D interactif, dans un seul fichier HTML qui marche hors ligne.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Ikea lance un thermostat connecté à 15 €",
+      "categorie": "TECH",
+      "texte": "Le Liljebagge se visse sur un radiateur à eau pour régler la chaleur pièce par pièce. Il fonctionne sur piles, affiche la température et marche avec la plupart des maisons connectées grâce au standard Matter. Pour l'appli Ikea, il faut le boîtier Dirigera. Il arrive ce mois-ci dans certains pays d'Europe, sans liste précise pour l'instant.",
+      "lien": "https://www.theverge.com/tech/1052727/ikea-launches-its-first-smart-thermostat-for-just-e15",
+      "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/PE1018329.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "15 €",
+        "legende": "le thermostat connecté"
+      },
+      "ou": "Magasins et site Ikea · Liljebagge",
+      "titre_tiktok": "Un thermostat connecté [[à 15 €]]",
+      "texte_tiktok": "Le Liljebagge d'Ikea règle chaque radiateur à eau et marche avec la plupart des maisons connectées. Il arrive ce mois-ci dans certains pays d'Europe.",
+      "cadrage": "carte"
+    }
+  ]
+}
