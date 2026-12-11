@@ -1,0 +1,306 @@
+{
+  "date": "11 décembre 2026",
+  "accroche": "Claude bosse pendant que tu dors, Fortnite accusé d'IA et une IA qui joue de la musique avec toi",
+  "image_couverture": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/07/ai-skins-epic.jpg",
+  "tiktok": [
+    1,
+    4,
+    3,
+    7,
+    10,
+    2,
+    8
+  ],
+  "couverture_tiktok": "Fortnite a-t-il été [[dessiné par une IA]] ?",
+  "teaser": 2,
+  "tiktok_aprem": [
+    5,
+    6,
+    9,
+    12,
+    11,
+    13,
+    15
+  ],
+  "couverture_tiktok_aprem": "Pourquoi la star de GTA 6 [[s'en prend à l'IA]] ?",
+  "teaser_aprem": 6,
+  "items": [
+    {
+      "titre": "Claude bosse même quand tu dors",
+      "categorie": "IA",
+      "texte": "Claude Duet, l'agent d'Anthropic qui travaille sans attendre tes ordres, sort de sa phase de test. Il a son propre ordinateur dans le cloud : il lit tes mails et ton agenda, te prépare un résumé chaque matin et avance seul sur tes tâches, en demandant ton accord avant les actions importantes. Appli à part, pour les abonnés payants, dans plus de 150 pays.",
+      "lien": "https://www.lebigdata.fr/claude-duet-sort-enfin-de-sa-phase-experimentale-voici-ce-que-lagent-ia-peut-faire-pour-vous",
+      "image": "https://i.gzn.jp/img/2026/12/11/claude-duet/00.png",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Agent",
+          "Mails",
+          "Agenda"
+        ]
+      },
+      "ou": "Appli Claude Duet (iOS, Android, Mac, web) · forfaits payants",
+      "titre_tiktok": "Claude bosse [[pendant que tu dors]]",
+      "texte_tiktok": "Claude Duet lit tes mails et ton agenda, te fait un résumé chaque matin et avance seul sur tes tâches. Pour les abonnés payants, dans plus de 150 pays.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Fortnite accusé de dessiner avec l'IA",
+      "categorie": "IA",
+      "texte": "Depuis la nouvelle saison de Fortnite, des joueurs repèrent des décors au texte bizarre et des skins qui sentent l'IA. Epic Games, le studio du jeu, n'a rien confirmé, mais son patron Tim Sweeney assure qu'Epic est « à fond sur l'IA » et s'en servira partout où elle va plus vite. Les fans, qui rappellent les plus de 1 000 licenciements de 2026, sont furieux.",
+      "lien": "https://www.dexerto.com/fortnite/epic-games-ceo-doubles-down-on-ai-use-after-fortnite-skin-backlash-3434430/",
+      "image": "https://www.dexerto.com/cdn-image/wp-content/uploads/2026/12/07/ai-skins-epic.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Fortnite",
+          "IA",
+          "Polémique"
+        ]
+      },
+      "titre_tiktok": "Fortnite [[dessiné par l'IA]] ?",
+      "texte_tiktok": "Des joueurs repèrent des décors au texte bizarre dans la nouvelle saison. Le patron d'Epic Games répond que le studio est « à fond sur l'IA ».",
+      "meme": "sticker:this is fine"
+    },
+    {
+      "titre": "Une IA joue de la musique avec toi, en direct",
+      "categorie": "IA",
+      "texte": "Google sort Magenta RealTime 3, une IA gratuite qui écoute ta guitare, ton piano ou ta voix et improvise un accompagnement en temps réel : basse, batterie ou autre, dans le style que tu lui décris. Elle tourne directement sur ton ordinateur, sans passer par internet. Il faut un Mac récent (puce M2 Max, M3 Pro ou plus puissante).",
+      "lien": "https://magenta.tensorflow.org/magenta-realtime-3",
+      "image": "https://magenta.withgoogle.com/assets/magenta_realtime_3/hero-thumbnail.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Guitare",
+          "Basse",
+          "Batterie"
+        ]
+      },
+      "ou": "g.co/magenta/magenta-realtime-3 · appli Mac gratuite",
+      "titre_tiktok": "Une IA [[joue avec toi]] en direct",
+      "texte_tiktok": "Joue de la guitare ou chante : l'IA gratuite de Google t'accompagne en temps réel (basse, batterie…). Il faut un Mac récent, puce M2 Max ou M3 Pro au minimum.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "La nouvelle police de YouTube ne passe pas",
+      "categorie": "UI/UX",
+      "texte": "YouTube a changé la police des titres de ses vidéos : plus grasse et plus serrée, elle reprend celle de son logo. Le changement est désormais mondial et beaucoup d'utilisateurs la trouvent illisible, sur X comme sur Reddit. Des extensions Chrome promettent déjà de remettre l'ancienne police, YouTube Sans.",
+      "lien": "https://www.creativebloq.com/news/yes-youtube-has-a-new-font-no-youre-not-the-only-one-who-hates-it",
+      "image": "https://cdn.mos.cms.futurecdn.net/mrn3XBkftpZDAerMXMeWWQ.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Police",
+          "YouTube",
+          "Illisible"
+        ]
+      },
+      "titre_tiktok": "YouTube change [[sa police]] et ça râle",
+      "texte_tiktok": "Les titres des vidéos passent dans une police plus grasse et plus serrée. Beaucoup la trouvent illisible ; des extensions Chrome remettent déjà l'ancienne.",
+      "cadrage": "entier"
+    },
+    {
+      "titre": "Google affiche la réponse pendant que tu parles",
+      "categorie": "IA",
+      "texte": "Dans l'appli Google, Search Live permet de discuter à voix haute avec la recherche, caméra allumée. Désormais, pendant que tu parles, l'écran affiche en direct les infos clés : étapes à suivre, comparatifs ou liste de boutiques, avec des liens. Pratique pour monter une maison en pain d'épices ou trouver un cordonnier. Disponible partout où le Mode IA existe.",
+      "lien": "https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SearchLive_socialshare.max-1440x810.png",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Voix",
+          "Caméra",
+          "Écran"
+        ]
+      },
+      "ou": "Appli Google → icône Live (Android, iOS)",
+      "titre_tiktok": "Google te répond [[en images]]",
+      "texte_tiktok": "Parle à Search Live dans l'appli Google : étapes, comparatifs et adresses s'affichent à l'écran en direct. Disponible partout où le Mode IA existe.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "La star de GTA 6 tacle l'IA en plein gala",
+      "categorie": "IA",
+      "texte": "GTA 6 a été sacré jeu de l'année aux Game Awards, la grande cérémonie du jeu vidéo, avec 8 trophées dans la soirée. En recevant le prix de la meilleure interprétation, Manni L. Perez, qui joue Lucia, a salué le travail de « vrais artistes, de vraies personnes », « pas juste des systèmes, pas juste de l'IA ». Son discours est devenu viral.",
+      "lien": "https://tech.yahoo.com/gaming/articles/manni-l-perez-lucia-gta-040308701.html",
+      "image": "https://variety.com/wp-content/uploads/2026/11/Grand-Theft-Auto-6.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "8",
+        "legende": "trophées pour GTA 6"
+      },
+      "titre_tiktok": "La star de GTA 6 [[tacle l'IA]]",
+      "texte_tiktok": "Récompensée aux Game Awards pour son rôle de Lucia, Manni L. Perez a salué « de vraies personnes, pas juste de l'IA ». GTA 6 repart avec 8 trophées.",
+      "cadrage": "plein"
+    },
+    {
+      "titre": "Une image plate devient une vidéo en relief",
+      "categorie": "COMMU",
+      "texte": "Ce skill gratuit découpe une illustration en 3 à 6 calques transparents grâce à Nano Banana 3, l'IA d'image de Google, puis fait glisser une caméra entre eux : effet 2,5D à 60 images par seconde, sans redessiner ton image. Idéal pour animer une affiche ou une photo. Plus de 600 étoiles sur GitHub ; pensé pour Antigravity, l'outil de code de Google.",
+      "lien": "https://github.com/maobao-ai/banana3-25d-parallax",
+      "image": "https://raw.githubusercontent.com/maobao-ai/banana3-25d-parallax/HEAD/assets/showcase_promo.png",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Calques",
+          "2,5D",
+          "60 i/s"
+        ]
+      },
+      "ou": "github.com/maobao-ai/banana3-25d-parallax",
+      "titre_tiktok": "Ton image plate [[prend du relief]]",
+      "texte_tiktok": "Ce skill gratuit découpe ton image en calques avec Nano Banana 3 et l'anime en 2,5D, à 60 images par seconde. Plus de 600 étoiles sur GitHub.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Une IA redessine des pièces de voiture",
+      "categorie": "IA",
+      "texte": "OpenAI et le constructeur Mazda ont confié à Astra, le modèle d'OpenAI, des pièces de voiture à améliorer. En simulation, l'IA a trouvé une pièce anti-choc plus légère qui absorbe presque deux fois plus d'énergie. Des équipes d'agents IA ont aussi réduit d'environ 9 % la résistance à l'air d'un Mazda CX-5. Ce ne sont encore que des simulations.",
+      "lien": "https://openai.com/index/mazda-openai-automotive-design-astra/",
+      "image": "https://images.ctfassets.net/kftzwdyauwt9/4Wec3v9DYaFOTV5L22dR3z/2fb339a114e5c0052d009a32e00d029c/mazda-04-agent-team-workflow-textured-2026-12-01.png?w=1600",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "×2",
+        "legende": "d'énergie absorbée"
+      },
+      "titre_tiktok": "L'IA redessine [[une Mazda]]",
+      "texte_tiktok": "En simulation, l'IA d'OpenAI a inventé une pièce anti-choc plus légère et presque deux fois plus efficace. Pas encore dans les voitures en vente.",
+      "cadrage": "entier"
+    },
+    {
+      "titre": "Figma fabrique tes prototypes à ta place",
+      "categorie": "UI/UX",
+      "texte": "Dans Figma Design, l'agent IA sait maintenant relier tes écrans en prototype cliquable, modifier un prototype existant ou créer un composant interactif, sur simple demande. Côté animation, la durée, la courbe d'accélération et le délai peuvent être rangés dans des variables, et une animation placée dans un prototype peut se lancer et boucler toute seule.",
+      "lien": "https://www.figma.com/release-notes/",
+      "image": "https://cdn.sanity.io/images/599r6htc/regionalized/db42b5ac107ab5fa407461b3939c98820bba3d2c-3840x2160.png?w=1600",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Agent",
+          "Prototype",
+          "Boucle"
+        ]
+      },
+      "ou": "Figma Design → agent IA",
+      "titre_tiktok": "Figma [[prototype à ta place]]",
+      "texte_tiktok": "Demande à l'agent de Figma de relier tes écrans : il crée le prototype cliquable. Et tes animations peuvent maintenant boucler toutes seules.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Les lunettes Gemini de Google sont en vente",
+      "categorie": "TECH",
+      "texte": "Les lunettes connectées de Google, conçues avec Samsung et vendues par Warby Parker et Gentle Monster, sont en vente depuis hier. Sans écran, mais avec une caméra de 12 mégapixels et des haut-parleurs, elles traduisent plus de 70 langues dans ton oreille, donnent l'itinéraire et répondent via Gemini. Dès 395 $ aux États-Unis ; pas de date pour la France.",
+      "lien": "https://blog.google/innovation-and-ai/technology/xr-ar/google-intelligent-eyewear-on-shelf/",
+      "image": "https://cdn.mos.cms.futurecdn.net/CcSNKvA5ZKfBZgm7GYEGbA-2560-80.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "395 $",
+        "legende": "prix de départ"
+      },
+      "titre_tiktok": "Les lunettes [[Gemini]] débarquent",
+      "texte_tiktok": "Caméra, traduction de 70 langues dans l'oreille et Gemini à la voix : les lunettes de Google sortent dès 395 $, aux États-Unis seulement pour l'instant.",
+      "cadrage": "plein"
+    },
+    {
+      "titre": "Chrome applique tes recettes d'IA tout seul",
+      "categorie": "IA",
+      "texte": "Dans Chrome, les « skills » sont des consignes enregistrées pour Gemini, par exemple « écris dans mon style » ou « signale les recettes qui ne collent pas à mon régime ». Désormais, Gemini les applique tout seul quand la page s'y prête, t'aide à en créer en discutant et accepte des fichiers de référence (charte, modèle…). Partout où Gemini est dispo dans Chrome.",
+      "lien": "https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/",
+      "image": "https://piunikaweb.com/wp-content/uploads/2026/12/Resize-Image-Skill.jpeg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Chrome",
+          "Gemini",
+          "Skills"
+        ]
+      },
+      "ou": "Chrome → chrome://skills",
+      "titre_tiktok": "Chrome retient [[tes recettes d'IA]]",
+      "texte_tiktok": "Enregistre tes consignes dans Chrome : Gemini les applique tout seul quand la page s'y prête, avec tes fichiers de référence. Sur ordinateur.",
+      "cadrage": "entier"
+    },
+    {
+      "titre": "Un skill qui dessine des icônes nettes",
+      "categorie": "COMMU",
+      "texte": "Icon Design est un skill gratuit pour les IA qui codent (Claude Code, Codex, Cursor). Il reprend le style des icônes déjà présentes dans ton appli, recentre une icône bancale, passe en revue un dossier de SVG ou dessine un jeu complet, puis vérifie le rendu en petite taille, sur fond clair et sombre. Plus de 250 étoiles sur GitHub.",
+      "lien": "https://github.com/Jaksenc/icon-design",
+      "image": "https://raw.githubusercontent.com/Jaksenc/icon-design/HEAD/assets/showcase.png",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Icônes",
+          "SVG",
+          "Skill"
+        ]
+      },
+      "ou": "github.com/Jaksenc/icon-design",
+      "titre_tiktok": "Une IA dessine [[tes icônes]]",
+      "texte_tiktok": "Ce skill gratuit pour Claude Code, Codex ou Cursor dessine des icônes dans le style de ton appli et les teste en petit. Plus de 250 étoiles sur GitHub.",
+      "cadrage": "entier"
+    },
+    {
+      "titre": "L'appli de montage de Meta passe à l'abonnement",
+      "categorie": "IA",
+      "texte": "Edits, l'appli de montage de vidéos courtes de Meta (Instagram), rivale de CapCut, lance Edits Plus à 4,99 $ par mois : 200 Go de stockage en ligne et plus d'utilisations des outils IA, comme les transitions automatiques, le changement de style d'une vidéo ou l'assistant à idées. Une offre gratuite, Edits Cloud, donne 10 Go pour sauvegarder tes projets.",
+      "lien": "https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/",
+      "image": "https://img-cdn.publive.online/fit-in/1200x675/socialsamosa/media/media_files/2026/09/16/2-21-2026-09-16-12-04-54.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "200 Go",
+        "legende": "pour 4,99 $ par mois"
+      },
+      "ou": "Appli Edits (iOS, Android) → Edits Plus ou Edits Cloud",
+      "titre_tiktok": "Edits de Meta [[passe au payant]]",
+      "texte_tiktok": "L'appli de montage de Meta lance Edits Plus à 4,99 $ par mois : 200 Go et plus d'IA. Une offre gratuite donne 10 Go de sauvegarde.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Framer retient tes règles de marque",
+      "categorie": "UI/UX",
+      "texte": "Sur Framer, l'outil de création de sites, les « skills » de l'agent IA se partagent désormais dans tout l'espace de travail. Tu écris une seule fois tes règles de marque, ton design system ou ton ton, et l'agent les applique dans tous tes projets, en permanence ou à la demande. Tu peux aussi demander à l'agent de créer le skill pour toi.",
+      "lien": "https://www.framer.com/updates/workspace-skills",
+      "image": "https://framerusercontent.com/images/3cqbmQL0IDSwhY91aOQegQK4l0.png?width=1600&height=900",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Framer",
+          "Marque",
+          "Skills"
+        ]
+      },
+      "ou": "Framer → Workspace Settings → Skills"
+    },
+    {
+      "titre": "Google t'aide à repérer les contenus IA",
+      "categorie": "IA",
+      "texte": "SynthID Detector, l'outil de Google qui vérifie si un contenu vient d'une IA, lit maintenant aussi les « Content Credentials », une étiquette d'origine glissée dans le fichier. Il analyse images, vidéos et sons, et reconnaît les filigranes invisibles de Google et de partenaires comme OpenAI, Apple ou HeyGen. Il ne repère que ces marquages-là.",
+      "lien": "https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/SynthID_Detector_-_Content_Credentials.max-1440x810.png",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Image",
+          "Vidéo",
+          "Son"
+        ]
+      },
+      "titre_tiktok": "Démasque [[les contenus IA]]",
+      "texte_tiktok": "SynthID Detector de Google vérifie images, vidéos et sons : filigranes invisibles et étiquettes d'origine d'OpenAI, Apple ou HeyGen.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "778 animations d'interface décortiquées",
+      "categorie": "COMMU",
+      "texte": "Awesome Design for Agents rassemble 778 inspirations d'interface et de motion design, chacune avec une fiche qui explique la technique, les pièges à éviter et un prompt prêt à donner à ton IA. S'y ajoutent 50 skills de design gratuits et 97 outils, à utiliser avec Claude Code, Codex ou Cursor. Les fiches existent en anglais et en chinois.",
+      "lien": "https://github.com/SpaceZephyr/awesome-design-for-agents",
+      "image": "https://raw.githubusercontent.com/SpaceZephyr/awesome-design-for-agents/HEAD/assets/cover.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "778",
+        "legende": "inspirations"
+      },
+      "ou": "github.com/SpaceZephyr/awesome-design-for-agents"
+    }
+  ]
+}
