@@ -1,0 +1,305 @@
+{
+  "date": "12 décembre 2026",
+  "accroche": "ChatGPT passe à GPT-6.3, un nouveau Layton accusé d'IA et Coca-Cola revient aux vrais acteurs",
+  "image_couverture": "https://cdn.mos.cms.futurecdn.net/Jz2zuC5HBaXS5XBH9ARXzk-1280-80.jpg",
+  "tiktok": [
+    1,
+    3,
+    2,
+    11,
+    5,
+    4,
+    7
+  ],
+  "couverture_tiktok": "Et si tu pouvais [[payer d'un regard]] ?",
+  "teaser": 7,
+  "tiktok_aprem": [
+    6,
+    8,
+    9,
+    10,
+    13,
+    15,
+    12
+  ],
+  "couverture_tiktok_aprem": "Coca-Cola a-t-il [[lâché l'IA]] pour Noël ?",
+  "teaser_aprem": 12,
+  "items": [
+    {
+      "titre": "ChatGPT regarde et écoute tes vidéos",
+      "categorie": "IA",
+      "texte": "OpenAI sort GPT-6.3 Astra, le nouveau cerveau de ChatGPT. Pour la première fois, il perçoit directement le mouvement et le son d'une vidéo, au lieu de simples images fixes et d'une transcription. Il code mieux, fait de plus beaux sites et peut travailler seul des heures dans Codex. Pour les abonnés payants (Plus, Pro, Business…), avec trois fois plus d'usage qu'avant.",
+      "lien": "https://9to5mac.com/2026/12/11/openai-gpt-6-3-astra-announcement/",
+      "image": "https://thurrott-assets.nyc3.digitaloceanspaces.com/web/wp-content/uploads/sites/2/2026/12/OpenAI-GPT-6.3-Astra.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Vidéo",
+          "Son",
+          "Code"
+        ]
+      },
+      "ou": "ChatGPT et Codex · abonnés Plus, Pro, Business, Edu, Enterprise",
+      "titre_tiktok": "ChatGPT [[regarde tes vidéos]]",
+      "texte_tiktok": "GPT-6.3 Astra comprend le mouvement et le son d'une vidéo, code mieux et peut bosser seul des heures. Pour les abonnés payants, avec 3 fois plus d'usage.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Une vidéo montée à partir de tes propres images",
+      "categorie": "IA",
+      "texte": "Black Forest Labs, le créateur des images FLUX, lance FLUX 3.1 Video. Tu lui donnes plusieurs photos, un extrait vidéo et un son : un clip donne la chorégraphie, une image le costume, l'autre le décor, et il fabrique une vidéo sonore où le personnage reste identique d'un plan à l'autre. Clips jusqu'à 20 secondes, mais disponible seulement via l'API pour l'instant.",
+      "lien": "https://bfl.ai/blog/flux-3-1-video",
+      "image": "https://bfl.ai/blog/flux-3-1-video",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "20 s",
+        "legende": "de vidéo avec le son"
+      },
+      "ou": "bfl.ai · API de Black Forest Labs",
+      "titre_tiktok": "Tes photos deviennent [[un clip]]",
+      "texte_tiktok": "FLUX 3.1 Video mélange tes photos, une vidéo et un son pour créer un clip où le personnage reste le même. Jusqu'à 20 s, via l'API seulement.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Un tableau blanc qui pilote Photoshop et Figma",
+      "categorie": "UI/UX",
+      "texte": "La start-up Flora lance Ivy, un agent IA sans boîte de discussion : tu travailles sur un grand tableau blanc et il agit dans Photoshop, Figma et les générateurs d'images, puis te rend des fichiers modifiables. Exemple donné : animer une image fixe, ajuster, puis en lancer 20 d'un coup. Les équipes créa de Nike et Netflix utilisent déjà Flora. Pas de prix annoncé.",
+      "lien": "https://techbuzz.ai/articles/flora-s-ivy-ai-agent-ditches-chat-for-creative-whiteboard",
+      "image": "https://flora.ai/marketing/new-site/og-flora-0883f994.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Photoshop",
+          "Figma",
+          "Ivy"
+        ]
+      },
+      "ou": "flora.ai · appli Mac",
+      "titre_tiktok": "Une IA qui [[pilote Photoshop]]",
+      "texte_tiktok": "Ivy, l'agent de Flora, travaille sur un tableau blanc et agit dans Photoshop et Figma, puis te rend des fichiers modifiables. Nike et Netflix l'utilisent déjà.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Le nouveau Layton accusé d'IA",
+      "categorie": "IA",
+      "texte": "Professeur Layton et le Nouveau Monde à vapeur, premier vrai épisode depuis plus de 10 ans, s'est vendu à plus de 500 000 exemplaires dès le premier jour. Mais sur Steam, des joueurs le noient sous les avis négatifs : ils soupçonnent de l'IA générative et dénoncent l'interdiction de montrer le jeu au-delà du chapitre 1. L'éditeur Level-5 promet d'assouplir ces règles.",
+      "lien": "https://gameloop.gg/articles/professor-layton-new-world-steam-sales-hit-500-000-amid-backlash-clears/",
+      "image": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000136813/5bbbedab2854149b508a98f480e7155239e7464ebadd9c3e2888378ce90a0bd7",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "500 000",
+        "legende": "ventes le 1er jour"
+      },
+      "titre_tiktok": "Layton [[accusé d'IA]]",
+      "texte_tiktok": "500 000 ventes dès le 1er jour, mais des joueurs le descendent sur Steam : ils soupçonnent de l'IA et râlent contre l'interdiction de montrer le jeu après le chapitre 1.",
+      "image_tiktok": "https://assets.nintendo.com/image/upload/c_fill,w_1200/q_auto/f_auto/dpr_2.0/store/software/switch2/70010000136813/5bbbedab2854149b508a98f480e7155239e7464ebadd9c3e2888378ce90a0bd7",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Une photo devient un perso 3D animé",
+      "categorie": "COMMU",
+      "texte": "Just Add Z est un plugin gratuit pour Claude Code : tape /3d et un studio 3D s'ouvre. À partir d'une image, Claude crée le modèle, ajoute un squelette, l'anime d'après une phrase (« une marche lente et lourde ») et exporte un fichier prêt pour un jeu. Les moteurs gratuits demandent un PC Windows avec carte NVIDIA ; une démo tourne dans le navigateur. 220 étoiles sur GitHub.",
+      "lien": "https://github.com/lurkar/just-add-z",
+      "image": "https://raw.githubusercontent.com/lurkar/just-add-z/HEAD/docs/screen-studio.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Image",
+          "3D",
+          "Animation"
+        ]
+      },
+      "ou": "github.com/lurkar/just-add-z · démo : justaddz.com/studio",
+      "titre_tiktok": "Une photo devient [[un perso 3D]]",
+      "texte_tiktok": "Avec le plugin gratuit Just Add Z, Claude Code transforme une image en personnage 3D, lui ajoute un squelette et l'anime d'une phrase. Démo dans le navigateur.",
+      "cadrage": "entier"
+    },
+    {
+      "titre": "Gemini s'équipe de plugins",
+      "categorie": "IA",
+      "texte": "L'appli Gemini accueille des plugins : des packs d'applis connectées et de savoir-faire que tu appelles avec un @ dans la conversation. Trois pour commencer : Productivité (résumé du matin, tri des mails, tâches tirées des échanges), Voyage (vols, hôtels, itinéraire jour par jour) et Business (comparer tes prix aux concurrents, posts marketing). Réservé aux 18 ans et plus.",
+      "lien": "https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEgZwIEwxs3pDQWpSOg70sc6x3oj9EZckG15Sh9V2bvvM082FlUgColR1Y6b0Hqzw6wLhUHkDlYsJbnKXLw40d5AyhiEavOyDngvGID-4WmXY-2c9facDC-itm0occ2JxMZz6SAxVq8qyEDle35NChD_-4gc9ScnnspK07dOVXo09t3SfdHXiPK6tOxznds/w1200-h630-p-k-no-nu/Get%20more%20out%20of%20the%20Gemini%20app%20with%20new%20plugins.png",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Productivité",
+          "Voyage",
+          "Business"
+        ]
+      },
+      "ou": "Appli Gemini → installe un plugin, puis tape @ dans la conversation",
+      "titre_tiktok": "Gemini s'équipe [[de plugins]]",
+      "texte_tiktok": "Installe un plugin (Productivité, Voyage ou Business) et appelle-le avec @ : tri des mails, itinéraires, posts marketing. Réservé aux 18 ans et plus.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Des lunettes pour payer d'un regard",
+      "categorie": "TECH",
+      "texte": "Xiaomi lance ses AI Glasses Pro : elles filment en 4K, suivent ton regard grâce à une mini-caméra cachée dans le pont du nez et te laissent payer en caisse avec un scan de ton iris. Regarde un menu au restaurant et elles le traduisent. Jusqu'à 16 heures d'autonomie selon Xiaomi. Vendues 2 799 yuans (environ 420 $) en Chine ; pas encore de date pour l'international.",
+      "lien": "https://gagadget.com/en/737741-xiaomi-ai-glasses-pro-add-4k-video-eye-tracking-and-iris-payments/",
+      "image": "https://gagadget.com/media/cache/44/5c/445c33ef57e90f6ed0d9f61a969dc340.webp",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "4K",
+        "legende": "et paiement par l'iris"
+      },
+      "titre_tiktok": "Des lunettes pour [[payer d'un regard]]",
+      "texte_tiktok": "Les AI Glasses Pro de Xiaomi filment en 4K, traduisent le menu que tu regardes et paient avec ton iris. Environ 420 $, en Chine seulement pour l'instant.",
+      "cadrage": "plein",
+      "image_tiktok": "https://www.notebookcheck.net/fileadmin/Notebooks/News/_nc5/xiaomi-ai-glasses-pro-4.jpg"
+    },
+    {
+      "titre": "Lilo et Stitch, en 3D qui imite l'aquarelle",
+      "categorie": "UI/UX",
+      "texte": "Lilo & Scratch, le premier court-métrage de Disney Animation au cinéma depuis 5 ans, mélange deux mondes : Lilo et Stitch sont des modèles 3D, mais les décors sont peints à la main. Environ un quart des fonds sont les aquarelles du film de 2002, réutilisées. Un riggeur de Disney a partagé les tests d'expressions de Lilo et de transformation de Stitch.",
+      "lien": "https://www.creativebloq.com/news/lilo-and-scratch-bts-show-the-workings-of-disneys-radical-new-animation-technique",
+      "image": "https://cdn.mos.cms.futurecdn.net/ZvngBkB6mDzWDdgGuhbwgS-1920-80.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "25 %",
+        "legende": "des décors repris de 2002"
+      },
+      "titre_tiktok": "Stitch en 3D [[façon aquarelle]]",
+      "texte_tiktok": "Dans le court-métrage Lilo & Scratch, Disney anime les personnages en 3D sur des décors peints à la main, dont un quart reprend les aquarelles de 2002.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Des images et des animations écrites en code",
+      "categorie": "COMMU",
+      "texte": "Qwen-SVG, un projet de l'équipe Qwen d'Alibaba, dessine des images, des animations, du texte et même du son entièrement en code SVG, le format des icônes et logos vectoriels. Chaque objet est un élément à part, donc facile à retoucher, et la scène s'ouvre directement dans le navigateur. Plus de 2 700 étoiles sur GitHub en quelques jours ; c'est pour l'instant une démo de recherche.",
+      "lien": "https://github.com/QwenLM/Qwen-SVG",
+      "image": "https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/blog/f135dd4-20261208T200926Z/assets/02lilac.png?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=DL9nNUz1Ujs5%2FmoBtWpllS4FPgk%3D",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "2 700",
+        "legende": "étoiles sur GitHub"
+      },
+      "ou": "github.com/QwenLM/Qwen-SVG",
+      "titre_tiktok": "Une image [[écrite en code]]",
+      "texte_tiktok": "Qwen-SVG, d'Alibaba, dessine images, animations et même sons en code SVG, retouchable objet par objet. Plus de 2 700 étoiles sur GitHub en quelques jours.",
+      "cadrage": "carte",
+      "image_tiktok": "https://ofasys-vgen-shanghai.oss-cn-shanghai.aliyuncs.com/qwen-svg/blog/f135dd4-20261208T200926Z/assets/02lilac.png?OSSAccessKeyId=LTAI5t8TikiJXmb33ncSnHJz&Expires=1828347212&Signature=DL9nNUz1Ujs5%2FmoBtWpllS4FPgk%3D"
+    },
+    {
+      "titre": "Photoshop s'invite dans Claude et Copilot",
+      "categorie": "IA",
+      "texte": "Adobe étend ses outils dans les assistants IA. Dans Claude, son éditeur d'images s'enrichit : tu règles ta photo à la main, avec curseurs et effets, juste à côté de la conversation. Copilot de Microsoft peut utiliser Photoshop, Lightroom ou Premiere pour préparer des visuels d'après un brief. Et Muse, l'agent de Meta, accède à Express, Photoshop et Acrobat.",
+      "lien": "https://blog.adobe.com/en/publish/2026/12/10/adobe-expands-ai-assistant-connectors",
+      "image": "https://blog.adobe.com/en/publish/2026/12/10/media_1c2f1d761c6ab6535b36e0642141b2c7e092854eb.jpg?width=1200&format=pjpg&optimize=medium",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Claude",
+          "Copilot",
+          "Muse"
+        ]
+      },
+      "ou": "Connecteur Adobe dans Claude, Copilot ou Muse",
+      "titre_tiktok": "Photoshop [[dans Claude]]",
+      "texte_tiktok": "Dans Claude, l'éditeur d'Adobe ajoute curseurs et effets pour retoucher ta photo à côté du chat. Copilot et Muse de Meta peuvent aussi utiliser Photoshop.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Des robots jouent de la flûte à Hong Kong",
+      "categorie": "IA",
+      "texte": "À la conférence mondiale de l'IA de Hong Kong, des robots humanoïdes ont servi de lièvres lors d'une course avec des coureurs humains. On a aussi vu un robot musicien de Sota Robotics jouer de la flûte en bougeant les doigts et en contrôlant son souffle, d'autres danser ou tracer des caractères de calligraphie chinoise porte-bonheur.",
+      "lien": "https://www.euronews.com/video/2026/12/10/hong-kong-from-running-races-to-calligraphy-robots-show-off-their-skills",
+      "image": "https://images.euronews.com/articles/stories/10/02/90/61/1200x675_cmsv2_56e36959-3119-5ce1-b0b8-50c6acfd77df-10029061.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Flûte",
+          "Course",
+          "Calligraphie"
+        ]
+      },
+      "titre_tiktok": "Un robot [[joue de la flûte]]",
+      "texte_tiktok": "À Hong Kong, des humanoïdes ont couru avec des humains, dansé et tracé de la calligraphie. Un robot de Sota Robotics joue même de la flûte avec ses doigts.",
+      "cadrage": "plein"
+    },
+    {
+      "titre": "Coca-Cola range l'IA pour Noël",
+      "categorie": "UI/UX",
+      "texte": "Après deux pubs de Noël générées par IA très critiquées en 2024 et 2025, Coca-Cola revient au réel. « Enjoy Joy », signée Ogilvy pour WPP Open X, montre des familles et des amis filmés caméra à l'épaule, et semble entièrement tournée sans IA. Sous la vidéo YouTube, les commentaires les plus aimés saluent justement ce retour à l'humain.",
+      "lien": "https://www.creativebloq.com/news/looks-like-coca-cola-really-doesnt-want-another-ai-christmas-ad-controversy",
+      "image": "https://cdn.mos.cms.futurecdn.net/Jz2zuC5HBaXS5XBH9ARXzk-1280-80.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Noël",
+          "Pub",
+          "Sans IA"
+        ]
+      },
+      "titre_tiktok": "Coca-Cola [[lâche l'IA]] pour Noël",
+      "texte_tiktok": "Après deux pubs IA très critiquées, la pub de Noël 2026 de Coca-Cola semble tournée sans IA, avec de vraies familles. Les commentaires applaudissent.",
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Google Drive affiche tes pages faites par l'IA",
+      "categorie": "IA",
+      "texte": "Les pages HTML créées avec Gemini ou une autre IA (tableaux de bord, prototypes, rapports) s'ouvrent maintenant directement dans Google Drive, rendues et cliquables, au lieu d'un mur de code. Tu peux les commenter, les partager, ou les ouvrir dans Google Sites pour en faire un vrai site. Seule limite : tout doit tenir dans un seul fichier.",
+      "lien": "https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html",
+      "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEhRAunNeqV6Fi3NDzZrMItOXzlsHY9CruaAGDKsz_8vew3vwXjPY09SJ6gWRhUbFwvpHAh6NnmlkfHuKdCCGCI4sMRpoWMuJka0uyNDkRJgkEsJei_OirBFsOY5kJfxsO0OH5Uh-Lj6b3qMGw7EW-9wS6aNAAQDVJfsyNDTSZtP924W8GxM_4TWDjz7ZpY/w1200-h630-p-k-no-nu/Preview%20HTML%20files%20natively%20in%20Google%20Drive%20-%207273.gif",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Drive",
+          "HTML",
+          "Sites"
+        ]
+      },
+      "ou": "Google Drive → ouvre un fichier .html (ou « Modifier avec Google Sites »)",
+      "titre_tiktok": "Drive ouvre [[tes pages IA]]",
+      "texte_tiktok": "Les pages HTML faites avec Gemini s'affichent enfin dans Google Drive, cliquables et partageables. Un clic les transforme en site Google Sites.",
+      "cadrage": "entier"
+    },
+    {
+      "titre": "Le patron d'Anthropic, personnalité de l'année",
+      "categorie": "IA",
+      "texte": "Le magazine Time désigne Dario Amodei, cofondateur et patron d'Anthropic (l'entreprise qui crée Claude), personnalité de l'année 2026. Time le décrit comme « un prophète de l'ère de l'IA ». L'annonce tombe trois semaines après l'entrée en Bourse d'Anthropic, valorisée 1 500 milliards de dollars. C'est le 8e patron d'entreprise distingué seul, après Bezos, Zuckerberg ou Musk.",
+      "lien": "https://thenextweb.com/news/dario-amodei-time-person-of-the-year-2026",
+      "image": false,
+      "visuel": {
+        "type": "citation",
+        "source": "Time · Personnalité de l'année",
+        "date": "10 déc. 2026",
+        "lignes": [
+          "« Un [[prophète]] de l'ère de l'IA »"
+        ]
+      }
+    },
+    {
+      "titre": "Dessine une icône, le site la retrouve",
+      "categorie": "COMMU",
+      "texte": "Anthony Fu, développeur très suivi dans le monde du web, publie le moteur de recherche par croquis de son site d'icônes gratuit Icônes : tu griffonnes une forme à la souris et il retrouve en 2 millisecondes les icônes SVG qui lui ressemblent, parmi plus de 16 000. Le code est libre pour l'ajouter à ses propres outils. Plus de 330 étoiles sur GitHub en trois jours.",
+      "lien": "https://github.com/antfu/sketch-svg-match",
+      "image": "https://raw.githubusercontent.com/antfu/sketch-svg-match/HEAD/assets/og.png",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Croquis",
+          "Icônes",
+          "SVG"
+        ]
+      },
+      "ou": "icones.js.org · github.com/antfu/sketch-svg-match",
+      "titre_tiktok": "Dessine-la, [[il trouve l'icône]]",
+      "texte_tiktok": "Griffonne une forme et ce moteur gratuit retrouve en 2 ms les icônes SVG qui lui ressemblent, parmi plus de 16 000. Il vient du site Icônes.",
+      "cadrage": "entier"
+    },
+    {
+      "titre": "Des cyberattaques à l'IA visent les chômeurs américains",
+      "categorie": "IA",
+      "texte": "Une vague de cyberattaques menées avec l'aide de l'IA a touché les sites d'allocations chômage d'au moins 17 États américains ; sept les ont mis hors ligne, ce qui peut bloquer les demandes. Le Maryland a déclaré l'état d'urgence. Le FBI avait déjà averti ce mois-ci que des pirates utilisent l'IA contre des services publics dans le monde entier.",
+      "lien": "https://stateline.org/2026/12/10/at-least-17-state-unemployment-systems-hit-by-ai-cyberattacks/",
+      "image": "https://stateline.org/wp-content/uploads/2026/12/IMG_9368-2048x1536.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "17",
+        "legende": "États touchés"
+      }
+    }
+  ]
+}
