@@ -1,0 +1,18 @@
+Pourquoi Meta veut chasser une appli française de WhatsApp ? 👇
+
+1. Gemini t'offre des mini-collègues — https://www.frandroid.com/marques/google/3358811_google-workspace-passe-aux-agents-gemini-enchaine-desormais-seul-vos-taches-dans-gmail-docs-et-sheets
+   👉 Où le trouver : Google Workspace → Gemini (forfaits Business, déploiement progressif)
+2. Les 50 polices de 2027 — https://creativeboom.com/inspiration/top-50-fonts-in-2027
+   👉 Où le trouver : creativeboom.com → The 50 fonts that will shape design in 2027
+3. Ton texte devient un collage — https://github.com/ChefZihengChen/text-to-collage
+   👉 Où le trouver : github.com/ChefZihengChen/text-to-collage
+4. Claude ouvre sa vitrine — https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/
+   👉 Où le trouver : claude.ai → Explore (bêta, hors UE)
+5. Ce que coûte une question à ChatGPT — https://www.frandroid.com/culture-tech/intelligence-artificielle/3359359_combien-deau-consomme-vraiment-votre-usage-quotidien-de-chatgpt-openai-donne-enfin-les-chiffres
+6. Tes slides deviennent un film 3D — https://github.com/romanticamaj/cinematic-deck
+   👉 Où le trouver : romanticamaj.github.io/cinematic-deck (démo) · github.com/romanticamaj/cinematic-deck
+7. Meta chasse une appli française — https://www.frandroid.com/marques/3359313_meta-donne-30-jours-a-lassistant-ia-francais-twin-pour-quitter-whatsapp-trois-jours-avant-de-lancer-son-propre-agent-muse-en-france
+8. Un thermostat connecté à 15 € — https://www.theverge.com/tech/1052727/ikea-launches-its-first-smart-thermostat-for-just-e15
+   👉 Où le trouver : Magasins et site Ikea · Liljebagge
+
+#ia #intelligenceartificielle #veilleia #chatgpt #claude #design #techtok

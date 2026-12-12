@@ -1,0 +1,15 @@
+Une IA a-t-elle trouvé un voisin de Pluton ? 👇
+
+1. Midjourney dessine pendant que tu écris — https://dev.to/paullovelace/midjourney-v9-is-here-live-previews-a-4k-upscaler-and-a-thinking-mode-1ip6
+   👉 Où le trouver : midjourney.com → modèle V9 (par défaut)
+2. Des robots se battent en cage — https://interestingengineering.com/ai-robotics/chinese-humanoid-robots-fight-at-starbase
+3. Ferrari avoue un raté de design — https://www.theverge.com/transportation/1052817/ferrari-ceo-luce-blue
+4. Le montage texte derrière toi en kit — https://github.com/sakuraoxo-clio/weiyu-vibevideo-skills
+   👉 Où le trouver : github.com/sakuraoxo-clio/weiyu-vibevideo-skills
+5. Tes GPTs s'éteignent demain — https://www.youraiassistants.uk/insights/custom-gpts-retiring
+   👉 Où le trouver : ChatGPT → GPTs → Mes GPTs → Modifier → Configurer
+6. Claude trouve un voisin de Pluton — https://www.frandroid.com/culture-tech/intelligence-artificielle/anthropic-claude-ai/3358459_planete-9-introuvable-pourtant-claude-et-un-astrophysicien-ont-deniche-un-voisin-de-pluton
+7. YouTube choisit ta miniature pour toi — https://www.theverge.com/streaming/1053263/youtube-dynamic-different-thumbnails
+   👉 Où le trouver : YouTube Studio → ta vidéo → Miniatures
+
+#ia #intelligenceartificielle #veilleia #chatgpt #claude #design #techtok

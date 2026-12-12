@@ -1,0 +1,16 @@
+Coca-Cola a-t-il lâché l'IA pour Noël ? 👇
+
+1. Gemini s'équipe de plugins — https://workspaceupdates.googleblog.com/2026/12/get-more-out-of-gemini-app-with-new-plugins.html
+   👉 Où le trouver : Appli Gemini → installe un plugin, puis tape @ dans la conversation
+2. Stitch en 3D façon aquarelle — https://www.creativebloq.com/news/lilo-and-scratch-bts-show-the-workings-of-disneys-radical-new-animation-technique
+3. Une image écrite en code — https://github.com/QwenLM/Qwen-SVG
+   👉 Où le trouver : github.com/QwenLM/Qwen-SVG
+4. Photoshop dans Claude — https://blog.adobe.com/en/publish/2026/12/10/adobe-expands-ai-assistant-connectors
+   👉 Où le trouver : Connecteur Adobe dans Claude, Copilot ou Muse
+5. Drive ouvre tes pages IA — https://workspaceupdates.googleblog.com/2026/12/preview-html-files-natively-in-google-drive.html
+   👉 Où le trouver : Google Drive → ouvre un fichier .html (ou « Modifier avec Google Sites »)
+6. Coca-Cola lâche l'IA pour Noël — https://www.creativebloq.com/news/looks-like-coca-cola-really-doesnt-want-another-ai-christmas-ad-controversy
+7. Dessine-la, il trouve l'icône — https://github.com/antfu/sketch-svg-match
+   👉 Où le trouver : icones.js.org · github.com/antfu/sketch-svg-match
+
+#ia #intelligenceartificielle #veilleia #chatgpt #claude #design #techtok

@@ -1,0 +1,16 @@
+Pourquoi la star de GTA 6 s'en prend à l'IA ? 👇
+
+1. Google te répond en images — https://blog.google/products-and-platforms/products/search/search-live-visual-responses-gemini-4-live/
+   👉 Où le trouver : Appli Google → icône Live (Android, iOS)
+2. Figma prototype à ta place — https://www.figma.com/release-notes/
+   👉 Où le trouver : Figma Design → agent IA
+3. Une IA dessine tes icônes — https://github.com/Jaksenc/icon-design
+   👉 Où le trouver : github.com/Jaksenc/icon-design
+4. Chrome retient tes recettes d'IA — https://techcrunch.com/2026/12/10/gemini-in-chrome-can-now-automatically-apply-saved-ai-skills/
+   👉 Où le trouver : Chrome → chrome://skills
+5. Edits de Meta passe au payant — https://techcrunch.com/2026/12/10/meta-adds-paid-plan-to-edits-with-more-storage-and-higher-ai-limits/
+   👉 Où le trouver : Appli Edits (iOS, Android) → Edits Plus ou Edits Cloud
+6. La star de GTA 6 tacle l'IA — https://tech.yahoo.com/gaming/articles/manni-l-perez-lucia-gta-040308701.html
+7. Démasque les contenus IA — https://blog.google/innovation-and-ai/technology/ai/new-updates-to-synthid-detector/
+
+#ia #intelligenceartificielle #veilleia #chatgpt #claude #design #techtok

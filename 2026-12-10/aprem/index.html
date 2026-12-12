@@ -1,0 +1,51 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>FLASH IA · 2026-12-10 aprem</title>
+<style>
+body{margin:0;background:#0b0b0b;color:#fff;font:16px/1.4 system-ui,sans-serif;padding:16px;max-width:640px;margin:auto}
+h1{font-size:22px;margin:4px 0 2px}.sub{color:#aaa;margin:0 0 14px}
+nav a{color:#FFE600;margin-right:12px}
+button{display:block;width:100%;margin:10px 0;padding:16px;border:0;border-radius:12px;font:700 18px system-ui;background:#FFE600;color:#000}
+button.sec{background:#222;color:#fff}
+.ok{color:#7CFC9A;min-height:1.4em;margin:4px 0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:14px}.grid img{width:100%;border-radius:8px}
+pre{white-space:pre-wrap;background:#161616;padding:12px;border-radius:10px;font-size:13px;color:#ddd}
+</style></head><body>
+<nav><a href="../../2026-12-12/aprem/">12/12 17 h</a> <a href="../../2026-12-12/matin/">12/12 matin</a> <a href="../../2026-12-11/aprem/">11/12 17 h</a> <a href="../../2026-12-11/matin/">11/12 matin</a> <a href="../../2026-12-10/aprem/">10/12 17 h</a> <a href="../../2026-12-10/matin/">10/12 matin</a></nav>
+<h1>FLASH IA de l'après-midi</h1><p class="sub">2026-12-10 · 10 slides</p>
+<button onclick="copier()">1. Copier la légende</button>
+<button onclick="partager('photos')">2. Envoyer les 10 photos vers TikTok</button>
+<button class="sec" onclick="partager('video')">ou envoyer la vidéo</button>
+<button class="sec" onclick="telecharger()">Tout télécharger</button>
+<p class="ok" id="ok"></p>
+<pre id="leg">Pourquoi Meta veut chasser une appli française de WhatsApp ? 👇
+
+1. Gemini t&#x27;offre des mini-collègues — https://www.frandroid.com/marques/google/3358811_google-workspace-passe-aux-agents-gemini-enchaine-desormais-seul-vos-taches-dans-gmail-docs-et-sheets
+   👉 Où le trouver : Google Workspace → Gemini (forfaits Business, déploiement progressif)
+2. Les 50 polices de 2027 — https://creativeboom.com/inspiration/top-50-fonts-in-2027
+   👉 Où le trouver : creativeboom.com → The 50 fonts that will shape design in 2027
+3. Ton texte devient un collage — https://github.com/ChefZihengChen/text-to-collage
+   👉 Où le trouver : github.com/ChefZihengChen/text-to-collage
+4. Claude ouvre sa vitrine — https://techcrunch.com/2026/12/09/claudes-new-explore-page-will-let-you-find-artifacts-created-by-your-colleagues/
+   👉 Où le trouver : claude.ai → Explore (bêta, hors UE)
+5. Ce que coûte une question à ChatGPT — https://www.frandroid.com/culture-tech/intelligence-artificielle/3359359_combien-deau-consomme-vraiment-votre-usage-quotidien-de-chatgpt-openai-donne-enfin-les-chiffres
+6. Tes slides deviennent un film 3D — https://github.com/romanticamaj/cinematic-deck
+   👉 Où le trouver : romanticamaj.github.io/cinematic-deck (démo) · github.com/romanticamaj/cinematic-deck
+7. Meta chasse une appli française — https://www.frandroid.com/marques/3359313_meta-donne-30-jours-a-lassistant-ia-francais-twin-pour-quitter-whatsapp-trois-jours-avant-de-lancer-son-propre-agent-muse-en-france
+8. Un thermostat connecté à 15 € — https://www.theverge.com/tech/1052727/ikea-launches-its-first-smart-thermostat-for-just-e15
+   👉 Où le trouver : Magasins et site Ikea · Liljebagge
+
+#ia #intelligenceartificielle #veilleia #chatgpt #claude #design #techtok</pre>
+<div class="grid"><img src="00.png" loading="lazy"><img src="01.png" loading="lazy"><img src="02.png" loading="lazy"><img src="03.png" loading="lazy"><img src="04.png" loading="lazy"><img src="05.png" loading="lazy"><img src="06.png" loading="lazy"><img src="07.png" loading="lazy"><img src="08.png" loading="lazy"><img src="09.png" loading="lazy"></div>
+<script>
+const PNG=["00.png", "01.png", "02.png", "03.png", "04.png", "05.png", "06.png", "07.png", "08.png", "09.png"], VIDEO="flash_ia.mp4";
+const ok=t=>document.getElementById('ok').textContent=t;
+async function copier(){const t=document.getElementById('leg').textContent;
+  try{await navigator.clipboard.writeText(t);ok('Légende copiée ✅ Colle-la dans TikTok.')}
+  catch(e){const r=document.createRange();r.selectNode(document.getElementById('leg'));getSelection().removeAllRanges();getSelection().addRange(r);ok('Sélectionnée : appuie sur Copier.')}}
+async function fichiers(noms,type){return Promise.all(noms.map(async n=>new File([await (await fetch(n)).blob()],n,{type})))}
+async function partager(q){try{ok('Préparation…');
+  const f=q==='video'?await fichiers([VIDEO],'video/mp4'):await fichiers(PNG,'image/png');
+  if(!navigator.canShare||!navigator.canShare({files:f})){ok('Partage impossible ici : ouvre la page sur ton téléphone, ou utilise « Tout télécharger ».');return}
+  await navigator.share({files:f});ok('Choisis TikTok dans le menu, puis colle la légende.')}catch(e){ok(e.name==='AbortError'?'':'Oups : '+e.message)}}
+async function telecharger(){for(const n of [...PNG,VIDEO]){const a=document.createElement('a');a.href=n;a.download=n.split('/').pop();document.body.appendChild(a);a.click();a.remove();await new Promise(r=>setTimeout(r,400))}}
+</script></body></html>
