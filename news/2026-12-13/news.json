@@ -1,0 +1,284 @@
+{
+  "date": "13 décembre 2026",
+  "accroche": "Une ville de jeu vidéo en 12 heures, un clip 100 % IA et un robot qui cherche son prénom",
+  "image_couverture": "https://pbs.twimg.com/amplify_video_thumb/2131709398519336960/img/51x6o_nHbwnjgIw5.jpg",
+  "items": [
+    {
+      "titre": "Un développeur crée une ville de jeu vidéo en 12 heures",
+      "categorie": "IA",
+      "texte": "Shikhar, ingénieur créatif chez fal (une plateforme d'IA), a dévoilé une ville de nuit sous Unreal Engine 5, le moteur de jeu d'Epic : néons, un perso, des voitures. Il dit l'avoir montée en 12 heures avec GPT-6.3 Astra, le nouveau ChatGPT, qui a créé des animations ; les persos viennent de l'IA 3D Tripo. Plus de 7 millions de vues, mais aucun fichier publié pour vérifier.",
+      "lien": "https://x.com/xikhar/status/2131710174582960467",
+      "image": "https://x.com/xikhar/status/2131710174582960467",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "12 h",
+        "legende": "pour une ville de jeu vidéo"
+      },
+      "cadrage": "carte",
+      "titre_tiktok": "Une ville de jeu vidéo [[en 12 heures]]",
+      "texte_tiktok": "Un créateur dit avoir monté cette ville sous Unreal Engine 5 avec l'aide de GPT-6.3 Astra, le nouveau ChatGPT. Plus de 7 millions de vues, mais rien de publié pour vérifier."
+    },
+    {
+      "titre": "Gemini t'écoute et te lit en même temps",
+      "categorie": "IA",
+      "texte": "Dans l'appli Gemini, le mode vocal Live change de look : pendant que tu parles, tu peux toucher « Ask Gemini » et taper une question au clavier, sans couper la conversation. Tu peux aussi l'interrompre à la voix pendant qu'il lit sa réponse. Le déploiement est large depuis samedi sur Android et iPhone, mais pas encore dans la bulle Gemini d'Android.",
+      "lien": "https://9to5google.com/2026/12/12/gemini-live-redesign-type-talk",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Live-homepage-redesign-2.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Voix",
+          "Clavier",
+          "Live"
+        ]
+      },
+      "cadrage": "entier",
+      "ou": "Appli Gemini → icône Live depuis l'accueil",
+      "titre_tiktok": "Gemini, [[voix et clavier]] à la fois",
+      "texte_tiktok": "Dans Gemini Live, tu peux maintenant taper une question sans couper la conversation vocale, et l'interrompre à la voix. Ça arrive sur Android et iPhone."
+    },
+    {
+      "titre": "Android Auto change complètement de tête",
+      "categorie": "UI/UX",
+      "texte": "La plus grosse refonte d'Android Auto depuis 2023 arrive : la carte occupe tout l'écran, une barre de tâches flotte par-dessus et tout passe au style Material 3 Expressive, plus arrondi et coloré. Google ouvre la bêta à tout le monde, il faut l'appli Android Auto 18.3. Les widgets promis ne sont pas encore là.",
+      "lien": "https://9to5google.com/2026/12/11/google-starts-rolling-out-major-android-auto-redesign-gallery/",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/android-auto-redesign-rolling-out-head.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Carte",
+          "Widgets",
+          "Refonte"
+        ]
+      },
+      "cadrage": "carte",
+      "ou": "Bêta Android Auto (Play Store) · version 18.3",
+      "titre_tiktok": "Android Auto [[fait peau neuve]]",
+      "texte_tiktok": "Carte plein écran, barre flottante, style plus rond et coloré : la plus grosse refonte depuis 2023 arrive en bêta. Les widgets, eux, ne sont pas encore là."
+    },
+    {
+      "titre": "630 styles de films 3D à piocher pour ton IA",
+      "categorie": "COMMU",
+      "texte": "Ce dépôt gratuit rassemble 630 styles d'animation 3D, chacun avec un film de six secondes, sa « recette » et le code qui l'a dessiné, plus 15 films plus longs. Tu choisis un look (rue mouillée la nuit, funambule…), puis tu demandes à Claude Code ou Codex de l'adapter à ton histoire : l'IA rend le film en MP4. 704 étoiles sur GitHub en quelques jours.",
+      "lien": "https://github.com/petergpt/cpp-3d-styles",
+      "image": "https://raw.githubusercontent.com/petergpt/cpp-3d-styles/HEAD/films/night-shift/film16/frame.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "630",
+        "legende": "styles de films 3D"
+      },
+      "cadrage": "carte",
+      "ou": "github.com/petergpt/cpp-3d-styles",
+      "titre_tiktok": "[[630 styles]] de films 3D",
+      "texte_tiktok": "Chaque style a son film, sa recette et son code. Choisis un look, et Claude Code ou Codex l'adapte à ton histoire et te rend un MP4. Gratuit."
+    },
+    {
+      "titre": "Un clip musical 100 % IA qui bluffe X",
+      "categorie": "IA",
+      "texte": "Le réalisateur Jason Dainter a publié « The Unknown », le clip de NOVA, une chanteuse inventée. Images avec Midjourney et Nano Banana, vidéo avec Seedance 2.5, musique avec Suno v6, consignes écrites avec Claude. Pas magique pour autant : 20 jours, environ 200 heures de travail, 5 000 $ d'IA et 1 046 versions de la chanson.",
+      "lien": "https://ascii.jp/en/elem/000/004/460/4460223/",
+      "image": "https://ascii.jp/img/2026/12/11/4564026/x/d6be084270f102b2.png",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "5 000 $",
+        "legende": "et 200 heures de travail"
+      },
+      "cadrage": "carte",
+      "titre_tiktok": "Un clip [[entièrement IA]]",
+      "texte_tiktok": "Chanteuse, images et musique : tout est généré par IA. Mais il a fallu 20 jours, 200 heures de travail et 5 000 $ pour arriver à ce résultat."
+    },
+    {
+      "titre": "Un robot avec des bras cherche un prénom",
+      "categorie": "IA",
+      "texte": "Matic, qui fabrique un robot aspirateur très apprécié, tease sa prochaine machine : une tête blanche en forme de bol, deux caméras en guise d'yeux et des bras. Sa promesse : « un coup de main » à la maison, pour le printemps 2027. Matic demande au public de lui trouver un nom. Aucun prix ni aucune tâche précise annoncés.",
+      "lien": "https://www.humanoidsdaily.com/news/matic-helping-hand-robot-teaser-spring-2027",
+      "image": "https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/matic-helping-hand-teaser-hero-gFVEngYCzpSPa5YipJFaCgvJdvpTbx.webp",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "2027",
+        "legende": "arrivée au printemps"
+      },
+      "cadrage": "carte",
+      "titre_tiktok": "Ce robot cherche [[son prénom]]",
+      "texte_tiktok": "Matic, le roi des robots aspirateurs, tease une machine avec des bras pour aider à la maison au printemps 2027. Il demande au public de lui trouver un nom."
+    },
+    {
+      "titre": "Un portfolio qui se feuillette comme un magazine",
+      "categorie": "UI/UX",
+      "texte": "Le site de Serena Congiu, maquilleuse à Milan, affiche une seule couverture de magazine au centre d'une page blanche. Le menu court au milieu de l'écran, entre crochets, et s'efface dès qu'on ouvre un projet. Une petite étiquette « Next Image [01/03] » suit la souris, et les photos se fondent l'une dans l'autre avec un léger flou.",
+      "lien": "https://www.abduzeedo.com/serena-congiu-editorial-scale-scroll-web-design-hover-states",
+      "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_serena-congiu-hover-states.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Éditorial",
+          "Blanc",
+          "Fondu"
+        ]
+      },
+      "cadrage": "carte",
+      "titre_tiktok": "Un site qui se lit [[comme un magazine]]",
+      "texte_tiktok": "Une couverture au centre, un menu entre crochets qui s'efface et un fondu flou entre les photos : le portfolio de la maquilleuse Serena Congiu mise sur le calme."
+    },
+    {
+      "titre": "ChatGPT, Claude et Gemini s'invitent dans la maison Apple",
+      "categorie": "IA",
+      "texte": "L'écran domotique d'Apple, le HomeView, accueille les assistants concurrents de Siri. Avec la mise à jour 27.3 et un iPhone sous iOS 27.3, les applis ChatGPT, Claude, Gemini et d'autres s'ajoutent toutes seules à l'écran d'accueil. Elles restent basiques : ce sont les versions CarPlay, agrandies pour l'écran.",
+      "lien": "https://9to5mac.com/2026/12/10/homeview-adds-chatgpt-claude-gemini-more-with-new-update/",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/11/homeview-hand-touch.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "ChatGPT",
+          "Claude",
+          "Gemini"
+        ]
+      },
+      "cadrage": "carte",
+      "ou": "HomeView 27.3 + iPhone sous iOS 27.3",
+      "titre_tiktok": "L'écran Apple [[s'ouvre aux IA]]",
+      "texte_tiktok": "Le HomeView d'Apple ajoute tout seul ChatGPT, Claude et Gemini depuis ton iPhone. Des versions simples, tirées de CarPlay."
+    },
+    {
+      "titre": "66 styles de vidéo pour ton assistant IA",
+      "categorie": "COMMU",
+      "texte": "Reel-skills raconte la même histoire de fusée 66 fois, dans 66 styles : papier découpé, pixel art, pâte à modeler, tableau noir, Bauhaus… Chaque style fournit une vidéo de 24 secondes avec le son, son code, sa direction artistique et un skill à installer dans Claude. Ensuite, demande « une vidéo verticale de 35 secondes en papier découpé ». Gratuit.",
+      "lien": "https://github.com/satyaxbt/reel-skills",
+      "image": "https://raw.githubusercontent.com/satyaxbt/reel-skills/HEAD/docs/wall.webp",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "66",
+        "legende": "styles de vidéo"
+      },
+      "cadrage": "entier",
+      "ou": "github.com/satyaxbt/reel-skills",
+      "titre_tiktok": "[[66 styles]] de vidéo pour ton IA",
+      "texte_tiktok": "Papier découpé, pixel art, pâte à modeler… Chaque style a sa vidéo d'exemple et un skill à installer dans Claude pour créer la tienne. Gratuit."
+    },
+    {
+      "titre": "Un ingénieur claque la porte de Google",
+      "categorie": "IA",
+      "texte": "Après 14 ans chez Google, surtout sur Google Traduction, Jeff Klingner démissionne avec une lettre publique. Il dénonce le « rythme imprudent » de l'IA, la course aux IA qui s'améliorent seules et un contrat avec l'armée américaine : selon lui, Google a trahi sa promesse de ne pas faire d'IA pour les armes autonomes. Google répond qu'il exige un contrôle humain.",
+      "lien": "https://thenextweb.com/news/google-engineer-resigns-klingner-ai-weapons-self-improving-ai",
+      "image": "https://media.thenextweb.com/2026/12/google-mountain-view-android-oreo-statue.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "14 ans",
+        "legende": "chez Google"
+      },
+      "cadrage": "carte",
+      "titre_tiktok": "Il quitte Google [[après 14 ans]]",
+      "texte_tiktok": "Un ingénieur de Google Traduction démissionne : il accuse Google d'aller trop vite et de travailler pour l'armée. Google dit exiger un contrôle humain."
+    },
+    {
+      "titre": "33 nouveautés pour des sites plus vivants",
+      "categorie": "UI/UX",
+      "texte": "L'équipe de Chrome publie son CSS Wrapped 2026, le bilan de l'année du langage qui met en forme le web. Au menu : 33 nouveautés, contre 22 l'an dernier, comme des menus et formulaires sans code compliqué, des transitions fluides, des effets au défilement et plus de contrôle sur la typo. Chaque fonction a sa démo interactive.",
+      "lien": "https://developer.chrome.com/blog/css-wrapped-2026",
+      "image": "https://developer.chrome.com/static/blog/css-wrapped-2026/image/cover.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "33",
+        "legende": "nouveautés du web en 2026"
+      },
+      "cadrage": "entier",
+      "ou": "chrome.dev/css-wrapped",
+      "titre_tiktok": "[[33 nouveautés]] pour le web",
+      "texte_tiktok": "Transitions fluides, effets au défilement, menus plus simples, typo mieux maîtrisée : Chrome fait le bilan de l'année, avec une démo pour chaque nouveauté."
+    },
+    {
+      "titre": "Discord devient beaucoup plus léger",
+      "categorie": "TECH",
+      "texte": "Discord a reconstruit son appli de zéro : elle s'appelle Phoenix. Sur Mac, l'ancienne version pouvait avaler 1 à 2 Go de mémoire au repos ; la nouvelle tournait autour de 290 Mo en démo, avec deux comptes connectés. Démarrage plus rapide et animations plus fluides. Pour l'instant, c'est réservé aux abonnés Nitro (hors Nitro Basic).",
+      "lien": "https://www.iphoneincanada.ca/2026/12/11/discord-rebuilds-its-mac-and-iphone-apps-in-rust-for-better-speed/",
+      "image": "https://cdn.iphoneincanada.ca/wp-content/uploads/2026/12/Discord.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "290 Mo",
+        "legende": "au lieu de 1 à 2 Go"
+      },
+      "cadrage": "carte",
+      "ou": "Discord → Paramètres → Phoenix (abonnés Nitro)",
+      "titre_tiktok": "Discord [[fond au régime]]",
+      "texte_tiktok": "La nouvelle appli Phoenix utilise environ 290 Mo de mémoire, contre 1 à 2 Go avant sur Mac. Réservée aux abonnés Nitro pour l'instant."
+    },
+    {
+      "titre": "Ton enceinte Google se souvient où est la lampe",
+      "categorie": "IA",
+      "texte": "Sur les enceintes et écrans Google, tu peux maintenant dire à Gemini de retenir des détails : le nom du chien, l'endroit où tu as rangé la lampe de poche… et lui redemander plus tard. Avec la formule la plus chère, il s'en sert même dans l'historique des caméras. Réservé aux abonnés Google Home Premium aux États-Unis ; rien pour la France.",
+      "lien": "https://www.androidheadlines.com/2026/12/gemini-for-home-saved-info-new-countries.html",
+      "image": "https://www.androidheadlines.com/2026/12/gemini-for-home-saved-info-new-countries.html",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Mémoire",
+          "Maison",
+          "Voix"
+        ]
+      },
+      "cadrage": "carte",
+      "titre_tiktok": "Gemini retient [[où tu ranges tout]]",
+      "texte_tiktok": "Dis à Gemini où tu as rangé la lampe de poche, il s'en souvient. Pour l'instant, seulement pour les abonnés Google Home Premium aux États-Unis."
+    },
+    {
+      "titre": "Grave un vrai hologramme sur un Blu-ray",
+      "categorie": "COMMU",
+      "texte": "HoloDisc est une appli gratuite qui transforme un graveur USB ordinaire en machine à hologrammes : chaque point lumineux de ton dessin est gravé dans la piste du disque, qui renvoie un arc-en-ciel en 3D sous une lampe LED. Elle marche avec des Blu-ray et des DVD vierges, et ton assistant IA peut la piloter. Appli Mac prête ; sur Windows, il faut la compiler.",
+      "lien": "https://www.holodisc.app",
+      "image": "https://raw.githubusercontent.com/blosmo/holodisc/HEAD/apps/macos/docs/media/holodisc-studio.png",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Blu-ray",
+          "Hologramme",
+          "3D"
+        ]
+      },
+      "cadrage": "entier",
+      "ou": "holodisc.app · github.com/blosmo/holodisc",
+      "titre_tiktok": "Un hologramme [[sur un Blu-ray]]",
+      "texte_tiktok": "L'appli gratuite HoloDisc grave un vrai hologramme 3D sur un disque vierge avec un simple graveur USB. Ton assistant IA peut même la piloter."
+    },
+    {
+      "titre": "Les années 90 d'Anna Sui en livre-magazine",
+      "categorie": "UI/UX",
+      "texte": "Pentagram, l'une des agences de design les plus connues, signe le livre « The Nineties x Anna Sui » sur la créatrice de mode new-yorkaise. La mise en page reprend la typo des magazines des années 90, avec des titres de chapitre comme « Grunge » ou « Babydoll ». Photos de défilé, polaroïds, croquis, invitations et bouts de tissu s'y mélangent.",
+      "lien": "https://www.abduzeedo.com/book-design-pentagrams-archival-monograph-anna-sui",
+      "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_nineties-x-anna-sui-pentagram.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Grunge",
+          "Polaroïd",
+          "Typo"
+        ]
+      },
+      "cadrage": "carte",
+      "titre_tiktok": "Les années 90 [[en version magazine]]",
+      "texte_tiktok": "Pentagram met en page un livre sur la créatrice Anna Sui avec la typo des magazines 90s, des polaroïds, des croquis et des bouts de tissu."
+    }
+  ],
+  "tiktok": [
+    2,
+    3,
+    10,
+    4,
+    5,
+    13,
+    1
+  ],
+  "couverture_tiktok": "Une ville de jeu vidéo [[en 12 heures]] ?",
+  "teaser": 1,
+  "tiktok_aprem": [
+    8,
+    6,
+    7,
+    9,
+    12,
+    11,
+    14,
+    15
+  ],
+  "couverture_tiktok_aprem": "Et si ton graveur faisait [[des hologrammes]] ?",
+  "teaser_aprem": 14
+}
