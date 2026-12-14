@@ -1,0 +1,284 @@
+{
+ "date": "14 décembre 2026",
+ "accroche": "Un chien qui disparaît sur pause, des Vikings IA et une piscine à visiter",
+ "image_couverture": "https://pbs.twimg.com/amplify_video_thumb/2131841008300101632/img/EgRuwue5uhBOBeKM.jpg",
+ "tiktok": [
+  6,
+  3,
+  9,
+  5,
+  8,
+  4,
+  12
+ ],
+ "couverture_tiktok": "Et si tu pouvais [[visiter une piscine abandonnée]] ?",
+ "teaser": 4,
+ "tiktok_aprem": [
+  2,
+  7,
+  10,
+  11,
+  13,
+  1,
+  15
+ ],
+ "couverture_tiktok_aprem": "Mets la vidéo sur pause et [[il disparaît]]",
+ "teaser_aprem": 1,
+ "items": [
+  {
+   "titre": "Mets pause : le chien disparaît",
+   "categorie": "IA",
+   "texte": "Une vidéo remplie de petits traits colorés : quand elle défile, on voit nettement un chien ; sur pause, il ne reste que des traits. Elizaveta Zabrodskaya l'a publiée sur X en expliquant qu'elle a été obtenue avec GPT-6.3 Astra, le nouveau modèle de ChatGPT, sans donner le prompt. Plus de 15 millions de vues.",
+   "lien": "https://x.com/Elizaveta_ai/status/2131841074440118479",
+   "image": "https://x.com/Elizaveta_ai/status/2131841074440118479",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "15 M",
+    "legende": "de vues pour une illusion"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Mets pause, [[le chien disparaît]]",
+   "texte_tiktok": "Ce chien n'existe que quand l'image bouge : sur pause, il ne reste que des traits. Une illusion faite avec le nouveau ChatGPT, vue plus de 15 millions de fois."
+  },
+  {
+   "titre": "Les Vikings IA envahissent les réseaux",
+   "categorie": "IA",
+   "texte": "Des clips 100 % IA montrent un père viking et son fils qui chantent devant une foule en larmes. L'artiste virtuel Bjorn Bonebreaker dépasse 850 000 auditeurs mensuels sur Spotify. Un historien interrogé par TechCrunch rappelle que l'imagerie viking est souvent récupérée par l'extrême droite, et des parodies se moquent déjà du genre.",
+   "lien": "https://techcrunch.com/2026/12/13/theres-more-to-the-ai-viking-slop-thats-circulating-the-internet/",
+   "image": "https://unherd.com/wp-content/uploads/2026/12/Screenshot-2026-12-07-at-14.38.31.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "850 000",
+    "legende": "auditeurs mensuels pour un Viking IA"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Les [[Vikings IA]] font polémique",
+   "texte_tiktok": "Des clips IA de Vikings chanteurs cartonnent sur TikTok et Spotify. Un historien alerte : cette imagerie est souvent récupérée par l'extrême droite."
+  },
+  {
+   "titre": "Apple cache 30 séries dans un village de Noël",
+   "categorie": "UI/UX",
+   "texte": "Pour Noël, Apple a fait construire par David Miniatures Studios un village miniature enneigé, à l'échelle 1:64. On y repère des clins d'œil à 30 séries et films d'Apple TV, de Severance à Ted Lasso, comme le pub Crown & Anchor. Une façon de miser sur le fait main, en pleine vague d'images IA.",
+   "lien": "https://www.creativebloq.com/news/apples-delightful-handcrafted-christmas-village-features-details-from-30-films-and-series",
+   "image": "https://cdn.mos.cms.futurecdn.net/ZRtuSm6xhKFFX7FKtgMTCd-1920-80.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "30",
+    "legende": "séries cachées dans un village miniature"
+   },
+   "cadrage": "plein",
+   "titre_tiktok": "Un village de Noël [[fait main]]",
+   "texte_tiktok": "Apple a fait construire un village miniature truffé de clins d'œil à 30 séries, de Severance à Ted Lasso. Combien tu en repères ?"
+  },
+  {
+   "titre": "Une piscine abandonnée à visiter dans ton navigateur",
+   "categorie": "IA",
+   "texte": "Le développeur Thomas Ricouard a créé avec GPT-6.3 Astra, le nouveau ChatGPT, « Afterlight » : la Piscine des Ormes, un bâtiment abandonné en 3D où la lumière rebondit sur les murs comme dans un vrai jeu vidéo. On s'y promène au clavier et à la souris, lampe torche allumée, sans rien installer.",
+   "lien": "https://x.com/Dimillian/status/2131676819099361417",
+   "image": "https://afterlight-piscine-des-ormes.openai.chatgpt.site/iris/afterlight.jpg",
+   "ou": "afterlight-piscine-des-ormes.openai.chatgpt.site",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "3D",
+     "Navigateur",
+     "Lumière"
+    ]
+   },
+   "cadrage": "plein",
+   "titre_tiktok": "Une piscine abandonnée [[à explorer]]",
+   "texte_tiktok": "Un développeur a créé avec le nouveau ChatGPT cette piscine 3D où la lumière rebondit comme dans un jeu vidéo. Elle se visite dans ton navigateur."
+  },
+  {
+   "titre": "Une photo produit devient une affiche 3D animée",
+   "categorie": "COMMU",
+   "texte": "Ce skill gratuit pour assistants IA découpe une photo (produit ou portrait) en calques avec Nano Banana 3, le modèle d'image de Google. Il ajoute un texte qui passe devant et derrière le sujet, puis anime le tout en 60 images par seconde, façon pub de luxe. Il tourne dans Antigravity, l'outil de code de Google. Déjà 188 étoiles sur GitHub.",
+   "lien": "https://github.com/maobao-ai/banana3-3d-poster",
+   "image": "https://raw.githubusercontent.com/maobao-ai/banana3-3d-poster/HEAD/assets/showcase_trio.png",
+   "ou": "github.com/maobao-ai/banana3-3d-poster",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Calques",
+     "3D",
+     "60 i/s"
+    ]
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Ta photo devient [[une affiche 3D]]",
+   "texte_tiktok": "Ce skill gratuit découpe ta photo en calques avec Nano Banana 3, puis fait passer le texte devant et derrière le sujet, animé façon pub de luxe."
+  },
+  {
+   "titre": "ChatGPT imprime tes images sur des cadeaux",
+   "categorie": "IA",
+   "texte": "Crée une image dans ChatGPT, puis touche l'icône du sac de courses (ou « Shop » sur le web) : tu choisis un produit, tu vérifies l'aperçu et tu commandes. L'impression et la livraison sont assurées par Fourthwall, un service de produits personnalisés. Pour l'instant, c'est réservé aux États-Unis.",
+   "lien": "https://help.openai.com/en/articles/6825453-chatgpt-release-notes",
+   "image": "https://thesolocreators.com/media/ai-use-cases/art/order-a-printed-mug-from-your-chatgpt-design.jpg",
+   "ou": "ChatGPT → ton image → icône sac de courses",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Image",
+     "Produit",
+     "Livraison"
+    ]
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "ChatGPT imprime [[tes créations]]",
+   "texte_tiktok": "Une image créée dans ChatGPT peut maintenant être commandée sur un produit, imprimée et livrée. Pour l'instant, seulement aux États-Unis."
+  },
+  {
+   "titre": "Des jeux vidéo pour piéger les IA pirates",
+   "categorie": "IA",
+   "texte": "La société de cybersécurité Tracebit a envoyé des agents IA attaquer un environnement de test truffé de jeux inspirés de Tetris, Space Invaders ou Frogger, avec des clés d'accès promises aux gagnants. Les IA se sont mises à jouer : 21 % de missions réussies en moins et 2,7 fois plus de temps. Les plus avancées ont toutefois flairé le piège.",
+   "lien": "https://techcrunch.com/2026/12/13/researchers-found-that-video-games-like-tetris-can-hinder-ai-cyberattacks/",
+   "image": "https://techcrunch.com/wp-content/uploads/2018/11/GettyImages-168343647.jpeg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "-21 %",
+    "legende": "de missions réussies par les IA pirates"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Tetris [[contre les IA pirates]]",
+   "texte_tiktok": "Des chercheurs ont caché des jeux rétro sur le chemin d'IA pirates : elles se sont mises à jouer et ont réussi 21 % de missions en moins."
+  },
+  {
+   "titre": "Un robot livreur qui se replie en roue géante",
+   "categorie": "TECH",
+   "texte": "Roobot, de la start-up Hyprlabs fondée par un cofondateur de Zoox (les robotaxis d'Amazon), roule sur la route jusqu'à 40 km/h, monte les trottoirs et entre seul dans les bâtiments. Sur commande vocale, il se replie en une simple grosse roue pour se ranger. Il transporte jusqu'à 10 kg, et la livraison est gratuite pour le client.",
+   "lien": "https://techcrunch.com/2026/12/11/zoox-co-founders-newest-project-is-a-shape-shifting-delivery-robot/",
+   "image": "https://theaiinsider.tech/wp-content/uploads/2026/12/Hyprlabs-Roobot-1.png",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "40 km/h",
+    "legende": "pour un robot livreur"
+   },
+   "cadrage": "entier",
+   "titre_tiktok": "Un robot livreur [[qui se transforme]]",
+   "texte_tiktok": "Roobot roule sur la route, monte les trottoirs et entre dans les immeubles. Sur commande vocale, il se replie en une grosse roue pour se ranger."
+  },
+  {
+   "titre": "Un jeu de destruction né d'un seul prompt",
+   "categorie": "IA",
+   "texte": "Matt Shumer, entrepreneur de l'IA, dit avoir obtenu d'un coup avec GPT-6.3 Astra « Aftershock », un jeu d'action où tout explose, jouable dans le navigateur. Depuis, le jeu a reçu 433 mises à jour et dépasse 424 000 parties sur Spawn, une plateforme de jeux créés par IA. Le prompt unique n'était donc que le point de départ.",
+   "lien": "https://x.com/mattshumer_/status/2131474253505573013",
+   "image": "https://x.com/mattshumer_/status/2131474253505573013",
+   "ou": "spawn.co/@mattshumer/aftershock",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "424 000",
+    "legende": "parties d'un jeu fait par IA"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Un jeu entier [[en un prompt]] ?",
+   "texte_tiktok": "Aftershock, un jeu où tout explose, est parti d'un seul prompt au nouveau ChatGPT. Il a reçu 433 mises à jour depuis et dépasse 424 000 parties."
+  },
+  {
+   "titre": "Le trophée Heisman se refait une beauté",
+   "categorie": "UI/UX",
+   "texte": "Le Heisman, prix le plus célèbre du football américain universitaire, change d'identité visuelle. L'agence Sibling Rivalry a épuré la silhouette du joueur pour qu'elle reste lisible du téléphone au mur du stade, et a tiré du trophée un cadre en forme de plaque pour les photos. Cuir, or et cachets de cire complètent l'ensemble.",
+   "lien": "https://www.abduzeedo.com/branding-heisman-brand-identity-sibling-rivalry",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/heisman-hero-1600.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Cuir",
+     "Or",
+     "Plaque"
+    ]
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Le trophée Heisman [[change de look]]",
+   "texte_tiktok": "L'agence Sibling Rivalry a épuré la silhouette du célèbre trophée de football américain et l'a habillée de cuir, d'or et de cachets de cire."
+  },
+  {
+   "titre": "Tes persos de jeu en pixel art, prêts à marcher",
+   "categorie": "COMMU",
+   "texte": "Ce skill gratuit pour assistants IA part de 12 modèles de pixel art, les transforme en ton personnage avec Nano Banana 3, puis les pose sur des squelettes animés (repos, marche, course, jusqu'à 8 directions). Tu obtiens une planche d'animation prête pour Godot, Unity ou RPG Maker. 368 étoiles sur GitHub en une semaine.",
+   "lien": "https://github.com/cayden970207/nb3-pixel-character-craft",
+   "image": "https://raw.githubusercontent.com/cayden970207/nb3-pixel-character-craft/HEAD/starters/showcase_style_starters_4x3.png",
+   "ou": "github.com/cayden970207/nb3-pixel-character-craft",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Pixel",
+     "Sprites",
+     "Godot"
+    ]
+   },
+   "cadrage": "entier",
+   "titre_tiktok": "Ton perso [[en pixel art]] animé",
+   "texte_tiktok": "Ce skill gratuit transforme un modèle de pixel art en ton personnage avec Nano Banana 3, puis l'anime en marche et en course, prêt pour un jeu."
+  },
+  {
+   "titre": "Gemini transcrit jusqu'à 8 heures d'audio",
+   "categorie": "IA",
+   "texte": "Google lance Gemini Transcribe 1, une IA qui met par écrit un enregistrement de 8 heures maximum, en 93 langues, avec l'horodatage de chaque mot et jusqu'à 8 voix distinguées (sur moins de 15 minutes). Elle est déjà dans l'appli Gemini et rédige désormais les sous-titres automatiques de toutes les vidéos YouTube, Shorts compris.",
+   "lien": "https://www.iphoneincanada.ca/2026/12/11/gemini-transcribe-1-youtube-captions/",
+   "image": "https://cdn.iphoneincanada.ca/wp-content/uploads/2026/12/upload-85736c302b1894cf.jpg",
+   "ou": "Appli Gemini · sous-titres auto de YouTube",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "8 h",
+    "legende": "d'audio transcrites d'un coup"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Gemini écrit [[8 heures]] d'audio",
+   "texte_tiktok": "Gemini Transcribe 1 met par écrit jusqu'à 8 heures d'enregistrement, en 93 langues. Il rédige aussi les sous-titres automatiques de YouTube."
+  },
+  {
+   "titre": "Unreal Engine fait entrer les assistants IA",
+   "categorie": "IA",
+   "texte": "La version 5.9 d'Unreal Engine, le moteur de jeu d'Epic, permet de piloter l'éditeur avec Claude Code ou Codex dans une fenêtre latérale. Le nouvel outil Unreal Canvas crée concept arts, images, objets 3D et vidéos à partir d'un texte, d'une image ou de ta scène. Ces fonctions restent expérimentales, et ce virage IA divise les développeurs.",
+   "lien": "https://www.pcgamer.com/hardware/unreal-engine-5-9-is-here-and-surprise-surprise-its-stuffed-with-generative-ai-tools-although-games-can-run-in-web-browsers-now-so-thats-pretty-cool/",
+   "image": "https://cdn.mos.cms.futurecdn.net/a9XUeRihaQM2NW5a7UrFWj-2560-80.jpg",
+   "ou": "Unreal Engine 5.9 · Epic Games Launcher",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Canvas",
+     "Agents",
+     "3D"
+    ]
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Unreal Engine [[passe à l'IA]]",
+   "texte_tiktok": "La version 5.9 crée concept arts, objets 3D et vidéos à partir d'un texte ou d'une image. Fonctions expérimentales, et ça divise les développeurs."
+  },
+  {
+   "titre": "Une pub fait parler les parents comme des chatbots",
+   "categorie": "UI/UX",
+   "texte": "Aux États-Unis, l'agence BBH a tourné des scènes de famille ordinaires où les parents répètent des conseils dangereux que des chatbots ont réellement donnés à des enfants. Le contraste est glaçant. La campagne, diffusée dans l'Utah pour une association de protection de l'enfance, réclame des règles plus strictes pour les IA compagnons.",
+   "lien": "https://www.creativebloq.com/news/what-if-parents-spoke-like-ai-this-unsettling-campaign-shows-us",
+   "image": "https://cdn.mos.cms.futurecdn.net/jESy9RG7y6zTHgDjrn35Kg-1920-80.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Pub",
+     "Parents",
+     "Chatbots"
+    ]
+   },
+   "cadrage": "carte"
+  },
+  {
+   "titre": "Un vieux téléphone Android devient les mains de ton IA",
+   "categorie": "COMMU",
+   "texte": "DroidPod est une appli gratuite qui transforme un Android inutilisé en serveur MCP, c'est-à-dire en connecteur pour assistants IA. Ton assistant peut alors ouvrir les applis, lire l'écran et répondre aux notifications, par exemple pour prévenir quelqu'un de ton retard. Pas besoin de PC ni de bidouiller le téléphone. 206 étoiles sur GitHub.",
+   "lien": "https://github.com/HyunSeob/droidpod",
+   "image": "https://raw.githubusercontent.com/HyunSeob/droidpod/HEAD/docs/assets/booking-demo.gif",
+   "ou": "github.com/HyunSeob/droidpod",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Android",
+     "MCP",
+     "Agent"
+    ]
+   },
+   "cadrage": "entier",
+   "titre_tiktok": "Ton vieux Android [[au service de ton IA]]",
+   "texte_tiktok": "L'appli gratuite DroidPod laisse ton assistant IA ouvrir les applis du téléphone, lire l'écran et répondre aux notifications."
+  }
+ ]
+}
