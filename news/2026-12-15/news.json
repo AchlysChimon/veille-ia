@@ -1,0 +1,269 @@
+{
+ "date": "15 décembre 2026",
+ "accroche": "ChatGPT prend ta souris, des oiseaux sur nos billets et la Sagrada Família en deux minutes",
+ "image_couverture": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/79b22802f93f80378940781513b14d2f36490501/news/2026-12-15/img/sagrada.jpg",
+ "tiktok": [
+  3,
+  5,
+  4,
+  10,
+  8,
+  11,
+  7
+ ],
+ "couverture_tiktok": "Internet va-t-il [[s'éteindre]] cet après-midi ?",
+ "teaser": 7,
+ "tiktok_aprem": [
+  1,
+  2,
+  13,
+  12,
+  9,
+  15,
+  14,
+  6
+ ],
+ "couverture_tiktok_aprem": "[[Un humain ou une IA]] a dessiné ça ?",
+ "teaser_aprem": 6,
+ "items": [
+  {
+   "titre": "144 ans de chantier en deux minutes",
+   "categorie": "IA",
+   "texte": "Un internaute a demandé au nouveau ChatGPT, en un seul prompt, de raconter la construction de la Sagrada Família à Barcelone. Selon lui, l'IA a passé 20 heures à fouiller archives, plans et images satellite, puis a tout modélisé dans Blender, un logiciel 3D gratuit. Résultat : un film en accéléré de 1882 à 2026, déjà vu plus d'un million de fois.",
+   "lien": "https://x.com/krishnerkar/status/2131877531280347304",
+   "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/79b22802f93f80378940781513b14d2f36490501/news/2026-12-15/img/sagrada.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "144 ans",
+    "legende": "de chantier en 2 minutes"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "[[144 ans]] de chantier en 2 minutes",
+   "texte_tiktok": "Un seul prompt, 20 heures de calcul : ChatGPT a reconstruit la Sagrada Família en 3D, de 1882 à 2026. Le film a dépassé le million de vues."
+  },
+  {
+   "titre": "ChatGPT prend la souris de ton Mac",
+   "categorie": "IA",
+   "texte": "Avec Skydive, tu parles et ChatGPT clique, tape et navigue dans tes applis à ta place, en direct. Il peut aussi entourer à l'écran le bouton à utiliser pour t'apprendre un logiciel de retouche, par exemple. C'est réservé au Mac pour l'instant. En France, seuls les comptes Business Premium y ont accès ; les abonnés Pro devront attendre.",
+   "lien": "https://openai.com/index/meet-skydive",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Product-Image.png?w=1600",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "10×",
+    "legende": "plus rapide qu'avant, selon OpenAI"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "ChatGPT [[prend ta souris]]",
+   "texte_tiktok": "Tu parles, il clique et tape dans tes applis, en direct. Sur Mac seulement et, en France, réservé aux comptes Business Premium pour l'instant.",
+   "ou": "Appli ChatGPT pour Mac → Skydive"
+  },
+  {
+   "titre": "Balance-toi entre les gratte-ciel, sans rien installer",
+   "categorie": "IA",
+   "texte": "Swing City est un jeu gratuit dans le navigateur : tu voltiges au bout d'un fil au-dessus d'une ville peinte au coucher du soleil, façon Spider-Man. Jake Fitzgerald l'a créé avec l'aide du nouveau ChatGPT et annonce 55 000 joueurs en une journée. Il vient d'ajouter un mode course avec classement. Jouable au clavier, à la manette ou au doigt.",
+   "lien": "https://tympanus.net/codrops/discover/swing-city/",
+   "image": "https://tympanus.net/codrops/wp-content/uploads/2026/12/share.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "55 000",
+    "legende": "joueurs en une journée, selon son créateur"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Un jeu [[façon Spider-Man]] gratuit",
+   "texte_tiktok": "Tu voltiges entre les tours, directement dans ton navigateur. Créé avec l'aide de ChatGPT, il aurait attiré 55 000 joueurs en une journée.",
+   "ou": "swing.earthtojake.com",
+   "image_tiktok": "https://x.com/earthtojake/status/2132267004669411746"
+  },
+  {
+   "titre": "Les futurs billets en euros se couvrent d'oiseaux",
+   "categorie": "UI/UX",
+   "texte": "Fini les ponts imaginaires : la Banque centrale européenne a choisi le dessin des prochains billets. On y suit un fleuve de la source à la mer, avec un oiseau par coupure, comme le martin-pêcheur sur le 10 € ou la cigogne sur le 50 €. Ils sont signés par l'Atelier Goppel-Toperngpong, un studio allemand. Sortie prévue au début des années 2030.",
+   "lien": "https://creapills.com/bce-futurs-billets-euros-oiseaux-fleuves-20261214",
+   "image": "https://creapills.com/wp-content/uploads/2026/12/bce-futurs-billets-euros-oiseaux-fleuves.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "6",
+    "legende": "oiseaux sur les futurs billets"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Voici les [[futurs billets]] en euros",
+   "texte_tiktok": "Un fleuve, six oiseaux et des couleurs vives : le dessin vient d'être choisi. Il faudra patienter jusqu'au début des années 2030 pour en avoir en poche.",
+   "image_tiktok": "https://creapills.com/wp-content/uploads/2026/12/bce-futurs-billets-euros-oiseaux-fleuves-1.jpeg"
+  },
+  {
+   "titre": "Claude fabrique tes widgets de téléphone",
+   "categorie": "IA",
+   "texte": "Un widget, c'est le petit bloc d'infos sur ton écran d'accueil. Décris celui que tu veux, comme un compte à rebours, un tableau de scores ou ta prochaine réunion, et Claude le crée. Il peut piocher dans une appli connectée et se met à jour toutes les 15 à 60 minutes. En bêta sur iPhone et Android, pour les abonnés Pro, Max et Ultra.",
+   "lien": "https://9to5mac.com/2026/12/14/claude-custom-iphone-home-screen-widgets/",
+   "image": "https://x.com/claudeai/status/2132534213522149429",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "1 phrase",
+    "legende": "suffit pour créer ton widget"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Crée [[tes widgets]] en une phrase",
+   "texte_tiktok": "Compte à rebours, scores, prochaine réunion : décris ton widget, Claude le fabrique. Sur iPhone et Android, avec un abonnement payant.",
+   "ou": "Appli Claude → demande « crée-moi un widget »",
+   "image_tiktok": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/widget.png?resize=1600,900&key=d7f31deb"
+  },
+  {
+   "titre": "L'IA imite même les étapes d'un dessin",
+   "categorie": "IA",
+   "texte": "Croquis, encrage, couleurs, calques : cette vidéo montre un dessin en train de naître, sauf que tout a été généré par ChatGPT. Les artistes publient justement ce genre d'accéléré pour prouver qu'ils n'utilisent pas l'IA, d'où la colère sur Reddit. L'indice repéré par les dessinateurs : aucune erreur, aucune retouche, chaque trait est parfait du premier coup.",
+   "lien": "https://www.techradar.com/ai-platforms-assistants/a-real-artist-would-have-erased-and-redrawn-that-hand-at-least-six-times-chatgpt-can-now-fake-the-entire-process-of-drawing-a-picture-but-artists-arent-fooled",
+   "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/79b22802f93f80378940781513b14d2f36490501/news/2026-12-15/img/dessin.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "0 erreur",
+    "legende": "l'indice qui trahit l'IA"
+   },
+   "cadrage": "entier",
+   "titre_tiktok": "C'est [[une IA]] qui dessine",
+   "texte_tiktok": "Croquis, encrage, calques : ChatGPT simule tout le processus. L'indice qui le trahit, selon les dessinateurs : aucune erreur, aucun coup de gomme."
+  },
+  {
+   "titre": "Non, Internet ne va pas s'éteindre aujourd'hui",
+   "categorie": "TECH",
+   "texte": "« Dans 42 heures, Internet s'éteindra » : ce message publié dimanche sur X dépasse 23 millions de vues, avec une échéance cet après-midi vers 15 h 25. Derrière, un compte créé en septembre qui se prend pour Skynet, l'IA de Terminator, et qui renvoie vers une cryptomonnaie. Aucune preuve : les pannes de Microsoft et de Meta sont une coïncidence.",
+   "lien": "https://www.lesnumeriques.com/intelligence-artificielle/internet-s-eteindra-aujourd-hui-a-15h25-un-compte-qui-se-prend-pour-l-ia-de-terminator-affole-le-web-avec-plus-de-23-millions-de-vues-n269632.html",
+   "image": "https://cdn.lesnumeriques.com/optim/news/26/269632/36fba9a3-dans-42-heures-internet-s-eteindra-un-compte-qui-se-prend-pour-l-ia-de-terminator-affole-le-web-avec-23-millions-de-vues_png__1200_678__124-117-2010-1107.webp",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "15 h 25",
+    "legende": "l'heure de la fausse panne"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Non, Internet [[ne va pas s'éteindre]]",
+   "texte_tiktok": "23 millions de vues pour une fausse alerte. Derrière : un compte qui se prend pour l'IA de Terminator et renvoie vers une cryptomonnaie. Respire !",
+   "meme": "sticker:this is fine"
+  },
+  {
+   "titre": "Gemini bosse pendant que tu lui parles",
+   "categorie": "IA",
+   "texte": "Gemini Live, le mode vocal de l'appli, sait maintenant gérer plusieurs tâches pendant la conversation : répondre à un mail, ajouter un rappel, trier ce que filme ta caméra dans un tableau Google Sheets. Il continue même après que tu as raccroché et te prévient quand c'est fini. Gratuit, en cours de déploiement dans le monde sur Android et iPhone.",
+   "lien": "https://blog.google/innovation-and-ai/products/gemini-app/new-gemini-live-agent/",
+   "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/79b22802f93f80378940781513b14d2f36490501/news/2026-12-15/img/gemini_live.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "70+",
+    "legende": "langues prises en charge"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Gemini bosse [[pendant que tu parles]]",
+   "texte_tiktok": "Mails, rappels, tableaux : il gère plusieurs tâches à la voix et continue quand tu as raccroché. Gratuit, il arrive sur Android et iPhone.",
+   "ou": "Appli Gemini → bouton Live"
+  },
+  {
+   "titre": "Cette bouteille géante est peinte sur un mur plat",
+   "categorie": "UI/UX",
+   "texte": "Depuis plus de 20 ans, Carl Leck couvre les murs d'Indianapolis, aux États-Unis, de trompe-l'œil si réalistes que les objets semblent sortir de la façade. Bouteille suspendue, colonnes, lions dorés : tout est dans les ombres et la perspective. Une belle leçon de volume, sans 3D ni IA. Et l'artiste trouve ses clients surtout par le bouche-à-oreille.",
+   "lien": "https://www.creativebloq.com/news/these-3d-optical-illusion-murals-have-been-blowing-minds-for-over-20-years",
+   "image": "https://cdn.mos.cms.futurecdn.net/L7yyYnD4ccjNRTvYV6PSth-1920-80.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "20 ans",
+    "legende": "de trompe-l'œil à Indianapolis"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Cette bouteille [[n'existe pas]]",
+   "texte_tiktok": "Tout est peint sur un mur plat ! Carl Leck réalise ces trompe-l'œil à Indianapolis depuis plus de 20 ans, en jouant sur les ombres et la perspective."
+  },
+  {
+   "titre": "Une phrase devient un film en pâte à modeler",
+   "categorie": "COMMU",
+   "texte": "Claymation est un « skill », un mode d'emploi gratuit à ajouter à un assistant comme Claude Code ou Codex. Tu décris une scène, il la sculpte et l'anime image par image, avec traces de doigts et petits tremblements. Tu peux en tirer une boucle pour un Reel, un décor de site ou un mini-jeu. Il faut passer par une ligne de commande pour l'installer.",
+   "lien": "https://github.com/fournarin/claymation",
+   "image": "https://raw.githubusercontent.com/fournarin/claymation/HEAD/gallery/breakfast.webp",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "12",
+    "legende": "poses par seconde, comme en stop-motion"
+   },
+   "cadrage": "plein",
+   "titre_tiktok": "Une phrase, un film [[en pâte à modeler]]",
+   "texte_tiktok": "Décris une scène, ton assistant IA la sculpte et l'anime façon stop-motion. Gratuit, à ajouter à Claude Code ou Codex.",
+   "ou": "github.com/fournarin/claymation",
+   "image_tiktok": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/79b22802f93f80378940781513b14d2f36490501/news/2026-12-15/img/escargot.jpg"
+  },
+  {
+   "titre": "Meta voulait découper des livres par millions",
+   "categorie": "IA",
+   "texte": "Des documents de justice révèlent le « Project Vellum » : Meta envisageait d'acheter des millions de livres papier, d'en couper la reliure et de les scanner pour entraîner son IA. Des éditeurs et des centaines d'auteurs l'attaquent en justice. Meta répond que des tribunaux ont jugé la pratique légale. On ignore combien de livres ont vraiment été détruits.",
+   "lien": "https://www.404media.co/this-is-how-meta-planned-to-buy-and-destroy-millions-of-books-to-train-ai/",
+   "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/79b22802f93f80378940781513b14d2f36490501/news/2026-12-15/img/livre_scanner.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "3 M",
+    "legende": "de livres visés, au moins"
+   },
+   "cadrage": "plein",
+   "titre_tiktok": "Meta voulait [[découper des livres]]",
+   "texte_tiktok": "Son plan : acheter des millions de livres, couper la reliure et tout scanner pour nourrir son IA. Des auteurs et des éditeurs l'attaquent en justice."
+  },
+  {
+   "titre": "Ton iPhone redevient un iPod à molette",
+   "categorie": "TECH",
+   "texte": "PodTunes transforme l'écran de ton iPhone en iPod, avec quatre modèles au choix, de 2001 à 2007. La molette fait même son petit clic, et l'iPhone pliant s'ouvre sur une bibliothèque façon vieil iTunes. Il faut Apple Music pour écouter les morceaux en entier. Le modèle 2001 est gratuit ; les autres se débloquent avec un achat unique de 9,99 $.",
+   "lien": "https://techcrunch.com/2026/12/14/this-iphone-app-recreates-the-ipod-and-turns-the-duo-into-an-itunes-library/",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/PodTunes-Years-Four-Pods-3840x2160-1.png?w=1600",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "2001",
+    "legende": "le modèle d'iPod offert"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Ton iPhone devient [[un iPod]]",
+   "texte_tiktok": "Quatre modèles, la molette et son petit clic : nostalgie garantie. La version 2001 est gratuite, mais il faut Apple Music pour les morceaux entiers.",
+   "ou": "App Store → PodTunes"
+  },
+  {
+   "titre": "Une alternative gratuite pour piloter ton Mac à la voix",
+   "categorie": "COMMU",
+   "texte": "Freefall reprend l'idée de Skydive, en version ouverte à tous : tu parles, il clique sur ton Mac. Il fonctionne avec l'IA de ton choix (ChatGPT, Claude, Gemini…) et propose un essai à blanc où il montre ses gestes sans rien toucher. Environ 250 étoiles sur GitHub. À réserver aux bricoleurs : installation au terminal et IA facturée à l'usage.",
+   "lien": "https://github.com/walidboulanouar/freefall",
+   "image": "https://raw.githubusercontent.com/walidboulanouar/freefall/HEAD/assets/freefall-readme-hero-light.png",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "250 ★",
+    "legende": "environ, sur GitHub"
+   },
+   "cadrage": "entier",
+   "titre_tiktok": "Pilote ton Mac avec [[l'IA de ton choix]]",
+   "texte_tiktok": "Freefall fait comme Skydive, mais avec ChatGPT, Claude ou Gemini. L'outil est gratuit, mais il s'installe au terminal et l'IA est facturée à l'usage.",
+   "ou": "github.com/walidboulanouar/freefall"
+  },
+  {
+   "titre": "Ces vieux appareils photo deviennent des lampes",
+   "categorie": "UI/UX",
+   "texte": "En Malaisie, le projet Afterlight récupère des appareils photo en panne et les transforme en lampes de bureau. Les rayures et les traces d'usure restent bien visibles, et l'objectif cache parfois la lumière. Chaque pièce est unique et se commande via Instagram, d'environ 50 à 125 $. La livraison à l'étranger se limite à certains pays.",
+   "lien": "https://petapixel.com/2026/12/14/this-maker-turns-vintage-cameras-into-one-of-a-kind-lamps/",
+   "image": "https://petapixel.com/assets/uploads/2026/12/afterlight-camera-lens-lamps-featured.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "1 sur 1",
+    "legende": "chaque lampe est unique"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Un vieil appareil photo [[devient une lampe]]",
+   "texte_tiktok": "Afterlight redonne vie à des appareils en panne, rayures comprises. Chaque lampe est unique, entre 50 et 125 $ environ.",
+   "ou": "Instagram → @afterlight.co__"
+  },
+  {
+   "titre": "2 900 créations ChatGPT dans une seule galerie",
+   "categorie": "COMMU",
+   "texte": "Jeux, mondes 3D, interfaces, courts métrages : cette galerie rassemble environ 2 900 créations réalisées avec GPT-6.3 Astra, le nouveau modèle de ChatGPT, et repérées sur X. Plus de 360 sont fournies avec leur code, leur prompt ou leur recette. Parfait pour trouver une idée à refaire. Déjà plus de 300 étoiles sur GitHub ; le site est en anglais.",
+   "lien": "https://github.com/flowith-ai/awesome-gpt-6.3-astra",
+   "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/79b22802f93f80378940781513b14d2f36490501/news/2026-12-15/img/galerie_astra.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "2 900",
+    "legende": "créations à explorer"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "[[2 900 idées]] à piquer",
+   "texte_tiktok": "Jeux, mondes 3D, interfaces : une galerie gratuite de créations faites avec ChatGPT. Plus de 360 ont leur code, leur prompt ou leur recette.",
+   "ou": "github.com/flowith-ai/awesome-gpt-6.3-astra"
+  }
+ ]
+}
