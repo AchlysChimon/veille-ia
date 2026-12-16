@@ -1,0 +1,285 @@
+{
+ "date": "16 décembre 2026",
+ "accroche": "Une photo qui n'en est pas une, un diplôme passé par l'IA et 45 secondes de film d'un seul coup",
+ "image_couverture": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/9f8743ca854494ef3ff1f575777632bf671f3c07/news/2026-12-16/img/kling.jpg",
+ "tiktok": [
+  1,
+  11,
+  5,
+  8,
+  13,
+  6,
+  16,
+  14
+ ],
+ "couverture_tiktok": "Qu'est-ce qui cloche [[dans cette photo]] ?",
+ "teaser": 14,
+ "tiktok_aprem": [
+  4,
+  3,
+  10,
+  7,
+  9,
+  15,
+  12,
+  2
+ ],
+ "couverture_tiktok_aprem": "Comment avoir son diplôme [[sans jamais réviser]] ?",
+ "teaser_aprem": 2,
+ "items": [
+  {
+   "titre": "Une scène de film de 45 secondes, d'un seul coup",
+   "categorie": "IA",
+   "texte": "Le générateur de vidéos chinois Kling passe à la version 4.5. À partir d'un texte ou d'une image, il crée jusqu'à 45 secondes de vidéo d'une traite, avec musique, bruitages et dialogues synchronisés sur les lèvres. Un mode brouillon permet de tester une idée pour moins cher avant le rendu final. C'est réservé aux abonnés, sur le web et l'ordinateur ; l'appli mobile suivra.",
+   "lien": "https://the-decoder.com/kling-ai-launches-kling-4-5-preview-generating-45-second-ai-video-clips-in-one-pass/",
+   "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/9f8743ca854494ef3ff1f575777632bf671f3c07/news/2026-12-16/img/kling.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "45 s",
+    "legende": "de vidéo en une fois"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "[[45 secondes]] de film en un coup",
+   "texte_tiktok": "Kling 4.5 génère la scène, la musique et les dialogues d'une traite. Réservé aux abonnés, sur le web et l'ordinateur pour l'instant.",
+   "ou": "kling.ai"
+  },
+  {
+   "titre": "Il décroche son diplôme sans jamais étudier",
+   "categorie": "IA",
+   "texte": "Riley Walz, un développeur qui travaille chez OpenAI, a inscrit une IA à sa place dans une université en ligne. Résultat : 22 cours validés et un vrai diplôme. L'IA faisait exprès d'écrire comme un élève moyen, avec des fautes de frappe. Pendant les oraux en visio, elle lui soufflait les réponses à l'écran. Il a tout révélé lui-même ; l'université va examiner son cas.",
+   "lien": "https://the-decoder.com/this-developer-got-a-real-college-diploma-while-an-ai-agent-handled-his-coursework-and-exams/",
+   "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/9f8743ca854494ef3ff1f575777632bf671f3c07/news/2026-12-16/img/diplome.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "22",
+    "legende": "cours validés par une IA"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "L'IA a eu [[son diplôme]] à sa place",
+   "texte_tiktok": "22 cours validés, et des oraux où l'IA lui soufflait tout à l'écran. Il a révélé la triche lui-même, et l'université va examiner son cas.",
+   "image_tiktok": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/9f8743ca854494ef3ff1f575777632bf671f3c07/news/2026-12-16/img/diplome_tt.jpg"
+  },
+  {
+   "titre": "Fredonne un air, Google en fait une chanson",
+   "categorie": "IA",
+   "texte": "Google lance Lyria 4, sa nouvelle IA musicale. Tu peux partir d'un air fredonné, d'un riff de guitare ou d'une boucle de batterie, et elle construit un morceau de 5 minutes maximum. Ensuite, tu changes un couplet ou un instrument sans tout refaire. Il y a une version gratuite avec des crédits quotidiens, mais l'import de voix varie selon les régions.",
+   "lien": "https://thenextweb.com/news/google-lyria-4-flow-music-song-editing-synthid",
+   "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/9f8743ca854494ef3ff1f575777632bf671f3c07/news/2026-12-16/img/lyria.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "5 min",
+    "legende": "de musique au maximum"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Fredonne, l'IA en fait [[une chanson]]",
+   "texte_tiktok": "Lyria 4, de Google, part de ton air ou de ton riff de guitare. Version gratuite avec crédits quotidiens ; l'import de voix dépend des régions.",
+   "ou": "Google Flow Music (web, iPhone, Android)"
+  },
+  {
+   "titre": "472 stations de métro en une journée, guidé par l'IA",
+   "categorie": "IA",
+   "texte": "Passer par les 472 stations du métro de New York le plus vite possible : c'est un vrai record Guinness. Mo Abdelhamid l'a battu en 21 h 14, soit 59 minutes de mieux. Son appli, aidée par l'IA, recalculait l'itinéraire en direct, lui disait quand courir et même où trouver des toilettes. Elle a été créée par Percepta, l'entreprise d'IA où il travaille.",
+   "lien": "https://www.theneuron.ai/news/ai-nyc-subway-challenge-record/",
+   "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/9f8743ca854494ef3ff1f575777632bf671f3c07/news/2026-12-16/img/metro.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "21 h 14",
+    "legende": "pour 472 stations"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "472 stations de métro [[en 21 heures]]",
+   "texte_tiktok": "Une appli aidée par l'IA lui disait quel métro prendre, quand courir et où trouver des toilettes. Record Guinness battu de 59 minutes."
+  },
+  {
+   "titre": "Fujifilm met en garde contre les appareils photo bidouillés",
+   "categorie": "IA",
+   "texte": "Des photographes modifient le logiciel interne de leur appareil pour ajouter des filtres ou améliorer l'autofocus. Avec les outils d'IA qui écrivent le code, la pratique explose. Fujifilm prévient : un logiciel non officiel peut effacer tes photos, bloquer l'appareil pour de bon et annuler la garantie. Ricoh a publié un avertissement similaire ce mois-ci.",
+   "lien": "https://www.theverge.com/gadgets/1056214/fujifilm-warning-vibe-code-camera-software",
+   "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/9f8743ca854494ef3ff1f575777632bf671f3c07/news/2026-12-16/img/fuji.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "Alerte",
+    "legende": "garantie en danger"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Fujifilm dit stop [[aux bidouilles IA]]",
+   "texte_tiktok": "Des photographes modifient leur appareil avec du code écrit par IA. Risques : photos perdues, appareil bloqué et garantie annulée.",
+   "meme": "sticker:this is fine"
+  },
+  {
+   "titre": "Ce robot a appris à bouger avec un animateur de Pixar",
+   "categorie": "IA",
+   "texte": "Voxel est un petit robot orange imaginé par la start-up new-yorkaise Tuesday Labs. Un animateur de Pixar a travaillé ses mouvements : il danse, checke du poing et prend un air perplexe. Son futur métier : ranger la maison. Sauf qu'il ne sait pas encore le faire, et qu'il était télécommandé pendant la démo. Compte 20 000 dollars, pour une livraison en 2028.",
+   "lien": "https://techcrunch.com/2026/12/15/will-a-cuter-robot-get-physical-ai-into-homes-faster/",
+   "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/9f8743ca854494ef3ff1f575777632bf671f3c07/news/2026-12-16/img/voxel_tete.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "20 000 $",
+    "legende": "livraison en 2028"
+   },
+   "cadrage": "plein",
+   "titre_tiktok": "Le robot animé [[façon Pixar]]",
+   "texte_tiktok": "Voxel danse et te checke du poing, grâce à un animateur de Pixar. Mais il ne sait pas encore ranger, et coûtera 20 000 $ en 2028.",
+   "image_tiktok": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/9f8743ca854494ef3ff1f575777632bf671f3c07/news/2026-12-16/img/voxel.jpg"
+  },
+  {
+   "titre": "L'IA a peut-être retrouvé un navire perdu en 1917",
+   "categorie": "IA",
+   "texte": "Un internaute a confié à ChatGPT un vieux télégramme donnant la position du SS Vedamore, coulé au large de l'Irlande. L'IA a corrigé les relevés de boussole selon le champ magnétique de 1917, puis a comparé le résultat à 608 épaves connues. Une seule colle bien. Rien n'est confirmé : il faudra des preuves sur place ou dans les archives.",
+   "lien": "https://x.com/byrohanphilip/status/2131592830904918460",
+   "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/9f8743ca854494ef3ff1f575777632bf671f3c07/news/2026-12-16/img/epave.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "1917",
+    "legende": "l'année du naufrage"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Un navire de 1917 [[retrouvé par l'IA]] ?",
+   "texte_tiktok": "ChatGPT a recalculé sa position avec le champ magnétique de l'époque, puis l'a comparée à 608 épaves. Une piste sérieuse, pas encore confirmée."
+  },
+  {
+   "titre": "L'Europe dit oui à la conduite assistée de Tesla",
+   "categorie": "TECH",
+   "texte": "Les pays de l'Union européenne ont voté pour autoriser le système de Tesla qui accélère, freine et tourne tout seul. Attention, ce n'est pas une voiture autonome : le conducteur doit rester attentif. Douze pays l'avaient déjà accepté, mais pas la France. La Commission européenne doit encore publier sa décision en janvier, et le prix français n'est pas connu.",
+   "lien": "https://www.tesla-mag.com/fsd-europe-vote-approuve-conduite-assistee-tesla-15-decembre/",
+   "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/9f8743ca854494ef3ff1f575777632bf671f3c07/news/2026-12-16/img/tesla.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "Janvier",
+    "legende": "décision finale attendue"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "[[L'Europe dit oui]] à Tesla",
+   "texte_tiktok": "Sa conduite assistée pourrait bientôt arriver en France. Le conducteur doit rester attentif, et la décision finale est attendue en janvier."
+  },
+  {
+   "titre": "Ton iPhone développe tes photos comme de la pellicule",
+   "categorie": "TECH",
+   "texte": "AaronFilm ne colle pas un filtre sur ta photo : l'appli simule 14,7 milliards de grains d'argent, comme sur une vraie pellicule, puis « développe » l'image. Le rendu de nuit, avec ses halos autour des néons, est superbe. Il faut être patient : parfois plus de 30 secondes par photo. Gratuite et sans abonnement, avec une version Pro en option. iPhone seulement.",
+   "lien": "https://petapixel.com/2026/12/15/this-film-loving-iphone-camera-app-simulates-14-7-billion-silver-halide-crystals/",
+   "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/9f8743ca854494ef3ff1f575777632bf671f3c07/news/2026-12-16/img/aaron.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "14,7 Md",
+    "legende": "de grains simulés"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "De la [[vraie fausse pellicule]] sur iPhone",
+   "texte_tiktok": "AaronFilm simule 14,7 milliards de grains d'argent au lieu d'un simple filtre. Gratuite, mais il faut parfois plus de 30 secondes par photo.",
+   "ou": "App Store → AaronFilm"
+  },
+  {
+   "titre": "Figma ajoute l'effet verre et regarde tes vidéos",
+   "categorie": "UI/UX",
+   "texte": "L'assistant IA de Figma, le logiciel de design d'interfaces, gagne plusieurs fonctions. Il pose un effet verre réaliste sur tes boutons et regarde une vidéo pour en recréer l'animation. Bientôt, tu pourras le mentionner dans un commentaire pour qu'il fasse la retouche, et il retiendra tes préférences dans chaque fichier. Ces deux fonctions arrivent dans les prochaines semaines.",
+   "lien": "https://www.figma.com/blog/9-figma-agent-updates/",
+   "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/9f8743ca854494ef3ff1f575777632bf671f3c07/news/2026-12-16/img/figma.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "9",
+    "legende": "nouveautés d'un coup"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Figma fait [[l'effet verre]] tout seul",
+   "texte_tiktok": "L'assistant IA pose l'effet sur tes boutons et recrée une animation à partir d'une vidéo. Sa mémoire arrive dans les prochaines semaines.",
+   "ou": "Figma Design → assistant IA"
+  },
+  {
+   "titre": "Canva réunit plus de 15 IA au même endroit",
+   "categorie": "UI/UX",
+   "texte": "Canva refait son Dream Lab : tu y crées des images, des vidéos, de la musique et des bruitages sans quitter l'appli. Tu peux lancer la même idée dans plusieurs IA et comparer les résultats côte à côte, ou partir d'une recette toute prête, comme une maquette de produit. C'est ouvert aux comptes gratuits, mais chaque création consomme ton quota d'IA.",
+   "lien": "https://petapixel.com/2026/12/15/canva-relaunches-dream-lab-for-ai-video-generation/",
+   "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/9f8743ca854494ef3ff1f575777632bf671f3c07/news/2026-12-16/img/canva.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "15+",
+    "legende": "IA dans un seul outil"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "[[15 IA]] réunies dans Canva",
+   "texte_tiktok": "Images, vidéos, musique : compare plusieurs IA côte à côte dans Dream Lab. Ouvert aux comptes gratuits, dans la limite de ton quota.",
+   "ou": "Canva → Plus → Dream Lab"
+  },
+  {
+   "titre": "Un logo anti-IA copié… par des IA",
+   "categorie": "UI/UX",
+   "texte": "Le festival de Sanremo, grand concours de chanson italien, a choisi un logo tracé à la main par l'artiste Marcello Maloberti, en réaction à l'IA. Les uns adorent, les autres jurent qu'un enfant ferait pareil, et des graphistes le trouvent peu lisible. Le comble : pour le parodier, beaucoup d'internautes ont demandé à une IA d'imiter son écriture.",
+   "lien": "https://www.domusweb.it/it/notizie/2026/12/11/sanremo-2027-logo-marcello-maloberti-ai-meme.html",
+   "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/9f8743ca854494ef3ff1f575777632bf671f3c07/news/2026-12-16/img/sanremo.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "Sanremo",
+    "legende": "édition 2027"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Le logo anti-IA [[copié par l'IA]]",
+   "texte_tiktok": "Sanremo a choisi un logo tracé à la main, en réaction à l'IA. Le comble : les internautes le parodient… avec une IA."
+  },
+  {
+   "titre": "Un piano en 3D à regarder jouer dans ton navigateur",
+   "categorie": "UI/UX",
+   "texte": "OpenPiano montre un piano ouvert où chaque touche actionne son marteau, pendant que deux mains en 3D jouent Chopin ou Debussy. Tu changes de caméra, tu ajoutes tes propres morceaux au format MIDI (une partition numérique) et tu exportes la vidéo jusqu'en 4K. Rien à installer, et le code est libre. Une belle leçon de lumière et d'animation.",
+   "lien": "https://tympanus.net/codrops/discover/openpiano/",
+   "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/9f8743ca854494ef3ff1f575777632bf671f3c07/news/2026-12-16/img/piano.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "88",
+    "legende": "touches animées"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Un [[piano en 3D]] dans ton navigateur",
+   "texte_tiktok": "Chaque marteau bouge en vrai, et deux mains en 3D jouent Chopin. Tu peux même exporter la vidéo en 4K, sans rien installer.",
+   "ou": "openpiano.net"
+  },
+  {
+   "titre": "Cette rue d'Édimbourg est entièrement en 3D",
+   "categorie": "COMMU",
+   "texte": "On jurerait une photo prise après la pluie. C'est pourtant une reconstitution de la vieille ville d'Édimbourg dans Blender, un logiciel 3D gratuit. Son auteur a fait écrire les scripts par ChatGPT, à partir de plans de rues et de données de relief. Tu peux voir le film de 44 secondes, regarder autour de toi à 360° et lire son prompt. Près de 200 étoiles sur GitHub.",
+   "lien": "https://github.com/w1379/Edinburgh-Through-the-Lens",
+   "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/9f8743ca854494ef3ff1f575777632bf671f3c07/news/2026-12-16/img/edimbourg2.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "0 photo",
+    "legende": "tout est en 3D"
+   },
+   "cadrage": "plein",
+   "titre_tiktok": "Cette photo est [[100 % en 3D]]",
+   "texte_tiktok": "La vieille ville d'Édimbourg, reconstruite dans Blender avec des scripts écrits par ChatGPT. Le film, les vues à 360° et le prompt sont en ligne.",
+   "ou": "w1379.com/works/edinburgh",
+   "image_tiktok": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/9f8743ca854494ef3ff1f575777632bf671f3c07/news/2026-12-16/img/edimbourg.jpg"
+  },
+  {
+   "titre": "Tes photos s'ouvrent comme un mille-feuille",
+   "categorie": "COMMU",
+   "texte": "Layer Explode découpe une photo en calques grâce à Nano Banana 3, l'IA d'image de Google : le décor d'un côté, chaque objet de l'autre, avec les zones cachées reconstituées. Tu les écartes en 3D, puis tu télécharges chaque calque en PNG pour ton montage. L'outil est gratuit, mais il s'installe sur ton ordinateur et demande une clé Gemini payante.",
+   "lien": "https://github.com/paolotosolini/nano-banana-3-layer-explode",
+   "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/9f8743ca854494ef3ff1f575777632bf671f3c07/news/2026-12-16/img/calques.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "PNG",
+    "legende": "un calque par objet"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Ta photo [[découpée en calques]]",
+   "texte_tiktok": "L'IA de Google sépare chaque objet et reconstitue le décor caché derrière. Outil gratuit à installer, mais il faut une clé Gemini payante.",
+   "ou": "github.com/paolotosolini/nano-banana-3-layer-explode"
+  },
+  {
+   "titre": "Ton MacBook peut deviner ce que tu tapes",
+   "categorie": "COMMU",
+   "texte": "Chaque touche fait vibrer l'ordinateur un peu différemment, et les MacBook récents ont un capteur de mouvement lisible sans autorisation. Un développeur a entraîné une IA à retrouver le texte tapé grâce à ces vibrations : environ 9 caractères sur 10, sur sa propre machine. Le but est d'alerter, et un petit jeu te laisse tester. Plus de 500 étoiles sur GitHub.",
+   "lien": "https://github.com/ds-kimi/keytremor",
+   "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/9f8743ca854494ef3ff1f575777632bf671f3c07/news/2026-12-16/img/macbook.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "9 sur 10",
+    "legende": "caractères retrouvés"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Ton MacBook [[sent ce que tu tapes]]",
+   "texte_tiktok": "Une IA retrouve environ 9 caractères sur 10 grâce aux vibrations du clavier. Testé par son auteur sur un seul Mac, pour alerter sur le risque.",
+   "ou": "github.com/ds-kimi/keytremor",
+   "meme": "sticker:cat typing"
+  }
+ ]
+}
