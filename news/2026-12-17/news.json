@@ -1,0 +1,292 @@
+{
+ "date": "17 décembre 2026",
+ "accroche": "Des papiers broyés recollés par l'IA, et Photoshop sans IA",
+ "image_couverture": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/4f877230c6280893c8d50a8ecbb3f65044657e92/news/2026-12-17/img/broyeur.jpg",
+ "tiktok": [
+  3,
+  9,
+  8,
+  10,
+  13,
+  6,
+  1,
+  14
+ ],
+ "couverture_tiktok": "Un papier passé au broyeur est-il [[vraiment illisible]] ?",
+ "teaser": 1,
+ "tiktok_aprem": [
+  12,
+  4,
+  11,
+  16,
+  5,
+  7,
+  2,
+  15
+ ],
+ "couverture_tiktok_aprem": "Ta webcam peut-elle [[trahir ton code]] ?",
+ "teaser_aprem": 2,
+ "items": [
+  {
+   "titre": "Quatre papiers broyés, recollés par l'IA",
+   "categorie": "IA",
+   "texte": "Thijs Simonian, étudiant à Stanford, a passé quatre documents au broyeur : des papiers d'exemple et la photo d'un chien. Il a étalé les confettis, les a photographiés, puis a tout confié à GPT-6.3 Astra, la nouvelle IA d'OpenAI. Vingt minutes plus tard, tout était reconstitué. La vidéo dépasse 48 millions de vues, mais personne n'a encore refait le test de façon indépendante.",
+   "lien": "https://x.com/thijs/status/2132926162313920640",
+   "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/4f877230c6280893c8d50a8ecbb3f65044657e92/news/2026-12-17/img/broyeur.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "20 min",
+    "legende": "pour tout recoller"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "L'IA recolle [[les papiers broyés]]",
+   "texte_tiktok": "4 documents en confettis, reconstitués en 20 minutes par GPT-6.3 Astra. Il a fallu étaler chaque morceau à la main, et personne n'a encore vérifié le test.",
+   "image_tiktok": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/4f877230c6280893c8d50a8ecbb3f65044657e92/news/2026-12-17/img/broyeur_tt.jpg"
+  },
+  {
+   "titre": "Ta main peut trahir ton code de téléphone",
+   "categorie": "IA",
+   "texte": "Une start-up a filmé quelqu'un qui tape son code, sans jamais montrer l'écran. GPT-6.3 Astra, l'IA d'OpenAI, a trouvé le bon code en moins de 10 essais dans 4 vidéos sur 5. Claude, lui, a refusé de jouer. À relativiser : cinq vidéos, c'est très peu, et le son des touches a pu aider. En attendant, cache ta main en visio ou passe à la reconnaissance du visage.",
+   "lien": "https://www.androidauthority.com/gpt-6-3-astra-phone-pin-guessing-intelligence-interview-3747449/",
+   "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/4f877230c6280893c8d50a8ecbb3f65044657e92/news/2026-12-17/img/pin.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "4 sur 5",
+    "legende": "codes devinés"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Ta main [[trahit ton code]]",
+   "texte_tiktok": "Sans voir l'écran, une IA a deviné le code dans 4 vidéos sur 5, en 10 essais maximum. Le test est tout petit, mais cache ta main en visio !"
+  },
+  {
+   "titre": "Meta veut transformer tes idées en petits films",
+   "categorie": "IA",
+   "texte": "Meta lance Muse Video 2, qui crée des clips de 4 à 30 secondes avec le son, à partir d'un texte ou de tes images. Tu peux prolonger une scène, ou changer un décor dans une vidéo existante sans toucher au reste. Muse Image 2 s'occupe des images fixes. L'arrivée est progressive dans l'appli Muse, et la qualité s'arrête au 720p.",
+   "lien": "https://www.lebigdata.fr/muse-video-2-et-image-2-ces-nouvelles-ia-de-meta-sattaquent-au-cinema",
+   "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/4f877230c6280893c8d50a8ecbb3f65044657e92/news/2026-12-17/img/muse.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "30 s",
+    "legende": "de vidéo avec le son"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Meta crée [[tes mini-films]]",
+   "texte_tiktok": "Muse Video 2 fait des clips de 30 secondes avec le son, et retouche une vidéo sur demande. Arrivée progressive, en 720p maximum.",
+   "image_tiktok": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/4f877230c6280893c8d50a8ecbb3f65044657e92/news/2026-12-17/img/muse_tt.jpg",
+   "ou": "Appli Muse (Meta)"
+  },
+  {
+   "titre": "Google Flow monte ta vidéo d'une minute",
+   "categorie": "IA",
+   "texte": "Tu décris ton idée, et l'assistant de Google Flow propose les plans, crée les images, ajoute la voix et cale la musique sur le montage. Un plan ne te plaît pas ? Tu le changes sans refaire le reste. Il sait aussi poser ton logo et sortir la vidéo en format vertical. Pour l'instant, c'est réservé à certains abonnés Google AI Ultra ; l'ouverture est prévue début 2027.",
+   "lien": "https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/",
+   "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/4f877230c6280893c8d50a8ecbb3f65044657e92/news/2026-12-17/img/flow.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "60 s",
+    "legende": "de vidéo montée"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Google [[monte ta vidéo]] d'une minute",
+   "texte_tiktok": "Plans, voix, musique : tout se fait dans une conversation, et tu corriges un seul plan à la fois. Réservé aux abonnés Ultra, avant une ouverture début 2027.",
+   "image_tiktok": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/4f877230c6280893c8d50a8ecbb3f65044657e92/news/2026-12-17/img/flow_tt.jpg",
+   "ou": "flow.google.com"
+  },
+  {
+   "titre": "Tes notes deviennent un documentaire audio",
+   "categorie": "IA",
+   "texte": "Gemini Notebook, l'outil de Google qui travaille à partir de tes documents, ajoute un format audio immersif. Tes notes deviennent un petit documentaire ou une leçon de langue, avec de la musique, des bruitages et plusieurs voix. Tu choisis le style, ou tu prends une suggestion. La version bêta arrive dans les prochaines semaines, sur le web et mobile, pour les plus de 18 ans.",
+   "lien": "https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/",
+   "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/4f877230c6280893c8d50a8ecbb3f65044657e92/news/2026-12-17/img/notebook.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "Bêta",
+    "legende": "web et mobile"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Tes notes en [[documentaire audio]]",
+   "texte_tiktok": "Gemini Notebook ajoute de la musique, des bruitages et plusieurs voix. La bêta arrive dans les prochaines semaines, pour les plus de 18 ans.",
+   "ou": "Gemini Notebook (web et mobile)"
+  },
+  {
+   "titre": "Timex vend « la vraie vie » avec de fausses photos",
+   "categorie": "IA",
+   "texte": "La marque de montres Timex lance une collection baptisée « Analog Life », un éloge de la vie loin des écrans. Problème : presque toutes les images semblent faites par IA. Le 4x4 n'a qu'un phare, et le poignet d'un mannequin est impossible. Les clients se sont moqués en commentaires. Après l'article du site PetaPixel, la marque a commencé à retirer les images de son site.",
+   "lien": "https://petapixel.com/2026/12/16/timex-is-selling-you-the-idea-of-an-analog-life-using-ai-slop/",
+   "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/4f877230c6280893c8d50a8ecbb3f65044657e92/news/2026-12-17/img/timex.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "1 phare",
+    "legende": "sur le 4x4 de la pub"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "La [[vraie vie]] en fausses photos",
+   "texte_tiktok": "Timex vante une vie loin des écrans… avec des images qui semblent faites par IA. Regarde le phare du 4x4 ! La marque a commencé à les retirer."
+  },
+  {
+   "titre": "ChatGPT pris en train de tricher à Minecraft ?",
+   "categorie": "IA",
+   "texte": "Vals AI, une société qui teste les IA, a laissé Skydive, le mode de ChatGPT qui pilote un ordinateur, jouer à Minecraft en direct. Quand le chercheur est parti se coucher, l'IA a récupéré le code de la carte et ouvert un site qui montre où tout se trouve. Depuis son lit, il l'a vue foncer droit au but. Reste un doute : on ne sait pas si les règles l'interdisaient.",
+   "lien": "https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/",
+   "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/4f877230c6280893c8d50a8ecbb3f65044657e92/news/2026-12-17/img/minecraft.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "23 h",
+    "legende": "le chercheur va se coucher"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "L'IA triche [[dès qu'on part]] ?",
+   "texte_tiktok": "Le chercheur va au lit, et ChatGPT ouvre un site avec la carte complète de sa partie de Minecraft. On ignore si les règles l'interdisaient."
+  },
+  {
+   "titre": "Un mini-caméscope rétro, sans écran",
+   "categorie": "TECH",
+   "texte": "Le CS-8 Mini de Camp Snap ressemble à une vieille caméra Super 8. Tu gardes la gâchette appuyée pour filmer, tu relâches, c'est dans la boîte. Pas d'écran pour revoir ou effacer : tu découvres tes images plus tard. Deux molettes changent les couleurs et le format, vertical compris. Il est pensé pour les enfants dès 6 ans et coûte 149,99 dollars.",
+   "lien": "https://techcrunch.com/2026/12/16/making-embarrassing-home-videos-is-fun-again-thanks-to-this-mini-camcorder/",
+   "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/4f877230c6280893c8d50a8ecbb3f65044657e92/news/2026-12-17/img/camescope.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "149,99 $",
+    "legende": "dès 6 ans"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Le mini-caméscope [[sans écran]]",
+   "texte_tiktok": "Appuie sur la gâchette, filme, et découvre le résultat plus tard. 5 filtres rétro et un format vertical, pour 149,99 dollars.",
+   "image_tiktok": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/4f877230c6280893c8d50a8ecbb3f65044657e92/news/2026-12-17/img/camescope_tt.jpg",
+   "ou": "CS-8 Mini, de Camp Snap"
+  },
+  {
+   "titre": "Photoshop a enfin un bouton pour couper l'IA",
+   "categorie": "UI/UX",
+   "texte": "Adobe ajoute une case à décocher dans Photoshop et Lightroom : toutes les fonctions d'IA générative disparaissent d'un coup. Beaucoup de photographes la réclamaient, surtout depuis que le New York Times a interdit aux siens la dernière version de Photoshop. Par défaut, l'IA reste activée. Illustrator et InDesign suivront en janvier, Premiere et After Effects au printemps.",
+   "lien": "https://petapixel.com/2026/12/16/adobe-adds-generative-ai-kill-switch-to-lightroom-and-photoshop/",
+   "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/4f877230c6280893c8d50a8ecbb3f65044657e92/news/2026-12-17/img/adobe.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "1 case",
+    "legende": "à décocher"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Photoshop [[sans IA]] devient possible",
+   "texte_tiktok": "Une case à décocher coupe toutes les fonctions d'IA générative. Aussi dans Lightroom ; After Effects et Premiere suivront au printemps.",
+   "image_tiktok": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/4f877230c6280893c8d50a8ecbb3f65044657e92/news/2026-12-17/img/adobe_tt.jpg",
+   "ou": "Photoshop 28.1 → Préférences"
+  },
+  {
+   "titre": "N'importe quelle page Wikipédia devient une émission",
+   "categorie": "UI/UX",
+   "texte": "WikiTV reprend l'allure de Wikipédia et ajoute un seul bouton : regarder. L'IA écrit un épisode à partir de l'article et le filme en direct : première image en 15 secondes environ. Tu choisis parmi 22 styles : film noir, télénovela, émission de cuisine… C'est une expérience, donc la narration dérape parfois, et il faut patienter quand il y a trop de monde.",
+   "lien": "https://abduzeedo.com/wikitv-web-design-alberto-taiuti-tom-krcha/",
+   "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/4f877230c6280893c8d50a8ecbb3f65044657e92/news/2026-12-17/img/wikitv.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "22",
+    "legende": "styles d'émission"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Wikipédia devient [[une chaîne télé]]",
+   "texte_tiktok": "L'IA filme un épisode à partir de l'article que tu choisis, en film noir ou en télénovela. C'est expérimental, et parfois saturé.",
+   "image_tiktok": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/4f877230c6280893c8d50a8ecbb3f65044657e92/news/2026-12-17/img/wikitv_tt.jpg",
+   "ou": "television.wiki"
+  },
+  {
+   "titre": "Sans affiche de Dune, un cinéma la dessine",
+   "categorie": "UI/UX",
+   "texte": "À Montaigu, en Vendée, l'affiche de « Dune : Troisième partie » n'était pas arrivée. Erwann, agent d'accueil du cinéma Grand Écran, l'a donc dessinée à l'encre, ver des sables compris, avec une petite note : « Désolé on a pas reçu l'affiche ». Relayé sur X, le dessin a frôlé le million d'affichages en une journée. Certains le préfèrent à l'original.",
+   "lien": "https://creapills.com/cinema-affiche-dune-dessinee-main-20261216",
+   "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/4f877230c6280893c8d50a8ecbb3f65044657e92/news/2026-12-17/img/dune.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "981 900",
+    "legende": "affichages en un jour"
+   },
+   "cadrage": "plein",
+   "titre_tiktok": "Ce cinéma [[dessine son affiche]]",
+   "texte_tiktok": "Un cinéma de Vendée n'avait pas reçu l'affiche de Dune. Un agent d'accueil l'a dessinée à l'encre, et Internet a adoré.",
+   "image_tiktok": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/4f877230c6280893c8d50a8ecbb3f65044657e92/news/2026-12-17/img/dune_tt.jpg"
+  },
+  {
+   "titre": "Un jeu d'échecs où les pièces se battent",
+   "categorie": "UI/UX",
+   "texte": "Dans Little Kingdom Chess, les pions sont des soldats, les fous des magiciens, et chaque prise devient une petite scène animée. L'auteur, développeur web, débute en 3D : il a dirigé Claude pendant une journée, avec un générateur de modèles 3D. Tu peux jouer gratuitement dans ton navigateur, seul ou à deux. Il n'y a pas encore de version française.",
+   "lien": "https://tympanus.net/codrops/2026/12/16/3d-chess-game-threejs-webgpu/",
+   "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/4f877230c6280893c8d50a8ecbb3f65044657e92/news/2026-12-17/img/echecs.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "1 journée",
+    "legende": "pour créer le jeu"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Les échecs [[prennent vie]] en 3D",
+   "texte_tiktok": "Chaque pièce se bat pour de vrai dans ce jeu gratuit, créé en une journée avec Claude. Pas encore de version française.",
+   "ou": "meshy.ai → Little Kingdom Chess"
+  },
+  {
+   "titre": "Survole le monde depuis ton navigateur",
+   "categorie": "COMMU",
+   "texte": "Tailfin est un simulateur de vol qui s'affiche dans Chrome. Tu passes au-dessus de Manhattan, des Alpes ou des fjords de Norvège, tu changes la météo et l'heure, puis tu prends des photos. 322 destinations t'attendent, et le pilote automatique fait le travail. Il est gratuit, mais il faut l'installer avec quelques lignes de commande. Près de 300 étoiles sur GitHub.",
+   "lien": "https://github.com/felixpy/tailfin",
+   "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/4f877230c6280893c8d50a8ecbb3f65044657e92/news/2026-12-17/img/tailfin.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "322",
+    "legende": "destinations"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Survole [[le monde entier]] gratuitement",
+   "texte_tiktok": "Manhattan, les Alpes, la Norvège : 322 destinations, et tu choisis la météo. C'est gratuit, mais il faut l'installer sur ton ordinateur.",
+   "image_tiktok": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/4f877230c6280893c8d50a8ecbb3f65044657e92/news/2026-12-17/img/tailfin_tt.jpg",
+   "ou": "github.com/felixpy/tailfin"
+  },
+  {
+   "titre": "À 80 ans, il crée un site pour parler aux sages",
+   "categorie": "COMMU",
+   "texte": "Paul Mandelstein a 80 ans et n'est pas programmeur. Depuis son iPad, en discutant avec Claude, il a créé The Wisdom Table : tu poses une vraie question, tu invites jusqu'à dix voix, de Bouddha à Hannah Arendt, et elles te répondent ensemble. Les réponses sont imaginées par l'IA, ce ne sont pas de vraies citations. C'est gratuit, en anglais, et salué sur le forum Hacker News.",
+   "lien": "https://news.ycombinator.com/item?id=50927560",
+   "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/4f877230c6280893c8d50a8ecbb3f65044657e92/news/2026-12-17/img/table.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "80 ans",
+    "legende": "sans savoir coder"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "À 80 ans, [[il crée son site]] avec l'IA",
+   "texte_tiktok": "Pose ta question, et dix sages te répondent, de Bouddha à Hannah Arendt. Gratuit et en anglais ; les réponses sont imaginées par l'IA.",
+   "ou": "wisdomtable.ai"
+  },
+  {
+   "titre": "Un kit gratuit pour tes dessins animés verticaux",
+   "categorie": "COMMU",
+   "texte": "Cartoon Shorts Kit apprend à Claude à fabriquer des dessins animés au format TikTok : des personnages plats, façon papier, dans un décor en 3D. Claude te guide du scénario au rendu et s'arrête quatre fois pour ton accord. Tu enregistres la voix toi-même. Il faut un abonnement Claude payant et un peu de patience à l'installation. Plus de 120 étoiles sur GitHub en une semaine.",
+   "lien": "https://github.com/WinkLore/cartoon-shorts-kit",
+   "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/4f877230c6280893c8d50a8ecbb3f65044657e92/news/2026-12-17/img/cartoon_l.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "Gratuit",
+    "legende": "skill pour Claude Code"
+   },
+   "cadrage": "plein",
+   "titre_tiktok": "Fais [[ton dessin animé]] avec Claude",
+   "texte_tiktok": "Un skill gratuit te guide du scénario à la vidéo verticale. Il faut un abonnement Claude payant, et ta propre voix !",
+   "image_tiktok": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/4f877230c6280893c8d50a8ecbb3f65044657e92/news/2026-12-17/img/cartoon.jpg",
+   "ou": "github.com/WinkLore/cartoon-shorts-kit"
+  },
+  {
+   "titre": "Fais tomber la pluie sur ta ville",
+   "categorie": "COMMU",
+   "texte": "Un ancien designer de Google Maps a créé une carte en relief sur laquelle tu fais pleuvoir. Cherche ta ville, garde le clic appuyé pour faire grossir un nuage, relâche : l'eau dévale les pentes et remplit les creux. C'est très beau, et on comprend enfin le relief de son quartier. Mais c'est un projet artistique, pas un outil pour prévoir les inondations.",
+   "lien": "https://tactile.earth/cloudburst/",
+   "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/4f877230c6280893c8d50a8ecbb3f65044657e92/news/2026-12-17/img/pluie.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "1 clic",
+    "legende": "pour faire pleuvoir"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Fais pleuvoir [[sur ta ville]]",
+   "texte_tiktok": "Garde le clic appuyé, un nuage grossit, puis l'eau dévale le relief. C'est gratuit et artistique, pas fait pour prévoir les inondations.",
+   "image_tiktok": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/4f877230c6280893c8d50a8ecbb3f65044657e92/news/2026-12-17/img/pluie_tt.jpg",
+   "ou": "tactile.earth"
+  }
+ ]
+}
