@@ -1,0 +1,303 @@
+{
+  "date": "18 décembre 2026",
+  "accroche": "Un palais disparu renaît en 3D, et Claude écrit sous ta dictée",
+  "image_couverture": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/main/news/2026-12-18/img/yuanmingyuan.jpg",
+  "tiktok": [
+    2,
+    9,
+    6,
+    13,
+    8,
+    1,
+    15
+  ],
+  "couverture_tiktok": "Un palais détruit en 1860 peut-il [[renaître en 3D]] ?",
+  "teaser": 1,
+  "tiktok_aprem": [
+    3,
+    4,
+    10,
+    7,
+    14,
+    11,
+    5,
+    16
+  ],
+  "couverture_tiktok_aprem": "L'IA lit-elle [[sur tes lèvres]] ?",
+  "teaser_aprem": 5,
+  "items": [
+    {
+      "titre": "Un palais disparu reconstruit par l'IA",
+      "categorie": "IA",
+      "texte": "Le Palais d'été de Pékin a été pillé et incendié en 1860. Un créateur chinois l'a fait revivre en 3D avec GPT-6.3 Astra, la nouvelle IA d'OpenAI : 24 heures de travail et plus de 300 documents historiques (plans, peintures, fouilles). Chaque image est un monde 3D construit en code, pour un film de 92 secondes en 4K. Plus de 2 millions de vues sur X.",
+      "lien": "https://x.com/Khazix0918/status/2132275712455540912",
+      "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/main/news/2026-12-18/img/yuanmingyuan.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "1860",
+        "legende": "l'année où il a brûlé"
+      },
+      "cadrage": "plein",
+      "titre_tiktok": "Un palais disparu [[renaît en 3D]]",
+      "texte_tiktok": "Détruit en 1860, le Palais d'été de Pékin revit dans un film 4K fait par GPT-6.3 Astra, à partir de 300 documents d'époque. 24 h de calcul, aucun décor téléchargé.",
+      "image_tiktok": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/main/news/2026-12-18/img/yuanmingyuan_tt.jpg"
+    },
+    {
+      "titre": "Parle, Claude écrit à ta place",
+      "categorie": "IA",
+      "texte": "Nouvelle fonction « quick write » dans l'appli Claude pour ordinateur : tu maintiens un raccourci clavier et tu parles, le texte s'écrit directement dans ton mail ou ta messagerie. Claude enlève tes hésitations, et un 2e raccourci lui fait rédiger une réponse. En bêta, gratuit compris, mais pas sur les comptes Team et Entreprise. Bonus : traduction orale sur téléphone.",
+      "lien": "https://claude.com/resources/articles/talk-instead-of-type",
+      "image": "https://assets.claude.com/e5cf3765a7265a7d23dfe873635afcb1fa37ce21.gif",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "60",
+        "legende": "langues en dictée"
+      },
+      "ou": "Appli Claude pour ordinateur → Réglages → quick write",
+      "cadrage": "entier",
+      "titre_tiktok": "Tu parles, [[Claude écrit]]",
+      "texte_tiktok": "Maintiens un raccourci et parle : le texte s'écrit dans n'importe quelle appli. En bêta, gratuit compris. Et sur téléphone, Claude traduit à voix haute.",
+      "image_tiktok": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/main/news/2026-12-18/img/claude_tt.jpg"
+    },
+    {
+      "titre": "Gemini t'écoute et parle en même temps",
+      "categorie": "IA",
+      "texte": "Google lance Gemini Live Duplex 1, une IA vocale qui écoute, regarde par ta caméra et parle en même temps. Fini d'attendre ton tour : tu peux la couper, lui montrer un objet en pleine phrase, et elle réagit en direct. Elle est surtout réglée pour l'anglais et se teste pour l'instant dans Google AI Studio ; l'appli Gemini reçoit, elle, la version Gemini Live 1.",
+      "lien": "https://blog.google/innovation-and-ai/models-and-research/gemini-models/gemini-live-duplex-1/",
+      "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/DuplexDemo-Thumbnail-Hero.width-1000.format-webp.webp",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Écoute",
+          "Regarde",
+          "Parle"
+        ]
+      },
+      "ou": "aistudio.google.com",
+      "cadrage": "carte",
+      "titre_tiktok": "Gemini te parle [[sans attendre ton tour]]",
+      "texte_tiktok": "Cette IA vocale écoute, regarde ta caméra et parle en même temps : tu peux la couper comme un ami. Surtout en anglais, à tester dans Google AI Studio."
+    },
+    {
+      "titre": "Une page de manga devient un anime en 6 minutes",
+      "categorie": "IA",
+      "texte": "Adil Alimzhanov a demandé à GPT-6.3 Astra, l'IA d'OpenAI, de dessiner une planche de manga, puis de l'animer avec Kling 4.5, une IA vidéo. Résultat : une bagarre en noir et blanc devient un anime en couleur, sans aucune image fournie au départ, juste un texte. La vidéo dépasse 3,6 millions de vues. Le procédé doit arriver bientôt sur Higgsfield, un site de création vidéo.",
+      "lien": "https://x.com/adilinthewild/status/2132317680632009024",
+      "image": "https://x.com/adilinthewild/status/2132317680632009024",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "6 min",
+        "legende": "du manga à l'anime"
+      },
+      "cadrage": "plein",
+      "titre_tiktok": "Du manga à l'anime [[en 6 minutes]]",
+      "texte_tiktok": "Une IA dessine la planche, une autre l'anime : un simple texte suffit, sans aucune image de départ. Bientôt sur Higgsfield, un site de vidéo IA."
+    },
+    {
+      "titre": "Non, l'IA ne lit pas (encore) sur les lèvres",
+      "categorie": "IA",
+      "texte": "Des vidéos virales affirment que GPT-6.3 Astra, la nouvelle IA d'OpenAI, devine ce que disent des gens filmés sans le son. Alex Volkov, animateur du podcast ThursdAI, a fait un vrai test à l'aveugle sur ses propres vidéos : seulement 15 mots justes sur 184, soit 8,2 %. Avec des logiciels spécialisés en plus, le score monte à 71,7 %. Le risque pour la vie privée reste réel.",
+      "lien": "https://decrypt.co/385260/reading-lips-guessing-pins-gpt-6-3-astra-getting-creepy",
+      "image": "https://x.com/alexmichael/status/2132975458799198260",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "8,2 %",
+        "legende": "de mots justes"
+      },
+      "cadrage": "carte",
+      "titre_tiktok": "L'IA lit sur les lèvres ? [[Pas si vite]]",
+      "texte_tiktok": "Des vidéos virales le promettent. Au vrai test à l'aveugle, l'IA d'OpenAI n'a trouvé que 8 % des mots… mais 72 % avec des outils spécialisés en renfort.",
+      "meme_aprem": "sticker:side eye cat"
+    },
+    {
+      "titre": "Des robots descendent sauver des mineurs",
+      "categorie": "IA",
+      "texte": "UBTech, fabricant chinois de robots, montre cinq humanoïdes Walker S3 (1,70 m) dans une grotte : ils rampent dans une faille, repèrent des mineurs coincés, s'agenouillent pour les aider à grimper et portent des brancards. À la fin, l'un d'eux tient un chiot. La vidéo n'est ni accélérée ni générée par IA, mais l'accident était une mise en scène.",
+      "lien": "https://www.techradar.com/science/robotics/ubtech-walker-s3-robot-stars-in-cave-rescue-mission-1-7m-tall-humanoid-shown-carrying-stretchers-and-giving-miners-leg-ups-to-safety",
+      "image": "https://cdn.mos.cms.futurecdn.net/EaS4D2KsnY5robtEYaihQk-2000-80.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "1,70 m",
+        "legende": "de robot sauveteur"
+      },
+      "cadrage": "carte",
+      "titre_tiktok": "Des robots [[sauvent des mineurs]]",
+      "texte_tiktok": "Cinq humanoïdes rampent dans une grotte, aident des mineurs à grimper et portent des brancards. Vidéo réelle, mais sauvetage mis en scène."
+    },
+    {
+      "titre": "ChatGPT arrive sur ta montre, et le Père Noël aussi",
+      "categorie": "IA",
+      "texte": "OpenAI sort sa première appli ChatGPT pour Apple Watch. Elle sert à joindre ton « dot », l'assistant personnel de ChatGPT qui travaille pour toi entre deux conversations : lire ses messages, lui dicter une réponse ou l'appeler. Réservé aux abonnés Plus, Pro et Business. Et pour les fêtes, la voix du Père Noël revient dans ChatGPT Voice, gratuit compris, jusqu'au 1er janvier.",
+      "lien": "https://9to5mac.com/2026/12/17/chatgpt-apple-watch-dots-mac-menu-bar/",
+      "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/chatgpt-apple-watch-app-dots.webp",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Montre",
+          "Dot",
+          "Père Noël"
+        ]
+      },
+      "ou": "ChatGPT Voice → icône flocon",
+      "cadrage": "carte",
+      "titre_tiktok": "ChatGPT [[sur ta montre]]",
+      "texte_tiktok": "Ton assistant ChatGPT se lit et s'appelle depuis l'Apple Watch (Plus, Pro, Business). Et la voix du Père Noël revient, même en gratuit, jusqu'au 1er janvier."
+    },
+    {
+      "titre": "Google te demande de te connecter dès la page 4",
+      "categorie": "TECH",
+      "texte": "Depuis le 16 décembre, si tu cherches sur Google sans être connecté à un compte, tu ne vois plus que les 3 premières pages de résultats sur ordinateur. Pour aller plus loin, Google affiche « connecte-toi pour vérifier que tu es humain ». Le but : bloquer les robots qui aspirent ses résultats. Les outils de référencement sont perturbés ; le mobile n'est pas concerné.",
+      "lien": "https://www.seroundtable.com/google-search-login-30-results-42783.html",
+      "image": "https://images.seroundtable.com/google-sign-in-to-continue-vUQp7QAg.gif",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "30",
+        "legende": "résultats sans compte"
+      },
+      "cadrage": "entier",
+      "titre_tiktok": "Google te bloque [[à la page 4]]",
+      "texte_tiktok": "Sur ordinateur, sans compte Google, impossible de dépasser les 30 premiers résultats : il faut se connecter pour « prouver qu'on est humain ».",
+      "meme": "sticker:this is fine"
+    },
+    {
+      "titre": "Oreo change de logo, Internet grogne",
+      "categorie": "UI/UX",
+      "texte": "Oreo, la marque de biscuits, dévoile son premier nouveau logo depuis 2001. Exit le relief, les dégradés et les ombres : place à un lettrage plat, arrondi et un brin rétro, toujours cerclé de bleu. Sur X, beaucoup le trouvent « sans âme » ; le site Creative Bloq, lui, y voit une vraie amélioration. Il apparaîtra sur les paquets en 2027.",
+      "lien": "https://www.creativebloq.com/news/everyones-hating-on-the-new-oreo-logo-but-i-kind-of-love-it",
+      "image": "https://cdn.mos.cms.futurecdn.net/vr8KtMjNdMyTChPbfKS9Ye-1200-80.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "25 ans",
+        "legende": "pour l'ancien logo"
+      },
+      "cadrage": "entier",
+      "titre_tiktok": "Oreo [[aplatit son logo]]",
+      "texte_tiktok": "Fini le relief de 2001 : le nouveau logo est plat et rétro, et Internet le trouve « sans âme ». Tu en penses quoi ? Il arrive sur les paquets en 2027."
+    },
+    {
+      "titre": "Un livre KitKat avec une vraie barre dedans",
+      "categorie": "UI/UX",
+      "texte": "En Thaïlande, KitKat publie un livre qui prend le contre-pied des guides de productivité : il t'encourage à ralentir et à souffler. La dernière page cache une vraie barre KitKat. Et quand plusieurs exemplaires sont rangés côte à côte, leurs tranches dessinent une barre géante. Une campagne de l'agence VML, exposée dans les librairies B2S.",
+      "lien": "https://creapills.com/kitkat-livre-anti-productivite-pause-break-20261217",
+      "image": "https://creapills.com/wp-content/uploads/2026/12/kitkat-livre-anti-productivite-pause-break-20261215.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Pause",
+          "Livre",
+          "KitKat"
+        ]
+      },
+      "cadrage": "carte",
+      "titre_tiktok": "Un livre qui cache [[un vrai KitKat]]",
+      "texte_tiktok": "Ce livre anti-productivité cache une vraie barre en dernière page. Rangés côte à côte, les exemplaires forment un KitKat géant."
+    },
+    {
+      "titre": "Ikea glisse ses rangements dans un manteau",
+      "categorie": "UI/UX",
+      "texte": "Ikea a fait créer à Paris une veste de défilé, signée par le créateur Gilles Asquin. Dedans, chaque poche reprend un rangement de la marque, des boîtes SKUBB aux armoires PAX. La tirette de la fermeture est une clé Allen et les anses imitent le célèbre sac bleu FRAKTA. Une pièce unique pour une campagne au Moyen-Orient, pas un produit en vente.",
+      "lien": "https://creapills.com/ikea-veste-haute-couture-rangement-20261217",
+      "image": "https://creapills.com/wp-content/uploads/2026/12/ikea-veste-haute-couture-rangement.jpeg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "SKUBB",
+          "PAX",
+          "FRAKTA"
+        ]
+      },
+      "cadrage": "carte",
+      "titre_tiktok": "Ikea range tout [[dans une veste]]",
+      "texte_tiktok": "Chaque poche imite un rangement Ikea, la tirette est une clé Allen. Une pièce unique de défilé, pas un produit en vente."
+    },
+    {
+      "titre": "L'IA de Figma débarque dans Slack",
+      "categorie": "UI/UX",
+      "texte": "Tu peux maintenant écrire @Figma dans une conversation Slack, la messagerie d'équipe. L'agent IA de Figma lit les échanges et peut appliquer les retours sur une maquette, créer un prototype à partir d'une idée, résumer la discussion dans un tableau FigJam ou retrouver un fichier. Il consomme des crédits IA, et un administrateur doit d'abord installer l'appli.",
+      "lien": "https://www.figma.com/release-notes/",
+      "image": false,
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "@Figma",
+          "Slack",
+          "FigJam"
+        ]
+      },
+      "ou": "Slack → appli Figma → écrire @Figma"
+    },
+    {
+      "titre": "Un outil qui décortique n'importe quelle vidéo",
+      "categorie": "COMMU",
+      "texte": "reav est un « skill » gratuit, un mode d'emploi pour assistant de code comme Claude Code. Tu lui donnes une pub ou un clip que tu as le droit d'utiliser : il compte les plans, mesure leur durée, repère les coupes calées sur la musique et analyse le son. Il peut ensuite écrire la recette pour faire une vidéo originale avec les mêmes choix. Déjà 330 étoiles sur GitHub.",
+      "lien": "https://github.com/kunchenguid/reav",
+      "image": "https://raw.githubusercontent.com/kunchenguid/reav/HEAD/docs/launch-film/poster.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Plans",
+          "Rythme",
+          "Son"
+        ]
+      },
+      "ou": "github.com/kunchenguid/reav",
+      "cadrage": "carte",
+      "titre_tiktok": "Il [[décortique tes vidéos]] préférées",
+      "texte_tiktok": "Ce skill gratuit compte les plans, le rythme et les coupes d'une vidéo, puis te donne la recette pour en faire une à toi. 330 étoiles sur GitHub."
+    },
+    {
+      "titre": "Manhattan en 8K, sans un seul modèle 3D téléchargé",
+      "categorie": "COMMU",
+      "texte": "Un développeur a fait coder par Claude, en une soirée, un survol de Manhattan de 10 secondes : 1 311 passants, 150 véhicules, des pigeons et des châteaux d'eau, tout est généré par du code dans Blender, le logiciel 3D gratuit. Rendu en 8K sur un MacBook Air. Le dépôt donne la scène, le guide en 15 chapitres et le skill pour refaire ton propre plan.",
+      "lien": "https://github.com/Prithvi-Web/cinematic-city-blender",
+      "image": "https://raw.githubusercontent.com/Prithvi-Web/cinematic-city-blender/HEAD/media/final_frame.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "1 311",
+        "legende": "passants en code"
+      },
+      "ou": "github.com/Prithvi-Web/cinematic-city-blender",
+      "cadrage": "carte",
+      "titre_tiktok": "Manhattan en 8K, [[100 % codé]]",
+      "texte_tiktok": "1 311 passants et 150 véhicules, tout écrit en code par Claude dans Blender, rendu sur un MacBook Air. Le guide et le skill sont gratuits."
+    },
+    {
+      "titre": "Filme ta pièce, retrouve-la en 3D",
+      "categorie": "COMMU",
+      "texte": "blender-anything est un plugin gratuit pour Claude Code. Tu filmes un lieu avec ton téléphone : l'IA retrouve la position de la caméra, mesure la pièce, la reconstruit dans Blender à la bonne taille et imite la lumière. Elle précise ce qu'elle a mesuré et ce qu'elle a deviné. Le résultat est une vraie scène 3D modifiable. Plus de 600 étoiles sur GitHub.",
+      "lien": "https://github.com/TiElixir/blender-anything",
+      "image": "https://raw.githubusercontent.com/TiElixir/blender-anything/HEAD/docs/assets/hero.gif",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Vidéo",
+          "Mesure",
+          "Blender"
+        ]
+      },
+      "ou": "github.com/TiElixir/blender-anything",
+      "cadrage": "entier",
+      "titre_tiktok": "Ta pièce filmée [[devient de la 3D]]",
+      "texte_tiktok": "Filme un lieu au téléphone : ce plugin gratuit le reconstruit dans Blender, à la bonne taille et avec la même lumière."
+    },
+    {
+      "titre": "Ton IA fait enfin du vrai motion design",
+      "categorie": "COMMU",
+      "texte": "Demande une vidéo à une IA et tu obtiens souvent un fond sombre et des textes qui apparaissent en fondu. Ce skill gratuit change sa méthode : il étudie le produit, prépare chaque plan et chaque transition, puis vérifie le fichier final. Les vidéos sont montées avec Remotion. Encore en version alpha, et l'auteur prévient : l'IA peut inventer des détails sur une marque.",
+      "lien": "https://github.com/Phantom-Con-Artist/unparalleled-motion-design",
+      "image": "https://raw.githubusercontent.com/Phantom-Con-Artist/unparalleled-motion-design/media/sett-stills.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Plans",
+          "Transitions",
+          "Remotion"
+        ]
+      },
+      "ou": "github.com/Phantom-Con-Artist/unparalleled-motion-design",
+      "cadrage": "entier",
+      "titre_tiktok": "Ton IA fait enfin [[du vrai motion design]]",
+      "texte_tiktok": "Ce skill gratuit apprend à ton IA à préparer chaque plan et chaque transition. Encore en alpha : vérifie les infos de marque qu'elle invente."
+    }
+  ]
+}
