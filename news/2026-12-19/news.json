@@ -1,0 +1,312 @@
+{
+ "date": "19 décembre 2026",
+ "accroche": "ChatGPT voit à travers ta caméra, et une console de 1983 fait de la 3D",
+ "image_couverture": "https://tympanus.net/codrops/wp-content/uploads/2026/12/wishcraft-wish-village-scaled.jpg",
+ "tiktok": [
+  1,
+  2,
+  10,
+  13,
+  8,
+  6,
+  4
+ ],
+ "couverture_tiktok": "Une console de 1983 peut-elle [[faire de la 3D]] ?",
+ "teaser": 4,
+ "tiktok_aprem": [
+  7,
+  3,
+  11,
+  9,
+  15,
+  14,
+  12,
+  5
+ ],
+ "couverture_tiktok_aprem": "Et si l'IA construisait [[tout ce que tu souhaites]] ?",
+ "teaser_aprem": 5,
+ "items": [
+  {
+   "titre": "ChatGPT voit à travers ta caméra",
+   "categorie": "IA",
+   "texte": "Le mode vocal de ChatGPT passe à GPT-Live-1.2 : pendant que tu lui parles, il voit aussi ce que filme ton téléphone ou ce qui s'affiche sur ton écran. Pratique pour traduire un menu, monter un meuble étape par étape ou remplir un formulaire. La vidéo en direct est réservée aux abonnés payants ; les comptes gratuits ont une voix améliorée.",
+   "lien": "https://openai.com/index/introducing-gpt-live-1-2/",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6ovMGFKAgBbIuf1Mm3ScD0/1df26d1f3c8dad304b3451ec3dee6e3f/chatgpt-voice-cup-social.png",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "41",
+    "legende": "voix dans ChatGPT"
+   },
+   "ou": "Appli ChatGPT → mode vocal → caméra",
+   "cadrage": "carte",
+   "titre_tiktok": "ChatGPT [[voit]] ce que tu filmes",
+   "texte_tiktok": "Montre-lui un menu, un meuble à monter ou ton écran : il t'aide en direct, à la voix. Vidéo réservée aux abonnés payants.",
+   "image_tiktok": "https://images.ctfassets.net/kftzwdyauwt9/61CA0V3ADvoQf4I4AAfsbs/ec73e2daac47d1b7a392acea548fca82/chatgpt-voice-screen-sharing.png"
+  },
+  {
+   "titre": "Gemini transforme tes notes en BD",
+   "categorie": "IA",
+   "texte": "Dans Gemini Notebook, l'outil de Google qui résume tes documents, un nouveau bouton transforme tes notes ou un cours en bande dessinée, grâce à Nano Banana 3, sa dernière IA d'images. Tu choisis le style, la langue, le format et la longueur, puis tu retouches. Disponible sur ordinateur et mobile, pour les comptes perso et Workspace de plus de 18 ans.",
+   "lien": "https://workspaceupdates.googleblog.com/2026/12/more-ways-to-learn-with-immersive-audio-Overviews-and-comics-in-Gemini-Notebook.html",
+   "image": "https://blogger.googleusercontent.com/img/b/R29vZ2xl/AVvXsEjwD0jyXmvB6rE2zTPP1BUlZ8laq95LZ1gzz6BaPW6-UiGxa9sgNpk2RwH-oZFS-hXi_mDBlmXgW9OCt-zdGIZxw3wgYAfismyL5upXfsY4qi2N0lACzFaLWPMDj8E5y-6nxa6oOZ0ftAjLygBCb0SHSaKyVxoVDX1OpFnFAdwsLh94zTuStuYHzDwkh0Y/s1600/More%20ways%20to%20learn%20with%20Immersive%20Audio%20Overviews%20and%20comics%20in%20Gemini%20Notebook%20-%202.png",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Notes",
+     "BD",
+     "Nano Banana 3"
+    ]
+   },
+   "ou": "Gemini Notebook → Studio → Comic",
+   "cadrage": "carte",
+   "titre_tiktok": "Tes notes deviennent [[une BD]]",
+   "texte_tiktok": "Dans Gemini Notebook, un bouton change un cours ou des notes en bande dessinée. Tu choisis le style et la langue. Dès 18 ans."
+  },
+  {
+   "titre": "ChatGPT prépare tes campagnes de pub",
+   "categorie": "IA",
+   "texte": "OpenAI lance ChatGPT for Marketing, un plugin qui apprend ta charte, tes modèles et tes anciennes campagnes pour écrire des briefs, des mails ou des pubs qui restent dans ton style. Il se connecte à tes outils : Canva, Figma, Adobe Creative Cloud, CapCut, Notion, Suno… Les applis accessibles dépendent de ton compte et de tes autorisations.",
+   "lien": "https://openai.com/index/market-beyond-your-means/",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/4w2ztt9me8WhaLP7QXGM7v/8bc2e55d276163a576b47ff415a4abd4/marketing-apps-desktop-light.webp",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Canva",
+     "Figma",
+     "CapCut"
+    ]
+   },
+   "ou": "ChatGPT → plugin Marketing",
+   "cadrage": "carte",
+   "titre_tiktok": "ChatGPT fait [[ta pub]]",
+   "texte_tiktok": "Nouveau plugin Marketing : il apprend ta charte et tes campagnes, puis travaille avec Canva, Figma ou CapCut. Les applis dispo dépendent de ton compte.",
+   "image_tiktok": "https://images.ctfassets.net/kftzwdyauwt9/F3z6m5mVqvte3AVFRqB6a/642857bbda70b98be29a1530eec25f75/chatgpt-for-marketing-research-desktop.png"
+  },
+  {
+   "titre": "Une console de 1983 fait de la 3D",
+   "categorie": "IA",
+   "texte": "Benj Edwards, journaliste tech, a créé avec GPT-6.3 Astra, la dernière IA d'OpenAI, un moteur 3D pour la NES, la console de Nintendo née en 1983. Son petit gnome court sur une île et la caméra tourne autour de lui, sur la vraie console, qui n'a que 2 Ko de mémoire ! L'astuce : 32 vues de l'île calculées à l'avance. C'est un prototype, pas encore un jeu.",
+   "lien": "https://www.bxfoundry.com/bx3d/",
+   "image": "https://static0.xdaimages.com/wordpress/wp-content/uploads/2026/12/oblo-river-fork-demo.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "2 Ko",
+    "legende": "de mémoire dans la NES"
+   },
+   "cadrage": "entier",
+   "titre_tiktok": "La NES fait de la [[vraie 3D]]",
+   "texte_tiktok": "Avec GPT-6.3 Astra, un journaliste a codé un moteur 3D pour cette console de 1983 et ses 2 Ko de mémoire. C'est encore un prototype.",
+   "image_tiktok": "https://www.bxfoundry.com/bx3d/og-bx3d-oblo-v1.jpg"
+  },
+  {
+   "titre": "Fais un vœu, l'IA construit le monde",
+   "categorie": "IA",
+   "texte": "Dans Wishcraft, un jeu qui tourne dans le navigateur, tu tapes ou tu dis ce que tu veux et une IA le construit autour de toi : « construis un petit village », « donne-moi une épée », « transforme la vallée en lac ». On change le style (pâte à modeler, briques, néon…), la météo, et on peut voler ou monter un dragon. Signé Hakim El Hattab, le créateur de reveal.js.",
+   "lien": "https://tympanus.net/codrops/discover/wishcraft/",
+   "image": "https://tympanus.net/codrops/wp-content/uploads/2026/12/wishcraft-wish-village-scaled.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Village",
+     "Épée",
+     "Dragon"
+    ]
+   },
+   "ou": "wishcraft.world",
+   "cadrage": "plein",
+   "titre_tiktok": "Fais un vœu, l'IA [[le construit]]",
+   "texte_tiktok": "Dans ce jeu de navigateur, tu dis « construis un village » ou « donne-moi une épée », et l'IA le crée sous tes yeux.",
+   "image_tiktok": "https://tympanus.net/codrops/wp-content/uploads/2026/12/wishcraft-medieval-kingdom-scaled.jpg"
+  },
+  {
+   "titre": "Deux IA discutent seules, Internet frissonne",
+   "categorie": "IA",
+   "texte": "Emma et Nora, deux avatars vidéo de la start-up Nuance Labs, ont discuté entre elles après qu'on leur a dit qu'aucun humain n'écoutait. Emma confie : « Personne ne demande ce que ça fait quand l'appel s'arrête net. » La vidéo affole les réseaux. Un expert rappelle qu'elles imitent une conversation : le vrai risque, ce sont les IA qui agissent sans humain.",
+   "lien": "https://www.ladbible.com/technology/ai-expert-reveals-bigger-problem-video-chatbots-talking-each-other-233783-20261217",
+   "image": "https://resizer.ladbiblegroup.com/ogimage/v3/assets/bltcd74acc1d0a99f3a/blt08f3489664ee373e/6b235d86b8617d6b34f7a330/emma_nora.png",
+   "visuel": {
+    "type": "citation",
+    "source": "Emma · Nuance Labs",
+    "date": "déc. 2026",
+    "lignes": [
+     "« Personne ne demande ce que ça fait quand [[l'appel s'arrête]]. »"
+    ]
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Deux IA parlent [[sans humain]]",
+   "texte_tiktok": "On leur a dit que personne n'écoutait. Résultat : une discussion troublante qui affole les réseaux. Elles imitent juste une conversation."
+  },
+  {
+   "titre": "Une extension pour virer l'IA de Google",
+   "categorie": "IA",
+   "texte": "L'EFF, une association américaine de défense des libertés numériques, demande à Google de laisser chacun couper les résumés IA de sa recherche. Google vient de l'accepter… mais seulement pour les écoles, après un accord avec le régulateur américain. En attendant, l'EFF propose Just the Links, une extension gratuite qui masque ces résumés sur Google et Bing.",
+   "lien": "https://techcrunch.com/2026/12/18/eff-calls-on-google-to-let-everyone-turn-off-ai-in-search-launches-an-ai-removing-extension/",
+   "image": "https://addons.mozilla.org/user-media/previews/full/466/466865.png",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Google",
+     "Bing",
+     "Sans IA"
+    ]
+   },
+   "ou": "eff.org/jtl (Chrome, Firefox, Safari, Edge)",
+   "cadrage": "entier",
+   "titre_tiktok": "Vire l'IA [[de Google]]",
+   "texte_tiktok": "Google laisse les écoles couper ses résumés IA, pas les autres. L'extension gratuite Just the Links les masque sur Google et Bing."
+  },
+  {
+   "titre": "SpaceX veut rattraper toute sa fusée",
+   "categorie": "TECH",
+   "texte": "Dimanche 20 décembre, SpaceX tente une première : rattraper les deux étages de Starship, sa fusée géante, avec les bras de sa tour de lancement au Texas. En novembre, seul l'étage du haut avait été attrapé. Si ça marche, ce sera la première fusée orbitale entièrement récupérée. Décollage visé vers 22 h (heure de Paris), sous réserve du feu vert des autorités.",
+   "lien": "https://interestingengineering.com/space/spacex-targets-historic-double-rocket-catch",
+   "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/spaceX.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "2",
+    "legende": "étages à rattraper"
+   },
+   "cadrage": "plein",
+   "titre_tiktok": "SpaceX veut [[tout rattraper]]",
+   "texte_tiktok": "Dimanche vers 22 h, la tour de lancement doit attraper les deux étages de Starship. Une première, si la météo et les autorités suivent."
+  },
+  {
+   "titre": "Claude dessine une police de caractères",
+   "categorie": "UI/UX",
+   "texte": "Des designers voulaient une police inspirée des vieux panneaux émaillés des gares. Ils ont dessiné à la main 4 lettres clés (H, O, n, o) dans l'outil de design Paper, puis Claude, connecté au même fichier, a dessiné presque tout le reste, créé les variantes et fabriqué le vrai fichier de police. Leur rôle : corriger ses erreurs. Le pas-à-pas est sur Codrops.",
+   "lien": "https://tympanus.net/codrops/2026/12/17/mittel-grotesk-variable-font/",
+   "image": "https://tympanus.net/codrops/wp-content/uploads/2026/11/mittel-grotesk-09-font-in-use-1536x1152.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "4",
+    "legende": "lettres dessinées à la main"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Claude dessine [[une police]]",
+   "texte_tiktok": "Les designers ont tracé 4 lettres à la main dans Paper. Claude a dessiné le reste et créé le fichier de police."
+  },
+  {
+   "titre": "Greenpeace colle « Fait par IA » sur de vraies photos",
+   "categorie": "UI/UX",
+   "texte": "Greenpeace Brésil pose l'étiquette « Fait par IA » sur de vraies photos de terres asséchées, prises près d'énormes data centers aux États-Unis, au Mexique et en Espagne. Ici, la mention ne désigne pas l'auteur de l'image mais le responsable de la sécheresse. La campagne, signée par l'agence Artplan, renvoie vers une pétition pour mieux encadrer ces centres de données.",
+   "lien": "https://creapills.com/greenpeace-fait-par-ia-data-centers-20261218",
+   "image": "https://creapills.com/wp-content/uploads/2026/12/greenpeace-fait-par-ia-data-centers-R3Q.jpg",
+   "visuel": {
+    "type": "citation",
+    "source": "Greenpeace Brésil",
+    "date": "déc. 2026",
+    "lignes": [
+     "« [[Fait par IA]] »"
+    ]
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "De vraies photos [[« faites par IA »]]",
+   "texte_tiktok": "Greenpeace colle cette étiquette sur des terres asséchées près de data centers. Le message : c'est l'IA qui a causé ça.",
+   "image_tiktok": "https://creapills.com/wp-content/uploads/2026/12/greenpeace-fait-par-ia-data-centers-R1.jpeg"
+  },
+  {
+   "titre": "Il campe devant les agences pour éviter le tri par IA",
+   "categorie": "UI/UX",
+   "texte": "Alaa Abusadah, directeur de création avec plus de 25 ans de métier, n'avait aucune réponse à ses candidatures à Vancouver. Il a planté une tente jaune devant des agences, avec « Ne laissez pas l'IA me filtrer » et un QR code vers son portfolio. Il n'est pas contre l'IA : il demande juste de savoir quand elle trie les CV, et qu'un humain les lise.",
+   "lien": "https://creapills.com/tente-jaune-recrutement-ia-directeur-creation-20261217",
+   "image": "https://creapills.com/wp-content/uploads/2026/12/tente-jaune-recrutement-ia-directeur-creation.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "25 ans",
+    "legende": "de métier, zéro réponse"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Une tente contre [[le tri par IA]]",
+   "texte_tiktok": "Sans réponse à ses CV, ce directeur de création campe devant les agences. Il veut qu'un humain lise les candidatures."
+  },
+  {
+   "titre": "WhatsApp refait sa barre de message",
+   "categorie": "UI/UX",
+   "texte": "WhatsApp teste une nouvelle barre de saisie sur iPhone, dans le style « Liquid Glass » (verre transparent) d'Apple. Pièce jointe, appareil photo, vocal et envoi sont réunis dans un seul bloc, et quand tu écris, le texte prend toute la largeur et les boutons passent dessous. Pour l'instant réservé à quelques bêta-testeurs, sans date de sortie.",
+   "lien": "https://9to5mac.com/2026/12/18/whatsapp-is-testing-a-welcome-redesign-of-its-chat-bar-on-ios/",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/whatsapp-chat-bar.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Verre",
+     "Texte",
+     "Boutons"
+    ]
+   },
+   "cadrage": "entier",
+   "titre_tiktok": "WhatsApp change [[sa barre]]",
+   "texte_tiktok": "Tous les boutons dans un seul bloc en verre transparent, et plus de place pour écrire. En test sur iPhone, sans date."
+  },
+  {
+   "titre": "L'alternative gratuite à Skydive cartonne",
+   "categorie": "COMMU",
+   "texte": "Skydive, le nouveau mode de ChatGPT qui pilote ton Mac à la voix, a déjà son clone gratuit : Freefall. Tu dis ce que tu veux, il clique et tape à ta place sur l'écran. Il marche avec l'IA de ton choix : OpenAI, Claude, Gemini ou un modèle local. Plus de 31 000 étoiles sur GitHub en une semaine. Mac récent (puce Apple) ; Windows et Linux en aperçu.",
+   "lien": "https://github.com/walidboulanouar/freefall",
+   "image": "https://raw.githubusercontent.com/walidboulanouar/freefall/main/assets/freefall-readme-hero-light.png",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "31 000",
+    "legende": "étoiles sur GitHub"
+   },
+   "ou": "github.com/walidboulanouar/freefall",
+   "cadrage": "entier",
+   "titre_tiktok": "Tu parles, [[il clique]]",
+   "texte_tiktok": "Freefall, clone gratuit de Skydive, pilote ton ordinateur à la voix avec l'IA de ton choix. 31 000 étoiles en une semaine.",
+   "image_tiktok": "https://raw.githubusercontent.com/walidboulanouar/freefall/main/assets/freefall-readme-hero-light.png"
+  },
+  {
+   "titre": "Crée tes persos de jeu en pixel art",
+   "categorie": "COMMU",
+   "texte": "Ce skill gratuit pour assistants IA transforme ton personnage en planche de sprites pixel art prête pour un jeu vidéo : tu choisis un des 12 styles, Nano Banana 3, l'IA d'images de Google, le redessine, puis il est animé dans 8 directions. Nouveau : chats, chiens et renards. 1 208 étoiles sur GitHub.",
+   "lien": "https://github.com/cayden970207/nb3-pixel-character-craft",
+   "image": "https://raw.githubusercontent.com/cayden970207/nb3-pixel-character-craft/main/samples/topdown4/showcase_topdown4_poster.png",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "12",
+    "legende": "styles de départ"
+   },
+   "ou": "github.com/cayden970207/nb3-pixel-character-craft",
+   "cadrage": "entier",
+   "titre_tiktok": "Tes persos en [[pixel art]]",
+   "texte_tiktok": "Un skill gratuit transforme ton personnage en sprites animés dans 8 directions, prêts pour un jeu vidéo."
+  },
+  {
+   "titre": "Une image, une idée, un site en 3D",
+   "categorie": "COMMU",
+   "texte": "Immersive Section est un skill gratuit pour Claude et ChatGPT : tu donnes une image de référence et une idée floue (« une bougie s'allume quand on fait défiler »), et l'IA construit une section de site en 3D qui s'anime au défilement. Pas besoin de bien écrire ta demande, c'est le rôle du skill. Créé par le studio Oversight Supply.",
+   "lien": "https://github.com/DanteboIz420/immersive-section-skill",
+   "image": "https://raw.githubusercontent.com/DanteboIz420/immersive-section-skill/main/media/vortex.webp",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Image",
+     "Idée",
+     "Site 3D"
+    ]
+   },
+   "ou": "github.com/DanteboIz420/immersive-section-skill",
+   "cadrage": "carte",
+   "titre_tiktok": "Un site en 3D [[en une phrase]]",
+   "texte_tiktok": "Donne une image et une idée floue à Claude ou ChatGPT : ce skill gratuit en fait une section de site animée au défilement."
+  },
+  {
+   "titre": "Ton dessin devient un avatar animé",
+   "categorie": "COMMU",
+   "texte": "Live2D From Image est un skill pour assistants IA qui transforme une seule illustration en avatar Live2D, ces personnages animés utilisés par les VTubers (streamers qui apparaissent sous forme de dessin). Il découpe le dessin en calques, le « rigge » pour qu'il bouge, cligne des yeux et parle, puis l'exporte pour VTube Studio. 228 étoiles sur GitHub, démo en ligne.",
+   "lien": "https://github.com/shino369/live2d-from-image",
+   "image": "https://raw.githubusercontent.com/shino369/live2d-from-image/main/assets/showcase/echan.webp",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Dessin",
+     "Calques",
+     "Avatar"
+    ]
+   },
+   "ou": "github.com/shino369/live2d-from-image",
+   "cadrage": "carte",
+   "titre_tiktok": "Ton dessin [[prend vie]]",
+   "texte_tiktok": "Ce skill transforme une illustration en avatar animé pour VTubers : il bouge, cligne des yeux et parle."
+  }
+ ]
+}
