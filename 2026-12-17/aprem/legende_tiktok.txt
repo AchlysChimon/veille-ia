@@ -1,0 +1,17 @@
+Ta webcam peut-elle trahir ton code ? 👇
+
+1. Les échecs prennent vie en 3D — https://tympanus.net/codrops/2026/12/16/3d-chess-game-threejs-webgpu/
+   👉 Où le trouver : meshy.ai → Little Kingdom Chess
+2. Google monte ta vidéo d'une minute — https://blog.google/innovation-and-ai/models-and-research/google-labs/google-flow-agent-preview/
+   👉 Où le trouver : flow.google.com
+3. Ce cinéma dessine son affiche — https://creapills.com/cinema-affiche-dune-dessinee-main-20261216
+4. Fais pleuvoir sur ta ville — https://tactile.earth/cloudburst/
+   👉 Où le trouver : tactile.earth
+5. Tes notes en documentaire audio — https://blog.google/innovation-and-ai/products/gemini-notebook/immersive-audio-overviews-gemini-notebook/
+   👉 Où le trouver : Gemini Notebook (web et mobile)
+6. L'IA triche dès qu'on part ? — https://the-decoder.com/openais-skydive-allegedly-cheated-at-minecraft-the-moment-its-human-walked-away/
+7. Ta main trahit ton code — https://www.androidauthority.com/gpt-6-3-astra-phone-pin-guessing-intelligence-interview-3747449/
+8. Fais ton dessin animé avec Claude — https://github.com/WinkLore/cartoon-shorts-kit
+   👉 Où le trouver : github.com/WinkLore/cartoon-shorts-kit
+
+#ia #intelligenceartificielle #veilleia #chatgpt #claude #design #techtok
