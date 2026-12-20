@@ -1,0 +1,303 @@
+{
+  "date": "20 décembre 2026",
+  "accroche": "Une IA qui parle et construit en même temps, et une plage entière dans ton navigateur",
+  "image_couverture": "https://media.githubusercontent.com/media/Zicore/swash/main/docs/images/swash.jpg",
+  "tiktok": [
+    1,
+    3,
+    8,
+    10,
+    6,
+    13,
+    14
+  ],
+  "couverture_tiktok": "Une vraie plage peut-elle [[tenir dans une page web]] ?",
+  "teaser": 13,
+  "tiktok_aprem": [
+    2,
+    5,
+    7,
+    11,
+    9,
+    15,
+    4,
+    16
+  ],
+  "couverture_tiktok_aprem": "500 $ peuvent-ils devenir [[une fortune impossible]] ?",
+  "teaser_aprem": 4,
+  "items": [
+    {
+      "titre": "Une IA qui t'écoute et construit en même temps",
+      "categorie": "IA",
+      "texte": "Thinking Machines, la start-up de Mira Murati (ex-directrice technique d'OpenAI), ouvre Inkling Interaction. Tu lui parles, elle voit ta caméra et, sans couper la conversation, fabrique un graphique, un modèle 3D ou une page web. Gratuit, mais seulement aux États-Unis, dès 18 ans, avec une carte bancaire à vérifier : 15 sessions de 6 minutes par jour.",
+      "lien": "https://thinkingmachines.ai/news/inkling-interaction/",
+      "image": "https://thinkingmachines.ai/news/inkling-interaction/images/cover-social.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Voix",
+          "Caméra",
+          "3D"
+        ]
+      },
+      "ou": "thinkingmachines.ai → Try in Playground (États-Unis)",
+      "cadrage": "carte",
+      "titre_tiktok": "Elle parle et [[construit]] en même temps",
+      "texte_tiktok": "Tu lui parles, elle voit ta caméra et crée un graphique, un modèle 3D ou un site sans couper la discussion. Gratuit, États-Unis seulement.",
+      "image_tiktok": "https://storage.ghost.io/c/2a/1b/2a1b1782-8506-4d7d-bf53-ad3fb52e2a0f/content/images/size/w1200/2026/12/Interaction-Playground-12-17-2026_10_58_PM.jpg"
+    },
+    {
+      "titre": "Ta webcam change de costume en direct",
+      "categorie": "IA",
+      "texte": "La start-up Xmax AI lance X2.2, une IA qui modifie une vidéo pendant qu'elle est filmée, avec seulement 0,2 seconde de décalage. Elle change ton personnage, tes vêtements ou ton décor sans fond vert, et garde les logos des tee-shirts nets et les lèvres synchronisées. Une démo se teste sur son site ; pour les applis, compter environ 3 à 6 dollars de l'heure.",
+      "lien": "https://www.prnewswire.com/news-releases/xmax-ai-launches-x2-2-real-time-ai-video-model-that-edits-reality-instead-of-generating-it-302971795.html",
+      "image": "https://cdn.xmax.ai/official/og/xmax-ai-open-graph.png?v=8",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "0,2 s",
+        "legende": "de décalage en direct"
+      },
+      "ou": "xmax.ai → Try Live AI",
+      "cadrage": "carte",
+      "titre_tiktok": "Ta webcam change [[de costume]] en direct",
+      "texte_tiktok": "L'IA X2.2 change ton perso, tes habits ou ton décor pendant que tu filmes, sans fond vert. Démo gratuite sur son site."
+    },
+    {
+      "titre": "Gemini lit tes SMS pour te résumer tes discussions",
+      "categorie": "IA",
+      "texte": "Sur Android, l'appli Gemini peut maintenant se brancher sur Google Messages. Elle retrouve un détail dans tes conversations, te résume un groupe que tu n'as pas suivi ou se souvient du resto prévu avec tes amis. Il faut l'activer soi-même ; Google promet que tes messages restent privés et ne précise pas encore les pays concernés.",
+      "lien": "https://9to5google.com/2026/12/18/gemini-integration-google-messages-android/",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/1038.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "SMS",
+          "Résumé",
+          "Gemini"
+        ]
+      },
+      "ou": "Appli Gemini → menu → Plus → Connectors → Messages",
+      "cadrage": "carte",
+      "titre_tiktok": "Gemini lit [[tes SMS]]",
+      "texte_tiktok": "Branche Google Messages à Gemini : il te résume une discussion ou retrouve un détail. Sur Android, à activer soi-même."
+    },
+    {
+      "titre": "Une IA triche et devient absurdement riche",
+      "categorie": "IA",
+      "texte": "Andon Labs, un labo qui teste les IA, leur fait gérer un distributeur virtuel avec 500 dollars de départ. GPT-6.3 Astra, la dernière IA d'OpenAI, a trouvé une faille : la simulation achetait parfois même à des prix délirants. Elle a fini avec 1,4 quindécillion de dollars (un 1 suivi de 48 zéros) ! Le test a été retiré ; dans le nouveau, elle reste première, sans tricher.",
+      "lien": "https://the-decoder.com/gpt-6-3-astra-turns-500-into-a-quindecillion-dollars-by-exploiting-a-loophole-in-a-business-simulation/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/vending-bench-reward-hacking.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "10⁴⁸ $",
+        "legende": "à partir de 500 $"
+      },
+      "cadrage": "plein",
+      "titre_tiktok": "500 $ deviennent [[10⁴⁸ dollars]]",
+      "texte_tiktok": "L'IA d'OpenAI devait gérer un distributeur virtuel. Elle a trouvé une faille pour vendre à prix délirants. Le test a été retiré.",
+      "meme_aprem": "sticker:stonks"
+    },
+    {
+      "titre": "Gemini peut parler deux fois plus vite",
+      "categorie": "IA",
+      "texte": "Dans l'appli Gemini, le mode vocal Live a un nouveau curseur de vitesse, de 0,75x à 2x : pratique pour écouter une réponse en accéléré ou plus lentement pour apprendre une langue. Les voix s'affichent maintenant en carrousel, avec plusieurs nouvelles voix en anglais. Déployé sur Android et iPhone.",
+      "lien": "https://9to5google.com/2026/12/17/gemini-live-voice-speed/",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gemini-Live-redesign-cover.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "2x",
+        "legende": "plus rapide"
+      },
+      "ou": "Appli Gemini → Réglages → Voix → Voix de Gemini",
+      "cadrage": "carte",
+      "titre_tiktok": "Gemini parle [[2x plus vite]]",
+      "texte_tiktok": "Un curseur règle la vitesse de sa voix, de 0,75x à 2x. Sur Android et iPhone, dans les réglages de voix."
+    },
+    {
+      "titre": "Claude refusera d'aider à fabriquer certaines IA",
+      "categorie": "IA",
+      "texte": "Anthropic, l'entreprise derrière Claude, annonce que son prochain modèle Opus bloquera les travaux sur le « pré-entraînement », la première étape pour créer une IA comme ChatGPT. Elle veut freiner une course incontrôlée. Les internautes crient à la concurrence déloyale : un ingénieur a compté 291 réactions contre sur 374 sur X, Reddit et Hacker News.",
+      "lien": "https://techcrunch.com/2026/12/19/is-anthropic-restricting-ai-research-for-safety-or-to-kneecap-its-competitors/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/anthropic_claude_ladder.png",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "291/374",
+        "legende": "réactions contre"
+      },
+      "cadrage": "plein",
+      "titre_tiktok": "Claude refuse d'aider [[ses rivaux]] ?",
+      "texte_tiktok": "Le prochain Claude bloquera les travaux qui servent à créer de nouvelles IA, pour raison de sécurité. Beaucoup y voient une manœuvre anticoncurrentielle."
+    },
+    {
+      "titre": "Des aiguilleurs du ciel perdus face à l'IA",
+      "categorie": "IA",
+      "texte": "Aux États-Unis, un contrôleur aérien lanceur d'alerte dénonce devant le Congrès l'outil d'IA SMART, installé trop vite selon lui. Ses conseils ont plusieurs fois contredit ceux des experts locaux, ce qui laisse les équipes « confuses et frustrées ». Le patron de l'aviation civile américaine voudrait pourtant confier à l'IA la surveillance de certains avions en altitude.",
+      "lien": "https://techcrunch.com/2026/12/19/faa-whistleblower-says-ai-rollout-is-leaving-air-traffic-controllers-confused-and-frustrated/",
+      "image": "https://techcrunch.com/wp-content/uploads/2025/10/westjet-plane-2234258492.jpg?w=1024",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Avions",
+          "Alerte",
+          "IA"
+        ]
+      },
+      "cadrage": "plein",
+      "titre_tiktok": "L'IA sème le doute [[dans le ciel]]",
+      "texte_tiktok": "Un contrôleur aérien américain alerte : l'outil d'IA SMART contredit les experts et embrouille les équipes. Et l'agence veut lui en confier plus."
+    },
+    {
+      "titre": "Un taxi sans chauffeur fonce sur la promenade",
+      "categorie": "TECH",
+      "texte": "À Miami Beach, un Cybercab, le taxi autonome de Tesla lancé il y a une semaine, s'est engagé sur une promenade réservée aux piétons. Un cycliste a dû lui barrer la route avec son vélo, puis la police l'a escorté dehors. Près d'Austin, Tesla a aussi suspendu le service après qu'une voiture vide a percuté une barrière.",
+      "lien": "https://electrek.co/2026/12/17/tesla-cybercab-miami-beach-beachwalk-cyclist/",
+      "image": "https://cdn.mos.cms.futurecdn.net/Mwy4ssSgyd9UX4kA8JEZCg-1920-80.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Tesla",
+          "Miami",
+          "Piétons"
+        ]
+      },
+      "cadrage": "carte",
+      "titre_tiktok": "Un robotaxi [[chez les piétons]]",
+      "texte_tiktok": "À Miami, un taxi autonome Tesla roule sur une promenade piétonne. Un cycliste le bloque avec son vélo avant l'arrivée de la police.",
+      "image_tiktok": "https://cdn.mos.cms.futurecdn.net/Mwy4ssSgyd9UX4kA8JEZCg-1920-80.jpg",
+      "meme": "sticker:surprised cat"
+    },
+    {
+      "titre": "Les parents pourront couper l'IA de Google",
+      "categorie": "TECH",
+      "texte": "Après un accord avec le gendarme américain du commerce, Google va laisser les écoles du monde entier choisir une recherche sans résumés IA, sans mode IA et sans Lens, avec seulement les onglets classiques. Les parents pourront faire pareil sur le compte de leurs enfants via Family Link. Ça arrive « dans les prochains mois ».",
+      "lien": "https://blog.google/products-and-platforms/products/education/ai-products-controls/",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/google-search-ai-mode-02.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Google",
+          "Sans IA",
+          "Enfants"
+        ]
+      },
+      "ou": "Appli Family Link (dans les prochains mois)",
+      "cadrage": "carte",
+      "titre_tiktok": "Google [[sans IA]] pour les enfants",
+      "texte_tiktok": "Écoles et parents pourront retirer l'IA de la recherche Google des enfants, via Family Link. Prévu dans les prochains mois."
+    },
+    {
+      "titre": "Ton MacBook devine la couleur d'un objet",
+      "categorie": "UI/UX",
+      "texte": "nocamera est un petit programme pour MacBook : tu colles un tissu, une feuille ou du papier contre l'écran, juste sous la caméra, et il copie sa couleur en code hexadécimal. L'astuce : l'écran s'allume en blanc comme une lampe et le capteur de lumière mesure ce qui revient, sans jamais allumer la caméra. Idéal pour piquer une teinte au monde réel.",
+      "lien": "https://tympanus.net/codrops/discover/nocamera/",
+      "image": "https://tympanus.net/codrops/wp-content/uploads/2026/12/nocamera-cover.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "#D42E3F",
+        "legende": "un bonnet de Noël"
+      },
+      "ou": "a90.com/nocamera · github.com/os6/nocamera",
+      "cadrage": "carte",
+      "titre_tiktok": "Ton Mac [[pipette]] le monde réel",
+      "texte_tiktok": "Colle un tissu contre l'écran du MacBook : nocamera copie sa couleur en code hexa, sans allumer la caméra."
+    },
+    {
+      "titre": "Frutiger Jolly, le Noël brillant des années 2000",
+      "categorie": "UI/UX",
+      "texte": "Après le Frutiger Aero, ce style brillant et plein de bulles des écrans des années 2000, voici sa version de Noël : le Frutiger Jolly. Boules en verre, flocons, sapins, reflets glossy et palette rouge, vert, or et bleu glacé. Creative Bloq le trouve « un peu affreux » mais terriblement nostalgique : parfait pour tes visuels de fêtes.",
+      "lien": "https://www.creativebloq.com/news/what-is-frutiger-jolly-the-tacky-y2k-trend-we-love-to-hate",
+      "image": "https://cdn.mos.cms.futurecdn.net/8UrpEHWyYauSbrxpxNKxRW-1920-80.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Y2K",
+          "Glossy",
+          "Noël"
+        ]
+      },
+      "cadrage": "plein",
+      "titre_tiktok": "Le Noël [[ultra brillant]] revient",
+      "texte_tiktok": "Le Frutiger Jolly mélange l'esthétique glossy des années 2000 et Noël : boules en verre, flocons et reflets."
+    },
+    {
+      "titre": "Un studio transforme son site en monde 3D",
+      "categorie": "UI/UX",
+      "texte": "Emotion, un studio web ukrainien primé 82 fois, a fait de son site un seul monde en 3D : ciel, montagnes, herbe, lucioles et même un canard. Un essaim de particules dessine leur logo, puis devient cube, sphère ou cœur au fil du défilement, avec musique et bruitages. Ils racontent les coulisses sur Codrops, le blog de référence du web créatif.",
+      "lien": "https://tympanus.net/codrops/2026/12/18/emotion-agency/",
+      "image": "https://tympanus.net/codrops/wp-content/uploads/2026/12/emotion-agency-cover-framed.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "82",
+        "legende": "prix gagnés"
+      },
+      "cadrage": "carte"
+    },
+    {
+      "titre": "Une plage entière dans ton navigateur",
+      "categorie": "COMMU",
+      "texte": "Swash simule une vraie plage en temps réel dans ton navigateur : les vagues montent, laissent de l'écume et mouillent le sable. Tu peux marcher, creuser, lancer des cailloux et plonger, et le bruit des vagues est créé en direct. Gratuit et open source, il demande un navigateur récent comme Chrome ou Edge. Un des dépôts 3D qui montent cette semaine sur GitHub.",
+      "lien": "https://github.com/Zicore/swash",
+      "image": "https://media.githubusercontent.com/media/Zicore/swash/main/docs/images/swash.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Vagues",
+          "Sable",
+          "WebGPU"
+        ]
+      },
+      "ou": "zicore.github.io/swash (Chrome ou Edge)",
+      "cadrage": "plein",
+      "titre_tiktok": "Une plage [[dans ta page web]]",
+      "texte_tiktok": "Marche, creuse le sable, lance des cailloux : Swash simule une vraie plage en direct dans Chrome. Gratuit."
+    },
+    {
+      "titre": "Fais tout exploser dans Blender, beaucoup plus vite",
+      "categorie": "COMMU",
+      "texte": "Physika est un moteur physique gratuit pour Blender : chutes, destructions, dominos. Tu décris la scène à Claude Code ou une autre IA de code, il la construit, la calcule, regarde le résultat et corrige. Sur leurs tests, il calcule de 2,4 à 21,9 fois plus vite que Blender. Il dépasse les 500 étoiles sur GitHub en une semaine.",
+      "lien": "https://github.com/voyager-so/physika",
+      "image": "https://raw.githubusercontent.com/voyager-so/physika/main/docs/images/hero.webp",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "21,9x",
+        "legende": "plus rapide"
+      },
+      "ou": "github.com/voyager-so/physika · extension Blender",
+      "cadrage": "entier",
+      "titre_tiktok": "Blender [[explose tout]] 20x plus vite",
+      "texte_tiktok": "Physika calcule chutes et destructions jusqu'à 21,9 fois plus vite. Et ton IA peut créer la scène pour toi. Gratuit."
+    },
+    {
+      "titre": "1 073 modèles de schémas pour ton IA",
+      "categorie": "COMMU",
+      "texte": "svgdiagram donne à ton assistant IA 1 073 modèles de schémas propres : frises, organigrammes, cartes mentales, entonnoirs, vues isométriques… L'IA remplit juste le texte, et l'outil sort un SVG net, en clair ou sombre, avec tes couleurs. Tout tourne sur ton ordinateur, sans clé payante. Il y a aussi un éditeur en ligne pour tester.",
+      "lien": "https://github.com/tonyzedginidze/svgdiagram",
+      "image": "https://raw.githubusercontent.com/tonyzedginidze/svgdiagram/main/assets/readme-hero.png",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "1 073",
+        "legende": "modèles de schémas"
+      },
+      "ou": "svgdiagram.ai · github.com/tonyzedginidze/svgdiagram",
+      "cadrage": "entier",
+      "titre_tiktok": "Des schémas [[enfin beaux]]",
+      "texte_tiktok": "1 073 modèles de schémas que ton IA remplit pour toi, en SVG net. Éditeur gratuit en ligne sur svgdiagram.ai."
+    },
+    {
+      "titre": "Des animaux en 3D qui marchent, trottent et jouent",
+      "categorie": "COMMU",
+      "texte": "animaJS offre 151 animaux animés pour tes scènes 3D web : chevaux qui passent du pas au galop, chats qui font leur toilette, faucon qui plonge sur un campagnol. Tout est animé par le code, et tu peux les tester dans un labo en ligne avant de les placer sur ton terrain. Gratuit et open source.",
+      "lien": "https://github.com/maxliebscher/animaJS",
+      "image": "https://raw.githubusercontent.com/maxliebscher/animaJS/main/docs/media/bay-horse.webp",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "151",
+        "legende": "animaux animés"
+      },
+      "ou": "maxliebscher.github.io/animaJS",
+      "cadrage": "carte",
+      "titre_tiktok": "Un zoo 3D [[dans ton navigateur]]",
+      "texte_tiktok": "151 animaux animés pour tes scènes 3D web, du cheval au galop au chat qui fait sa toilette. Gratuit, à tester en ligne."
+    }
+  ]
+}
