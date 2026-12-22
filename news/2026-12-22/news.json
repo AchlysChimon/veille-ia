@@ -1,0 +1,317 @@
+{
+  "date": "22 décembre 2026",
+  "accroche": "Claude dessine des objets à imprimer, et l'IA d'OpenAI fabrique des jeux vidéo",
+  "image_couverture": "https://raw.githubusercontent.com/apekshik/anywater/main/media/encounter.jpg",
+  "tiktok": [
+    1,
+    3,
+    6,
+    8,
+    11,
+    16,
+    2
+  ],
+  "couverture_tiktok": "Une IA peut-elle créer [[deux jeux vidéo]] en deux semaines ?",
+  "teaser": 2,
+  "tiktok_aprem": [
+    5,
+    7,
+    10,
+    12,
+    4,
+    13,
+    9,
+    15
+  ],
+  "couverture_tiktok_aprem": "Et si une IA [[inventait un champion]] de poker ?",
+  "teaser_aprem": 9,
+  "items": [
+    {
+      "titre": "Claude dessine des objets à imprimer en 3D",
+      "categorie": "IA",
+      "texte": "Nouveau dans Claude : 3D Builds. Tu décris un objet (un crochet pour ton casque, une étagère sous ta fenêtre…) et Claude en dessine le modèle 3D. Tu peux le modifier en cliquant dessus, le tester dans une petite simulation physique, puis l'exporter pour l'imprimante 3D avec la liste des pièces. En bêta, réservé aux abonnés payants Pro, Max et Ultra.",
+      "lien": "https://support.claude.com/en/articles/19151300-get-started-with-claude-3d-builds",
+      "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/main/news/2026-12-22/img/claude_3d.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Décris",
+          "Teste",
+          "Imprime"
+        ]
+      },
+      "ou": "Claude → Artefacts → + → 3D Builds",
+      "cadrage": "carte",
+      "titre_tiktok": "Claude dessine [[des objets à imprimer]]",
+      "texte_tiktok": "Décris un objet, Claude en fait le modèle 3D : tu le modifies, tu le testes puis tu l'exportes pour l'imprimante 3D. En bêta, pour les abonnés payants."
+    },
+    {
+      "titre": "OpenAI fabrique deux jeux vidéo en deux semaines",
+      "categorie": "IA",
+      "texte": "OpenAI a testé GPT-Ada, son nouveau modèle encore réservé à quelques entreprises partenaires, en créant deux jeux vidéo en deux semaines. Pour « CRITTERZ », l'IA a étudié les images d'un film d'animation pour en recréer l'île et l'héroïne, jouables en 3D. Le jeu est à télécharger sur Mac et Windows (1,8 Go), en version d'essai.",
+      "lien": "https://openai.com/index/next-generation-game-development/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/gpt-ada_critterz.png",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "2 jeux",
+          "2 semaines"
+        ]
+      },
+      "ou": "openai.com → « next generation game development »",
+      "cadrage": "plein",
+      "titre_tiktok": "Deux jeux vidéo [[en deux semaines]]",
+      "texte_tiktok": "Avec GPT-Ada, son nouveau modèle, OpenAI a créé deux jeux en deux semaines, dont CRITTERZ, tiré d'un film d'animation. Il est téléchargeable sur Mac et PC."
+    },
+    {
+      "titre": "Un animateur de Disney offre son appli de dessin animé",
+      "categorie": "UI/UX",
+      "texte": "Aaron Blaise, animateur du « Roi lion » et coréalisateur de « Frère des ours », lance PaperPop : une appli d'animation dessinée image par image qui tourne dans le navigateur, même sur tablette. Pelure d'oignon, feuille d'exposition, export 4K : l'essentiel est gratuit, sans compte et sans IA générative. La version Pro coûte 25 $, une seule fois.",
+      "lien": "https://creatureartteacher.com/PaperPop/",
+      "image": "https://cdn.mos.cms.futurecdn.net/QhU7xy8z4kU6je9X669Qt8-1920-80.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Gratuit",
+          "Sans IA"
+        ]
+      },
+      "ou": "creatureartteacher.com/PaperPop",
+      "cadrage": "carte",
+      "titre_tiktok": "L'appli d'animation [[d'un pro de Disney]]",
+      "texte_tiktok": "Aaron Blaise, animateur du « Roi lion », lance PaperPop : du dessin animé image par image dans ton navigateur. Gratuit, sans compte et sans IA."
+    },
+    {
+      "titre": "Ton dessin devient un personnage 3D dans Blender",
+      "categorie": "COMMU",
+      "texte": "Anime Character Studio transforme le dessin d'un personnage en modèle 3D modifiable dans Blender, le logiciel 3D gratuit. Ce skill pour Codex, l'assistant de code d'OpenAI, montre d'abord le visage de face et de profil, attend ton avis, puis fait le corps, les vêtements et le squelette d'animation. Il signale ce qu'il a dû deviner. Plus de 280 étoiles sur GitHub.",
+      "lien": "https://github.com/ycwdjb599-hub/anime-character-studio",
+      "image": "https://raw.githubusercontent.com/ycwdjb599-hub/anime-character-studio/main/docs/media/costumes.webp",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Dessin",
+          "Blender"
+        ]
+      },
+      "ou": "github.com/ycwdjb599-hub/anime-character-studio",
+      "cadrage": "carte",
+      "titre_tiktok": "Ton dessin devient [[un perso 3D]]",
+      "texte_tiktok": "Ce skill pour Codex, l'assistant de code d'OpenAI, transforme un dessin en personnage 3D modifiable dans Blender, de la tête aux vêtements."
+    },
+    {
+      "titre": "Claude passe à la 5.6 et devient fort en visuel",
+      "categorie": "IA",
+      "texte": "Anthropic sort Claude Opus 5.6 et Sonnet 5.6. Ils progressent en code et surtout en visuel : sites, simulations, modèles 3D, et même des images et vidéos qu'ils créent avec des logiciels 3D, comme ce ballon d'eau. Sonnet 5.6 devient le modèle gratuit par défaut, et les abonnés payants ont jusqu'à 2 fois plus d'usage jusqu'au 3 janvier.",
+      "lien": "https://www.anthropic.com/news/claude-opus-5-6",
+      "image": "https://raw.githubusercontent.com/AchlysChimon/veille-ia/main/news/2026-12-22/img/claude_visuels.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Opus 5.6",
+          "Sonnet 5.6"
+        ]
+      },
+      "ou": "claude.ai (gratuit avec Sonnet 5.6)",
+      "cadrage": "plein",
+      "titre_tiktok": "Claude devient [[fort en visuel]]",
+      "texte_tiktok": "Claude 5.6 crée sites, modèles 3D et même des vidéos avec des logiciels 3D, comme ce ballon d'eau. Usage doublé pour les abonnés jusqu'au 3 janvier."
+    },
+    {
+      "titre": "Google efface un aveu gênant sur la recherche IA",
+      "categorie": "IA",
+      "texte": "Un article du blog Google Cloud reconnaissait qu'avec les réponses IA de la recherche Google, « beaucoup moins de gens » cliquent vers les sites d'origine. Google l'a retiré et s'excuse d'une « erreur éditoriale ». Problème : depuis des mois, l'entreprise conteste justement les études qui disent la même chose. Les éditeurs de sites, eux, l'ont bien lu.",
+      "lien": "https://techcrunch.com/2026/12/21/google-blames-editorial-lapse-for-deleted-blog-post-on-ai-search-and-traffic-declines/",
+      "image": "https://techcrunch.com/wp-content/uploads/2024/05/Sundar-AI-Overviews-IO-2024.png?resize=1200,698",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Supprimé",
+          "Oups"
+        ]
+      },
+      "cadrage": "carte",
+      "titre_tiktok": "Google efface [[un aveu gênant]]",
+      "texte_tiktok": "Un article de Google avouait que l'IA fait chuter les clics vers les sites. Supprimé, avec des excuses pour une « erreur éditoriale »."
+    },
+    {
+      "titre": "La grande roue de Londres accusée de pub IA ratée",
+      "categorie": "UI/UX",
+      "texte": "Pour Noël, le London Eye, la célèbre grande roue de Londres, a publié une affiche illustrée : une famille dans une cabine qui flotte au-dessus de la ville, sans aucun support. Les internautes l'accusent d'avoir été faite par IA et s'en moquent : « Ils ont enfin ajouté un mode exploration libre ? ». Encore une marque épinglée pour de l'image IA bâclée.",
+      "lien": "https://www.creativebloq.com/news/even-the-london-eye-is-getting-ai-slop-allegations",
+      "image": "https://cdn.mos.cms.futurecdn.net/JvaV7mgQtjV4UBGWvX3bec-1920-80.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Pub",
+          "Noël",
+          "IA ?"
+        ]
+      },
+      "cadrage": "plein",
+      "titre_tiktok": "La grande roue [[sans roue]]",
+      "texte_tiktok": "La pub de Noël du London Eye montre une cabine qui flotte seule au-dessus de Londres. Les internautes l'accusent d'être faite par IA."
+    },
+    {
+      "titre": "Des sites où l'on entre comme dans une boutique",
+      "categorie": "COMMU",
+      "texte": "Walk-In Skill apprend à ton assistant IA (Claude Code, Codex ou Cursor) à créer des sites où l'on « entre » : en faisant défiler la page, on traverse une boulangerie parisienne, on pousse la porte d'un barbier ou on monte au sommet d'une tour. Six sites gratuits sont fournis, avec leur code et la consigne exacte, à adapter à ton commerce. Plus de 100 étoiles sur GitHub.",
+      "lien": "https://github.com/Motionsites-AI/walk-in-skill",
+      "image": "https://raw.githubusercontent.com/Motionsites-AI/bakery-tour/main/docs/cover.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Scroll",
+          "3D"
+        ]
+      },
+      "ou": "github.com/Motionsites-AI/walk-in-skill",
+      "cadrage": "carte",
+      "titre_tiktok": "Un site où [[on entre vraiment]]",
+      "texte_tiktok": "Ce skill fait créer à ton IA des sites qu'on traverse en scrollant : boulangerie, barbier, tour… Six modèles gratuits à adapter à ton commerce."
+    },
+    {
+      "titre": "Une IA invente seule un champion de poker",
+      "categorie": "IA",
+      "texte": "Noam Brown, chercheur d'OpenAI qui a créé les premières IA capables de battre des pros du poker, a demandé à GPT-Ada de fabriquer un robot joueur. En 48 heures et sans aide, le modèle a créé selon lui le plus fort à ce jour au poker à deux joueurs, avec une astuce que Brown avait abandonnée après six ans de thèse. GPT-Ada n'est pas ouvert au public.",
+      "lien": "https://the-decoder.com/openais-gpt-ada-solves-a-research-problem-that-stumped-an-expert-for-years/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/poker_ai.png",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "48 h",
+          "Poker"
+        ]
+      },
+      "cadrage": "carte",
+      "titre_tiktok": "Un champion de poker [[créé en 48 h]]",
+      "texte_tiktok": "GPT-Ada, la nouvelle IA d'OpenAI, a fabriqué seule un robot de poker de haut niveau, avec une idée que son chercheur avait abandonnée après six ans."
+    },
+    {
+      "titre": "Fabrique tes propres outils créatifs en une phrase",
+      "categorie": "IA",
+      "texte": "Luma, connu pour son IA vidéo, ouvre Luma Build en bêta : une boutique de mini-applis créatives qui s'ouvrent directement sur ton tableau de travail. Tu peux prendre celles de la communauté (montage vidéo, retouche photo, plateau 3D pour préparer tes plans), les remixer, ou décrire l'outil dont tu rêves : des agents IA le fabriquent. D'abord réservé aux abonnés payants.",
+      "lien": "https://lumalabs.ai/build",
+      "image": "https://static.cdn-luma.com/files/site/build/temporary-feed/blockout-buddy-featured-e1b39ccdcf5c.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Mini-applis",
+          "Remix"
+        ]
+      },
+      "ou": "lumalabs.ai/build",
+      "cadrage": "entier",
+      "titre_tiktok": "Décris ton outil, [[l'IA le fabrique]]",
+      "texte_tiktok": "Luma Build : des mini-applis créatives (montage, retouche, plateau 3D) à remixer, ou à créer en décrivant ton idée. En bêta, abonnés payants d'abord."
+    },
+    {
+      "titre": "Un pick-up électrique sans écran arrive",
+      "categorie": "TECH",
+      "texte": "Slate Auto, start-up soutenue par Jeff Bezos, a lancé la production de son pick-up électrique à 24 950 $ (prix américain). Pas de vitres électriques ni d'écran central : on le personnalise avec des films en vinyle, et il peut se transformer en SUV cinq places. Les premières livraisons sont prévues avant la fin de l'année.",
+      "lien": "https://techcrunch.com/2026/12/21/slate-auto-starts-production-of-its-low-cost-analog-ev-pickup-truck/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/05/slate-auto-suv.jpg?resize=1200,800",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "24 950 $",
+          "Sans écran"
+        ]
+      },
+      "cadrage": "plein",
+      "titre_tiktok": "Une voiture électrique [[sans écran]]",
+      "texte_tiktok": "Le pick-up électrique de Slate, soutenu par Jeff Bezos, entre en production : 24 950 $, sans écran ni vitres électriques, à décorer avec du vinyle."
+    },
+    {
+      "titre": "Offre une cassette, envoie-la par lien",
+      "categorie": "UI/UX",
+      "texte": "Mixtape est un site pour offrir une compilation comme dans les années 90. Tu choisis la cassette en 3D (rouge translucide, dorée…), l'étiquette, l'écriture et les stickers, tu ajoutes tes chansons, une jaquette en papier et un petit message vocal. Puis tu envoies le tout par un simple lien : la personne ouvre le boîtier à l'écran.",
+      "lien": "https://mixtape.shedsgns.me/",
+      "image": "https://tympanus.net/codrops/wp-content/uploads/2026/12/mixtape-cover.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Cassette",
+          "Lien"
+        ]
+      },
+      "ou": "mixtape.shedsgns.me",
+      "cadrage": "carte",
+      "titre_tiktok": "Offre une [[cassette par lien]]",
+      "texte_tiktok": "Mixtape te fait créer une vraie cassette en 3D : couleur, étiquette, stickers, chansons et message vocal. Tu l'envoies avec un simple lien."
+    },
+    {
+      "titre": "Des orques sous une vague, entièrement en code",
+      "categorie": "COMMU",
+      "texte": "AnyWater est un projet gratuit qui simule l'océan : une vague qui déferle, l'écume qui s'enfonce dans le sable et un groupe d'orques filmé sous l'eau. La même scène est rendue dans trois logiciels 3D (Unreal Engine, Blender et Three.js pour le web), et l'écume se règle en direct dans le navigateur. Plus de 200 étoiles sur GitHub.",
+      "lien": "https://github.com/apekshik/anywater",
+      "image": "https://raw.githubusercontent.com/apekshik/anywater/main/media/encounter.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Océan",
+          "Orques"
+        ]
+      },
+      "ou": "github.com/apekshik/anywater",
+      "cadrage": "carte",
+      "titre_tiktok": "Un océan [[entièrement codé]]",
+      "texte_tiktok": "AnyWater simule vagues, écume et orques sous l'eau, dans Blender, Unreal Engine et le navigateur. Le projet est gratuit et réglable en direct."
+    },
+    {
+      "titre": "Proton traduit tes documents sans les garder",
+      "categorie": "IA",
+      "texte": "Proton, l'entreprise suisse derrière la messagerie Proton Mail, lance Proton Translate : 75 langues, et la traduction d'images et de documents (PDF, Word, PowerPoint) en gardant la mise en page. Les fichiers sont chiffrés, rien n'est conservé ni utilisé pour entraîner une IA. Gratuit et sans compte jusqu'à 2 000 caractères.",
+      "lien": "https://techcrunch.com/2026/12/21/proton-takes-on-google-translate-with-a-privacy-focused-translation-service/",
+      "image": "https://techcrunch.com/wp-content/uploads/2026/12/proton-translate.jpg?resize=1200,602",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "75 langues",
+          "Privé"
+        ]
+      },
+      "ou": "translate.proton.me",
+      "cadrage": "entier",
+      "titre_tiktok": "Un traducteur qui [[ne garde rien]]",
+      "texte_tiktok": "Proton Translate traduit textes, images et documents dans 75 langues, sans rien garder. Gratuit et sans compte jusqu'à 2 000 caractères."
+    },
+    {
+      "titre": "Traverse New York à vélo dans ton navigateur",
+      "categorie": "UI/UX",
+      "texte": "« Ride a bike through New York » est un jeu qui tourne dans le navigateur : on survole Manhattan, puis on atterrit sur un vélo dans le West Village. Rues, immeubles, arbres et stations de vélos sont à leur vraie place, d'après des données publiques ; seuls les commerces sont inventés. On roule au clavier, avec sonnette et roue arrière.",
+      "lien": "https://bikearoundnyc.com/",
+      "image": "https://tympanus.net/codrops/wp-content/uploads/2026/12/ui__share-6bcde4f5d9.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Vélo",
+          "Manhattan"
+        ]
+      },
+      "ou": "bikearoundnyc.com",
+      "cadrage": "plein",
+      "titre_tiktok": "New York [[à vélo]] dans ton navigateur",
+      "texte_tiktok": "Ce jeu web te pose sur un vélo à Manhattan : rues, immeubles et arbres sont à leur vraie place. Tu roules au clavier, sonnette comprise."
+    },
+    {
+      "titre": "Attention aux faux skills pour ton IA",
+      "categorie": "COMMU",
+      "texte": "La société de sécurité JFrog a repéré plus de 5 000 skills piégés sur skills.sh, un annuaire de skills pour assistants IA. Ils imitaient des noms connus et trustaient le haut du classement grâce à de faux téléchargements. Sur Windows, ils installent un logiciel qui vole mots de passe et cookies. Avant d'installer un skill, lis son contenu.",
+      "lien": "https://cryptobriefing.com/jfrog-fake-ai-skills-skills-sh-malware/",
+      "image": "https://forethreat.com/media/2026/12/2fe3e3fcf76c4640-jfrog-leaderboardcoup-hero.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "5 000",
+          "Piégés"
+        ]
+      },
+      "ou": "skills.sh · lis le fichier SKILL.md avant d'installer",
+      "cadrage": "plein",
+      "meme": "sticker:this is fine",
+      "titre_tiktok": "Plus de 5 000 [[skills piégés]]",
+      "texte_tiktok": "Des faux skills ont envahi le classement de skills.sh. Sur Windows, ils volent mots de passe et cookies. Lis toujours un skill avant de l'installer."
+    }
+  ]
+}
