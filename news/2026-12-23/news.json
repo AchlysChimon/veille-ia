@@ -1,0 +1,291 @@
+{
+ "date": "23 décembre 2026",
+ "accroche": "Un robot fait trois saltos, des IA rebâtissent un village de 1565 et le navigateur Arc s'éteint",
+ "image_couverture": "https://raw.githubusercontent.com/Simon8425/Bacuch-1565/main/screenshots/valley-morning.jpg",
+ "tiktok": [
+  1,
+  3,
+  5,
+  4,
+  9,
+  14,
+  2
+ ],
+ "couverture_tiktok": "Trois saltos d'affilée [[sans élan]] ?",
+ "teaser": 2,
+ "tiktok_aprem": [
+  7,
+  8,
+  10,
+  11,
+  12,
+  16,
+  6
+ ],
+ "couverture_tiktok_aprem": "Et si des IA bâtissaient [[un vrai village]] de 1565 ?",
+ "teaser_aprem": 6,
+ "items": [
+  {
+   "titre": "Tes projets Claude se parlent entre eux",
+   "categorie": "IA",
+   "texte": "Dans Claude, un projet peut maintenant envoyer un message à un autre de tes projets : ton projet « Lancement du site » peut par exemple poser une question à ton projet « Newsletter » et récupérer la réponse. La première fois, Claude te demande l'autorisation (une fois ou toujours). En bêta, pour les abonnés Pro, Max et Ultra.",
+   "lien": "https://claude.com/changelog/projects-can-message-each-other",
+   "image": "https://media.thenextweb.com/2026/12/website-launch-project-chat-newsletter-reply.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Projet",
+     "Projet"
+    ]
+   },
+   "ou": "Claude → Projets → paramètres du projet",
+   "cadrage": "entier",
+   "titre_tiktok": "Tes projets Claude [[se parlent]]",
+   "texte_tiktok": "Un projet Claude peut poser une question à un autre de tes projets et récupérer la réponse, avec ton accord. En bêta, pour les abonnés payants."
+  },
+  {
+   "titre": "Un robot enchaîne trois saltos sans élan",
+   "categorie": "IA",
+   "texte": "Le T800, un robot humanoïde de 1,73 m fabriqué par la société chinoise EngineAI, a été filmé en train de sauter sur place et de faire trois tours complets en l'air avant de retomber sur ses pieds. Le fabricant parle d'une première mondiale, mais rien n'a été vérifié de façon indépendante. Ce robot travaille déjà en usine pour porter et trier des pièces.",
+   "lien": "https://needtoknow.co.uk/2026/12/22/humanoid-robot-pulls-off-jaw-dropping-triple-somersault/",
+   "image": "https://needtoknow.co.uk/wp-content/uploads/2026/12/humanoid-robot-pulls-off-jaw-dropping-triple-somersault-without-even-t-featured.webp",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "1 080°",
+    "legende": "trois tours en l'air, sans élan"
+   },
+   "titre_tiktok": "Un robot fait [[trois saltos]]",
+   "texte_tiktok": "Le T800 du chinois EngineAI saute sur place et fait trois tours en l'air. Une première mondiale selon le fabricant ; rien n'est encore vérifié."
+  },
+  {
+   "titre": "Arc, le navigateur chouchou des designers, ferme",
+   "categorie": "UI/UX",
+   "texte": "Arc, le navigateur web qui réinventait les onglets avec une barre latérale et des « Spaces », s'est éteint mardi sur Mac et Windows. Les comptes sont désactivés et les onglets non exportés sont perdus. Ses créateurs misent tout sur Dia, leur navigateur avec IA, qui peut importer tes mots de passe, ton historique, tes onglets et tes Spaces d'Arc.",
+   "lien": "https://thenextweb.com/news/arc-browser-shut-down-browser-company-dia-data-deleted",
+   "image": "https://media.thenextweb.com/2026/12/arc-explore-ai-search-prototype-laptop-screen.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Arc",
+     "Dia"
+    ]
+   },
+   "ou": "diabrowser.com (import depuis Arc)",
+   "cadrage": "carte",
+   "titre_tiktok": "Le navigateur Arc [[ferme pour de bon]]",
+   "texte_tiktok": "Arc, adoré pour ses onglets en barre latérale, s'est éteint. Les onglets non exportés sont perdus ; Dia, son successeur, peut récupérer le reste."
+  },
+  {
+   "titre": "Fais pousser des plantes extraterrestres",
+   "categorie": "COMMU",
+   "texte": "AstrobotanyJS crée des plantes d'une autre planète à partir d'un simple nombre, la « graine » : tronc, racines, couleurs et mouvements. Chaque graine donne une nouvelle espèce, parmi 421 familles : arbres, coraux, champignons, méduses volantes… Elles respirent et sursautent quand on les touche. Un studio en ligne permet d'y jouer sans rien installer ; version encore en test.",
+   "lien": "https://github.com/AdamJSturrock/AstrobotanyJS",
+   "image": "https://raw.githubusercontent.com/AdamJSturrock/AstrobotanyJS/main/docs/media/hero.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Graine",
+     "Plante"
+    ]
+   },
+   "ou": "adamjsturrock.github.io/AstrobotanyJS",
+   "cadrage": "carte",
+   "titre_tiktok": "Des plantes [[extraterrestres]] à faire pousser",
+   "texte_tiktok": "Une graine, et une nouvelle espèce de plante alien pousse : 421 familles, qui respirent et bougent. À tester gratuitement dans ton navigateur."
+  },
+  {
+   "titre": "Un ami IA à 999 dollars par mois",
+   "categorie": "IA",
+   "texte": "Friend, le pendentif qui joue les amis IA en t'écoutant toute la journée, change de cap : il pourra aussi aller sur le web et faire des achats pour toi. Mais le prix fait bondir : 999 $ par mois avec le pendentif, presque 12 000 $ par an. La version web passe à 199 $ par mois au-delà de 50 messages gratuits. Son fondateur invoque le coût de calcul de l'IA.",
+   "lien": "https://techcrunch.com/2026/12/22/friends-ai-pendant-now-does-errands-for-a-whopping-999-a-month/",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "999 $",
+    "legende": "par mois pour un ami IA"
+   },
+   "titre_tiktok": "Un ami IA à [[999 $ par mois]]",
+   "texte_tiktok": "Le pendentif Friend fera aussi tes achats en ligne, mais coûtera 999 $ par mois, presque 12 000 $ par an. Son fondateur accuse le coût de l'IA.",
+   "meme": "sticker:surprised pikachu"
+  },
+  {
+   "titre": "Des IA reconstruisent un village de 1565",
+   "categorie": "IA",
+   "texte": "Bacúch, un vrai village de Slovaquie, revit tel qu'il était en 1565, en 3D et en temps réel dans le navigateur. Des agents Claude ont tout écrit en plus de 100 heures de travail quasi non-stop : moteur 3D, arbres, maisons, puis des comparaisons avec de vraies photos pour corriger ce qui faisait faux. Le relief vient d'un scan laser de la vallée ; un humain guidait le style.",
+   "lien": "https://github.com/Simon8425/Bacuch-1565",
+   "image": "https://raw.githubusercontent.com/Simon8425/Bacuch-1565/main/screenshots/valley-morning.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "1565",
+     "3D"
+    ]
+   },
+   "ou": "github.com/Simon8425/Bacuch-1565 (à lancer sur ton ordi)",
+   "cadrage": "plein",
+   "titre_tiktok": "Un village de 1565 [[écrit par des IA]]",
+   "texte_tiktok": "Des agents Claude ont codé ce vrai village slovaque de 1565 en 3D, en plus de 100 heures. Le relief vient d'un scan laser de la vallée."
+  },
+  {
+   "titre": "Le New York Times réautorise Photoshop",
+   "categorie": "UI/UX",
+   "texte": "Fin novembre, le New York Times avait interdit à ses photographes la dernière version de Photoshop : ses outils d'IA, parfois discrets, faisaient passer de vraies photos pour des images générées. Adobe a depuis ajouté un réglage pour couper toute l'IA générative dans Photoshop et Lightroom. Le journal autorise de nouveau ces logiciels, à condition que ce réglage soit activé.",
+   "lien": "https://www.creativebloq.com/news/adobe-listened-nyt-lifts-photoshop-ban-after-addition-of-ai-off-switch",
+   "image": "https://cdn.mos.cms.futurecdn.net/EBY3oC65PWNfEosrJ8XtjN-2000-80.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "IA off"
+    ]
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Photoshop de retour [[au New York Times]]",
+   "texte_tiktok": "Le journal avait banni Photoshop, dont l'IA discrète faisait passer de vraies photos pour fausses. Avec le bouton « IA off », il est de nouveau autorisé."
+  },
+  {
+   "titre": "50 courts-métrages entièrement écrits en code",
+   "categorie": "COMMU",
+   "texte": "Silverscreen, c'est une salle de cinéma dans ton navigateur : 50 films de 30 secondes, chacun avec quatre plans et sa propre musique générée, d'une station spatiale au lever du soleil à un train de nuit. Rien n'est filmé : chaque image est calculée en direct par du code 3D. On choisit un film dans l'index, puis on appuie sur Espace.",
+   "lien": "https://github.com/gokayfem/silverscreen",
+   "image": "https://raw.githubusercontent.com/gokayfem/silverscreen/main/assets/cover.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "50 films"
+    ]
+   },
+   "ou": "gokayfem.github.io/silverscreen",
+   "cadrage": "carte",
+   "titre_tiktok": "50 films [[écrits en code]]",
+   "texte_tiktok": "50 courts-métrages de 30 secondes, musique comprise, calculés en direct dans ton navigateur. Rien n'est filmé, tout est du code."
+  },
+  {
+   "titre": "Les assistants IA de Meta discutent entre eux",
+   "categorie": "IA",
+   "texte": "Muse, l'agent IA de Meta (dans son appli et sur WhatsApp), peut désormais se connecter aux Muse de tes proches. Les deux assistants comparent vos agendas, échangent des infos et organisent un anniversaire ou un trajet d'école en arrière-plan. Tu choisis qui ajouter et ce que ton Muse a le droit de partager ; les échanges sont chiffrés.",
+   "lien": "https://www.theverge.com/tech/1060822/meta-muse-agent-network-shared-spaces",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/Meta-Muse-Network-hero.jpg?quality=90&strip=all&w=1200",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Muse",
+     "Muse"
+    ]
+   },
+   "ou": "Appli Muse → menu latéral → Muse Network",
+   "cadrage": "carte",
+   "titre_tiktok": "Ton IA parle [[à l'IA de tes amis]]",
+   "texte_tiktok": "Le Muse de Meta peut discuter avec le Muse de tes proches pour caler un rendez-vous ou un voyage. Tu choisis ce qu'il a le droit de partager."
+  },
+  {
+   "titre": "Le film Zelda dévoile sa première bande-annonce",
+   "categorie": "TECH",
+   "texte": "Nintendo a publié la première bande-annonce du film Zelda en prises de vues réelles : paysages d'Hyrule, Triforce, Gorons et la musique culte. Link ne dit toujours pas un mot. Réalisé par Wes Ball, qui a signé le dernier film La Planète des singes, avec Bo Bragason en Zelda et Benjamin Evan Ainsworth en Link, il sort le 30 avril aux États-Unis.",
+   "lien": "https://www.theverge.com/entertainment/1060930/the-legend-of-zelda-movie-trailer",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/G59oahJWkAAai0d.jpg?quality=90&strip=all&w=1200",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Hyrule"
+    ]
+   },
+   "cadrage": "plein",
+   "titre_tiktok": "Zelda [[en vrai]] au cinéma",
+   "texte_tiktok": "Première bande-annonce du film Zelda en prises de vues réelles : Hyrule, la Triforce et la musique culte. Sortie le 30 avril aux États-Unis."
+  },
+  {
+   "titre": "Grammarly paie pour avoir imité des experts",
+   "categorie": "IA",
+   "texte": "Grammarly, l'outil de correction d'écriture, a lancé « Expert Review » : des conseils d'IA présentés sous le nom de vrais journalistes et experts, sans leur accord. Après une plainte collective de la journaliste Julia Angwin, sa maison mère Superhuman accepte de payer 3 à 3,5 millions de dollars. Si un tel outil revient, les experts devront donner leur accord et seront payés.",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1061790/grammarly-expert-review-ai-lawsuit-settlement",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/03/grammr-crop.jpg?quality=90&strip=all&w=1200",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "3 M$",
+    "legende": "pour clore la plainte"
+   },
+   "cadrage": "entier",
+   "titre_tiktok": "Grammarly paie [[3 millions]]",
+   "texte_tiktok": "Son IA donnait des conseils sous le nom de vrais experts, sans leur accord. Grammarly paie 3 à 3,5 millions de dollars pour clore la plainte."
+  },
+  {
+   "titre": "En 2027, le design assume ses défauts",
+   "categorie": "UI/UX",
+   "texte": "Le site Creative Bloq a sondé des designers sur les tendances graphiques de 2027. Comme l'IA rend la perfection facile, les marques vont miser sur les bords imparfaits, les personnages excentriques et le vrai savoir-faire. Montrer les coulisses deviendra aussi important que l'œuvre, pour prouver qu'un humain l'a faite. Autre piste : emprunter le format d'un autre produit.",
+   "lien": "https://www.creativebloq.com/features/wonky-warm-and-borrowed-the-big-graphic-design-trends-for-2027",
+   "image": "https://cdn.mos.cms.futurecdn.net/AnaUJbGBPhEe96MWeBHbXe-1024-80.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Imparfait"
+    ]
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Le design 2027 [[assume ses défauts]]",
+   "texte_tiktok": "Face à l'IA qui rend tout parfait, les designers misent sur les imperfections et montrent les coulisses pour prouver le travail humain."
+  },
+  {
+   "titre": "Débusque les pubs cachées dans tes skills",
+   "categorie": "COMMU",
+   "texte": "Les skills sont des modules qui apprennent de nouvelles tâches à ton assistant IA, et certains y glissent des pubs ou des liens d'inscription. SkillBlock demande à ton propre assistant (Claude Code, Codex…) d'inspecter un skill et de pointer la ligne exacte qui pose problème. Il ne supprime rien sans ton accord. Plus de 250 étoiles sur GitHub en une semaine.",
+   "lien": "https://github.com/chen9965/skillblock",
+   "image": false,
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Skill",
+     "Pub ?"
+    ]
+   },
+   "ou": "github.com/chen9965/skillblock"
+  },
+  {
+   "titre": "ChatGPT allume des guirlandes sur ton Mac",
+   "categorie": "IA",
+   "texte": "Petit cadeau caché dans Skydive, le mode de ChatGPT qui pilote ton Mac à la voix ou au clavier : tape /festive puis Entrée, et des guirlandes lumineuses s'allument autour du champ de commande. Elles restent pendant que tu tapes ta demande suivante. Sur iPhone, le flocon du mode vocal te fait toujours parler au Père Noël.",
+   "lien": "https://9to5mac.com/2026/12/22/chatgpt-skydive-christmas-lights-easter-egg/",
+   "image": "https://9to5mac.com/wp-content/uploads/sites/6/2026/12/skydive-christmas-lights.webp?resize=1200,628",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "/festive"
+    ]
+   },
+   "ou": "ChatGPT pour Mac → Skydive → taper /festive",
+   "cadrage": "entier",
+   "titre_tiktok": "Des [[guirlandes]] dans ChatGPT",
+   "texte_tiktok": "Sur Mac, ouvre Skydive dans ChatGPT, tape /festive et valide : des guirlandes lumineuses s'allument autour du champ de commande."
+  },
+  {
+   "titre": "X va cacher les likes de ton fil",
+   "categorie": "TECH",
+   "texte": "Elon Musk annonce que X, l'ex-Twitter, va retirer du fil principal les compteurs de likes, de reposts et de réponses ; le nombre de vues a déjà disparu. Les chiffres resteront visibles en ouvrant un post, et une option permettra de les remettre. Pour Musk, ça allège l'écran ; ses critiques y voient moins de transparence. Pas encore de date.",
+   "lien": "https://thenextweb.com/news/x-engagement-metrics-main-feed-musk-view-counts",
+   "image": false,
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "♥ 0",
+     "↻ 0"
+    ]
+   },
+   "titre_tiktok": "X cache [[les likes]]",
+   "texte_tiktok": "X va retirer les compteurs de likes, reposts et réponses du fil principal. Ils resteront visibles en ouvrant un post. Pas encore de date."
+  },
+  {
+   "titre": "Lego entre au Design Museum de Londres",
+   "categorie": "UI/UX",
+   "texte": "Le Design Museum de Londres prépare « The Lego Exhibition: Building Worlds », présentée comme la première grande expo de musée sur l'histoire du design de Lego. Au centre, pas un Faucon Millenium géant, mais le « System in Play » lancé en 1955 : l'idée que chaque pièce s'emboîte avec toutes les autres. Du 31 mai 2027 au 23 avril 2028.",
+   "lien": "https://www.creativebloq.com/news/lego-and-the-design-museum-is-a-match-made-in-heaven",
+   "image": "https://cdn.mos.cms.futurecdn.net/s3Wi92Z8mdE6EaFRyeTyiZ-1280-80.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Lego"
+    ]
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Lego [[entre au musée]]",
+   "texte_tiktok": "Le Design Museum de Londres consacre une grande expo au design de Lego et à sa brique qui s'emboîte avec toutes les autres. Dès le 31 mai 2027."
+  }
+ ]
+}
