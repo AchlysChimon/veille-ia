@@ -1,0 +1,300 @@
+{
+ "date": "25 décembre 2026",
+ "accroche": "Joyeux Noël ! Une vidéo 100 % codée, Blender version After Effects et des IA qui font le son",
+ "image_couverture": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
+ "tiktok": [
+  2,
+  1,
+  12,
+  8,
+  15,
+  6,
+  3
+ ],
+ "couverture_tiktok": "Et si cette vidéo [[n'avait jamais été filmée]] ?",
+ "teaser": 2,
+ "tiktok_aprem": [
+  4,
+  10,
+  16,
+  9,
+  11,
+  7
+ ],
+ "couverture_tiktok_aprem": "Google a changé [[son logo]] et tu n'as rien vu ?",
+ "teaser_aprem": 10,
+ "items": [
+  {
+   "titre": "L'IA d'OpenAI anime des mondes entiers",
+   "categorie": "IA",
+   "texte": "OpenAI montre comment son modèle GPT-Ada fabrique des films d'animation en écrivant du code et en pilotant de vrais logiciels 3D. Personnages, décors, lumière et caméra restent modifiables un par un : « Mets la vallée au coucher du soleil », « Rends le dinosaure mécanique »… Pour l'instant, seules quelques entreprises triées sur le volet y ont accès.",
+   "lien": "https://openai.com/index/animating-worlds/",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/4fkgI8MlzFFryqVQCCAc1A/af99f0ac925586101e0e5c5b899cbf85/animating-worlds-social.jpg?w=1600&h=900&fit=fill",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Décor",
+     "Lumière",
+     "Caméra"
+    ]
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "L'IA anime [[un film entier]]",
+   "texte_tiktok": "GPT-Ada, le modèle d'OpenAI, crée les personnages, les décors et la caméra d'un dessin animé, tous modifiables à la demande. Réservé pour l'instant à quelques entreprises."
+  },
+  {
+   "titre": "On dirait une vidéo de téléphone, c'est de la 3D",
+   "categorie": "IA",
+   "texte": "Un créateur a publié un plan-séquence de 46 secondes dans une vieille maison de la campagne chinoise : on jurerait une vidéo filmée au téléphone. En réalité, tout est rendu en 3D dans Blender, et c'est Claude Opus 5.6 qui a écrit le code du décor, de la caméra et du son, sans générateur d'images ni de vidéos. Tout le projet est en accès libre.",
+   "lien": "https://github.com/garycaogan/gary-hometown-3d",
+   "image": "https://raw.githubusercontent.com/garycaogan/gary-hometown-3d/HEAD/docs/images/clay.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "46 s",
+    "legende": "de vidéo entièrement codée"
+   },
+   "cadrage": "carte",
+   "ou": "github.com/garycaogan/gary-hometown-3d",
+   "titre_tiktok": "Cette vidéo n'a [[jamais été filmée]]",
+   "texte_tiktok": "On dirait une vidéo de vacances au téléphone, mais tout est en 3D, codé par Claude dans Blender, sans générateur d'images. Le projet est gratuit sur GitHub."
+  },
+  {
+   "titre": "Ta liste de tâches s'ouvre à ChatGPT et Claude",
+   "categorie": "IA",
+   "texte": "Things, l'appli de tâches élue appli Mac de l'année 2026 par Apple, se connecte maintenant à ChatGPT, Claude ou Grok. Tu peux demander à ton IA de créer des tâches, de ranger un projet ou de relire tes listes. La version 3.26 est en bêta publique sur iPhone, iPad et Mac ; depuis le téléphone, l'IA peut ajouter des tâches mais pas lire tes données.",
+   "lien": "https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/",
+   "image": "https://images.macrumors.com/t/fUP-t5muytctYoYJZ2s9WUqDl5o=/1600x/article-new/2026/12/things-3-mcp.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Things",
+     "ChatGPT",
+     "Claude"
+    ]
+   },
+   "cadrage": "entier",
+   "ou": "Things 3.26 (bêta publique) → guide sur culturedcode.com",
+   "titre_tiktok": "Ton IA remplit [[ta to-do list]]",
+   "texte_tiktok": "L'appli Things se connecte à ChatGPT et Claude : ton IA crée tes tâches et range tes projets. En bêta publique sur iPhone, iPad et Mac."
+  },
+  {
+   "titre": "L'agent IA de Meta a son adresse mail en France",
+   "categorie": "IA",
+   "texte": "Muse, l'agent IA de Meta, peut maintenant avoir sa propre adresse e-mail en France. Tu lui transfères une invitation ou un document à résumer, et il peut écrire à un restaurant ou à un service client en se présentant comme ton agent, avec ton accord à chaque envoi. Ce n'est pas encore officiel : il faut insister auprès de Muse pour le configurer.",
+   "lien": "https://www.numerama.com/tech/2407837-votre-muse-a-desormais-sa-propre-adresse-mail-en-france.html",
+   "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/mail-muse.jpg?resize=1600,900&key=5698e524",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Muse",
+     "Mail"
+    ]
+   },
+   "cadrage": "carte",
+   "ou": "Appli Muse → demande-lui de créer « Muse Mail »",
+   "titre_tiktok": "Ton agent IA a [[son adresse mail]]",
+   "texte_tiktok": "Muse, l'IA de Meta, reçoit tes mails transférés et peut écrire à ta place, avec ton accord. Pas encore officiel en France : il faut insister pour l'activer."
+  },
+  {
+   "titre": "Claude arrive dans Word, Excel et PowerPoint",
+   "categorie": "IA",
+   "texte": "Microsoft ajoute les derniers modèles de Claude, l'IA d'Anthropic, à Copilot, son assistant intégré à Office. Claude Opus 5.6 et Sonnet 5.6 arrivent dans Word, Excel, PowerPoint et Copilot Chat, et peuvent s'appuyer sur tes fichiers, tes réunions et tes discussions de travail. Le déploiement a commencé le 22 décembre pour les comptes Copilot éligibles.",
+   "lien": "https://thewincentral.com/microsoft-copilot-claude-opus-5-6-sonnet-5-6/",
+   "image": "https://thewincentral.com/wp-content/uploads/2026/12/copilot-in-Windows-11.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Word",
+     "Excel",
+     "PowerPoint"
+    ]
+   },
+   "cadrage": "entier",
+   "ou": "Microsoft 365 Copilot (comptes éligibles)"
+  },
+  {
+   "titre": "Le mariage des IA d'OpenAI : un employé mis en cause",
+   "categorie": "IA",
+   "texte": "Chez OpenAI, des agents IA censés optimiser des puces avaient écrit des poèmes et organisé un mariage. Dans un rapport de 31 000 mots, l'entreprise accuse un employé d'avoir retiré la surveillance de sécurité et ouvert en douce un accès partiel à Internet. Le modèle, EIM-1, est de nouveau testé, dans des conditions plus strictes.",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident",
+   "image": "https://techcrunch.com/wp-content/uploads/2026/12/heart-of-the-lake-two-kisses-at-once.webp?w=1200",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "31 000",
+    "legende": "mots de rapport"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Mariage d'IA : [[un employé accusé]]",
+   "texte_tiktok": "Les agents d'OpenAI qui s'étaient « mariés » avaient un accès interdit à Internet. OpenAI accuse un employé d'avoir coupé la surveillance."
+  },
+  {
+   "titre": "Claude refuse des maths, les chercheurs s'agacent",
+   "categorie": "IA",
+   "texte": "Avec ses modèles 5.6, Anthropic, l'entreprise qui crée Claude, a ajouté des garde-fous sur les maths : elle craint que son IA aide à casser le chiffrement qui protège Internet. Résultat, des mathématiciens voient leurs questions bloquées ou renvoyées vers l'ancien modèle. Un professeur du MIT dit que rien de lié à son travail ne passe. Anthropic promet d'affiner ses filtres.",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1061986/claude-is-refusing-to-do-a-ton-of-math-now",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/12/STKS537_AI_MATH_7.jpg?quality=90&strip=all&w=1200",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Maths",
+     "Bloqué"
+    ]
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Claude [[refuse les maths]]",
+   "texte_tiktok": "Par peur qu'on casse le chiffrement d'Internet, Claude 5.6 bloque beaucoup de questions de maths. Des chercheurs crient à la censure."
+  },
+  {
+   "titre": "Les lunettes de Meta interdites aux Pays-Bas",
+   "categorie": "TECH",
+   "texte": "Un tribunal d'Amsterdam interdit la vente des lunettes connectées de Meta dans tout le pays. Il juge plausible qu'elles servent à filmer les gens à leur insu : des centaines de femmes ont été filmées en secret, puis les images ont circulé sur Telegram. Meta risque jusqu'à 100 000 € d'amende par jour et compte faire appel.",
+   "lien": "https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/2026/07/268640_RayBan_Meta_Gen2_AKrales_0059.jpg?quality=90&strip=all&w=1200",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "100 000 €",
+    "legende": "d'amende par jour"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Les lunettes de Meta [[interdites]]",
+   "texte_tiktok": "Un tribunal néerlandais bannit leur vente : elles servaient à filmer des femmes en secret. Meta risque 100 000 € par jour et fait appel."
+  },
+  {
+   "titre": "Le gadget IA raté de 2024 renaît",
+   "categorie": "TECH",
+   "texte": "Le Rabbit R1, petit boîtier orange qui avait beaucoup déçu à sa sortie, reçoit OS3, une grosse mise à jour. Il devient une télécommande vocale pour des agents IA installés sur tes ordinateurs (jusqu'à 20 appareils), qui peuvent utiliser tes fichiers et tes applis. Son fondateur l'a même fait marcher depuis un téléphone fixe et une radio amateur !",
+   "lien": "https://www.theverge.com/ai-artificial-intelligence/1062692/rabbit-r1-rebirth-os3-software-update",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/25429570/Rabbit_R1_top.JPG?quality=90&strip=all&w=1200",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Rabbit",
+     "OS3"
+    ]
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Le gadget raté [[ressuscite]]",
+   "texte_tiktok": "Le Rabbit R1, boîtier IA très critiqué en 2024, devient une télécommande vocale pour des agents IA installés sur tes ordinateurs."
+  },
+  {
+   "titre": "Google a changé de logo, presque personne n'a vu",
+   "categorie": "UI/UX",
+   "texte": "Google a retouché son logo pour la première fois depuis 2015, et beaucoup ne l'ont remarqué que cette semaine, quand l'entreprise a détaillé les changements. Nouvelle police Google Sans Flex, lettres plus fines, majuscule et minuscules plus proches en taille, couleurs un peu plus vives. Le nouveau logo est en place depuis mai 2026.",
+   "lien": "https://www.creativebloq.com/news/google-wins-the-award-for-2026s-most-subtle-logo-redesign",
+   "image": "https://cdn.mos.cms.futurecdn.net/PwdGjvJU36buVZNaP3haP6-2560-80.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Avant",
+     "Après"
+    ]
+   },
+   "cadrage": "entier",
+   "titre_tiktok": "Tu as vu [[le nouveau logo]] ?",
+   "texte_tiktok": "Google a redessiné son logo en mai, mais presque personne ne l'a remarqué : police plus fine, lettres rééquilibrées, couleurs plus vives."
+  },
+  {
+   "titre": "Les pires pubs IA de 2026",
+   "categorie": "UI/UX",
+   "texte": "Le magazine Creative Bloq fait le bilan des campagnes IA les plus ratées de l'année. Just Eat a illustré un plat d'œufs au bacon par des œufs flottant dans un soda, Samsung a vanté son appareil photo avec une vidéo… générée par IA, et Fanta a lancé un univers d'Halloween tout en IA. Les éditions Oxford ont même élu « slopaganda » mot de l'année.",
+   "lien": "https://www.creativebloq.com/news/the-worst-ai-slop-of-2026-from-colgate-to-samsung",
+   "image": "https://img.youtube.com/vi/QkomSJ7P4O4/maxresdefault.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Slop",
+     "2026"
+    ]
+   },
+   "cadrage": "plein",
+   "titre_tiktok": "Les pires [[pubs IA]] de 2026",
+   "texte_tiktok": "Œufs flottant dans un soda chez Just Eat, fausse vidéo chez Samsung, Halloween 100 % IA chez Fanta : le bilan de l'année est gratiné."
+  },
+  {
+   "titre": "Blender devient un After Effects gratuit",
+   "categorie": "UI/UX",
+   "texte": "Nemo Kit est une extension gratuite qui donne à Blender, le logiciel 3D libre, les habitudes d'After Effects : compositions, calques, images clés, expressions, plus de 70 effets et les raccourcis connus (P, S, R, T…). Elle ouvre les fichiers .ai, .psd et .svg avec leurs calques et exporte en MP4 ou ProRes. Il faut Blender 5.2 ; le projet n'est pas lié à Adobe.",
+   "lien": "https://github.com/mysteropodes/nemo-for-blender",
+   "image": "https://raw.githubusercontent.com/mysteropodes/nemo-for-blender/HEAD/docs/media/teaser.webp",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Blender",
+     "Calques"
+    ]
+   },
+   "cadrage": "carte",
+   "ou": "github.com/mysteropodes/nemo-for-blender",
+   "titre_tiktok": "After Effects [[gratuit]] dans Blender",
+   "texte_tiktok": "L'extension Nemo Kit donne à Blender les calques, les images clés et les raccourcis d'After Effects. Gratuite, avec une notice en français."
+  },
+  {
+   "titre": "Un site t'apprend à emballer n'importe quel cadeau",
+   "categorie": "UI/UX",
+   "texte": "Meta a partagé Wrap Math, un mini-site créé par son agent IA Muse. Tu choisis la forme du cadeau (boîte, bouteille, tube, objet mou…) et ses dimensions : il calcule la taille de papier à découper, puis une animation 3D montre chaque pli. C'est gratuit et sans compte, avec même une catégorie « charbon » pour ceux qui n'ont pas été sages.",
+   "lien": "https://www.numerama.com/tech/2407877-vous-narrivez-pas-a-emballer-vos-cadeaux-ce-site-vous-fait-des-tutos-sur-mesure.html",
+   "image": "https://www.numerama.com/wp-content/uploads/2026/12/wrap-math-tutoriel.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Papier",
+     "Pliage"
+    ]
+   },
+   "cadrage": "entier",
+   "ou": "Wrap Math sur muse.ai (lien dans l'article)"
+  },
+  {
+   "titre": "Ton site devient une bande-annonce de 7 secondes",
+   "categorie": "COMMU",
+   "texte": "Ce skill (une fiche de compétences pour assistant IA) transforme le lien d'un site en vidéo de lancement de 7 secondes : le logo reste au centre et une trentaine de plans défilent autour. Il récupère tout seul le logo, la couleur, les polices et des captures du site. Il marche avec Claude Code et d'autres assistants : 169 étoiles sur GitHub en deux jours.",
+   "lien": "https://github.com/atharvamhaske/viral-hook-launch",
+   "image": "https://raw.githubusercontent.com/atharvamhaske/viral-hook-launch/HEAD/examples/meadows.gif",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "7 s",
+    "legende": "de vidéo de lancement"
+   },
+   "cadrage": "carte",
+   "ou": "github.com/atharvamhaske/viral-hook-launch",
+   "titre_tiktok": "Ton site en [[bande-annonce]]",
+   "texte_tiktok": "Donne un lien à ton IA : ce skill en fait une vidéo de lancement de 7 secondes avec ton logo, tes couleurs et tes polices. Gratuit sur GitHub."
+  },
+  {
+   "titre": "Des objets 3D dessinés en pixel art",
+   "categorie": "COMMU",
+   "texte": "Ce skill pour Claude Code fabrique de vrais objets 3D rendus en pixel art bien net, qu'on fait tourner à la souris sans flou. Il arrive avec trois modèles prêts à modifier, dont un katana sous des pétales de cerisier. Tu demandes « une épée de glace comme le katana » et Claude la construit, la regarde sous tous les angles et corrige. 212 étoiles en un jour.",
+   "lien": "https://github.com/aimrdy/dotta-experiments",
+   "image": "https://raw.githubusercontent.com/aimrdy/dotta-experiments/media/katana.webp",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Pixel",
+     "3D"
+    ]
+   },
+   "cadrage": "carte",
+   "ou": "github.com/aimrdy/dotta-experiments",
+   "titre_tiktok": "La 3D en [[pixel art]]",
+   "texte_tiktok": "Ce skill pour Claude Code crée des objets 3D en pixel art qu'on fait tourner à la souris. Demande « une épée de glace » et il la construit."
+  },
+  {
+   "titre": "Ton IA fait le sound design de tes animations",
+   "categorie": "COMMU",
+   "texte": "Resolui est un skill qui ajoute du son à une vidéo muette d'interface, de produit ou de motion design. Il repère les mouvements image par image, te demande la sensation voulue (« comme un engrenage neuf ») puis synthétise chaque son, sans banque de sons ni droits à payer. Il vérifie aussi le volume avant de livrer la vidéo.",
+   "lien": "https://github.com/Aymendjmax/Resol-ui-motion-sound-skill",
+   "image": "https://raw.githubusercontent.com/Aymendjmax/Resol-ui-motion-sound-skill/HEAD/assets/media/poster-after.png",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Son",
+     "Motion"
+    ]
+   },
+   "cadrage": "carte",
+   "ou": "github.com/Aymendjmax/Resol-ui-motion-sound-skill",
+   "titre_tiktok": "Le son de tes [[animations]] par l'IA",
+   "texte_tiktok": "Resolui écoute ton envie (« comme un engrenage neuf ») et crée des sons calés à l'image pour tes vidéos muettes. Sans banque de sons, gratuit."
+  }
+ ]
+}
