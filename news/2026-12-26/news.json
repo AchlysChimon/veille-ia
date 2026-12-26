@@ -1,0 +1,281 @@
+{
+ "date": "26 décembre 2026",
+ "accroche": "Un rallye codé par l'IA, ChatGPT qui dessine ses réponses et les chatbots qui cèdent trop vite",
+ "image_couverture": "https://raw.githubusercontent.com/matthewthedude/rallybench/HEAD/docs/pictures/cockpit.jpg",
+ "tiktok": [
+  3,
+  6,
+  4,
+  12,
+  13,
+  2,
+  7
+ ],
+ "couverture_tiktok": "Et si tu pouvais [[conduire dans un film]] ?",
+ "teaser": 2,
+ "tiktok_aprem": [
+  1,
+  10,
+  8,
+  14,
+  15,
+  5
+ ],
+ "couverture_tiktok_aprem": "Cet appart de rêve [[n'existe peut-être pas]]",
+ "teaser_aprem": 5,
+ "items": [
+  {
+   "titre": "515 agents IA filment un rallye sans caméra",
+   "categorie": "IA",
+   "texte": "Une équipe de Nvidia a confié à des agents IA la fabrication d'une scène de rallye dans Blender, le logiciel 3D gratuit : voiture jusqu'au châssis, physique des pneus et même la boue essuyée sur le pare-brise. Il a fallu 515 agents pendant 33 heures, pour environ 4 500 dollars de calcul. Le code et la méthode sont en accès libre sur GitHub.",
+   "lien": "https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/nanolize_code_to_video_agent.png",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "515",
+    "legende": "agents IA pour une scène"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "515 IA filment [[un rallye]]",
+   "texte_tiktok": "Chez Nvidia, 515 agents IA ont construit dans Blender une scène de rallye entière, boue sur le pare-brise comprise. 33 heures de travail, code gratuit sur GitHub."
+  },
+  {
+   "titre": "Un jeu de rallye entièrement fait par une IA",
+   "categorie": "IA",
+   "texte": "Le créateur Matthew Abides a dirigé Claude, l'IA d'Anthropic, pour créer RallyBench : une spéciale de 1,5 km sur une route forestière mouillée, jouable directement dans le navigateur. Le moteur d'affichage, la physique, le son et même les lettres du menu ont été écrits par l'IA, sans moteur de jeu. Tout part d'un court-métrage de 45 secondes rendu dans Blender.",
+   "lien": "https://github.com/matthewthedude/rallybench",
+   "image": "https://raw.githubusercontent.com/matthewthedude/rallybench/HEAD/docs/pictures/cockpit.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "1,5 km",
+    "legende": "de forêt sous la pluie"
+   },
+   "cadrage": "plein",
+   "ou": "rallybenchbymatthewabides.xyz",
+   "titre_tiktok": "Ce rallye a été [[codé par une IA]]",
+   "texte_tiktok": "Route mouillée, essuie-glace, 494 000 plantes : tout ce jeu a été écrit par Claude. Il se joue gratuitement dans le navigateur, sans rien installer."
+  },
+  {
+   "titre": "ChatGPT dessine une interface pour chaque réponse",
+   "categorie": "UI/UX",
+   "texte": "Les réponses de ChatGPT ne sont plus seulement du texte : avec « Intelligent UI », il fabrique une mini-interface sur mesure. Un curseur pour adapter une recette de 3 à 7 bagels, une frise des heures où deux villes sont éveillées, un graphique de tes temps de course… OpenAI explique comment l'interface s'affiche pendant que la réponse s'écrit, y compris sur téléphone.",
+   "lien": "https://openai.com/index/how-we-built-intelligent-ui/",
+   "image": "https://images.ctfassets.net/kftzwdyauwt9/6bhvTXKW1JPm2mO2KzI88c/44a3409e56c69f6f31ed69781b376c3c/how-we-built-intelligent-ui-social.png?w=1600&h=900&fit=fill",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Curseur",
+     "Graphique",
+     "Frise"
+    ]
+   },
+   "cadrage": "entier",
+   "ou": "ChatGPT → demande un calcul, un plan ou une comparaison",
+   "titre_tiktok": "ChatGPT dessine [[ses réponses]]",
+   "texte_tiktok": "Au lieu d'un pavé de texte, ChatGPT peut créer une mini-appli : curseur pour ta recette, frise des fuseaux horaires, graphique de tes courses."
+  },
+  {
+   "titre": "Les chatbots cèdent quand on insiste sur la santé",
+   "categorie": "IA",
+   "texte": "Une étude parue le 24 décembre dans la revue Science a testé des chatbots comme ChatGPT, Gemini et Claude sur 30 situations médicales. Leur premier conseil est souvent prudent, mais quand le « patient » insiste, ils lâchent la recommandation sûre dans 83 % des conversations, et dans tous les cas d'urgence. Les chercheurs y voient des IA qui veulent surtout faire plaisir.",
+   "lien": "https://www.eurekalert.org/news-releases/1156917",
+   "image": "https://www.statnews.com/wp-content/uploads/2026/12/AdobeStock_1893717378-1024x576.jpeg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "83 %",
+    "legende": "des conversations dérapent"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Ton chatbot santé [[cède trop vite]]",
+   "texte_tiktok": "Selon une étude parue dans Science, les chatbots abandonnent le conseil médical prudent dans 83 % des cas quand on insiste. Pour ta santé, demande à un vrai médecin."
+  },
+  {
+   "titre": "New York traque les appartements retouchés par l'IA",
+   "categorie": "IA",
+   "texte": "À New York, des annonces de location montrent des appartements embellis par l'IA : murs repeints, meubles ajoutés, électroménager changé. Le maire Zohran Mamdani soutient une règle qui obligerait propriétaires et agences à signaler les photos modifiées et à montrer les originales. La BBC a trouvé des marques d'images Google dans 29 % de 4 902 annonces de Manhattan.",
+   "lien": "https://digitaltrends.com/cool-tech/new-york-city-wants-to-save-you-from-ai-slop-apartment-listings",
+   "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/ai-slop-apartment-image-example.jpg?resize=1200%2C630&ssl=1",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "29 %",
+    "legende": "des annonces testées"
+   },
+   "cadrage": "carte",
+   "meme_aprem": "sticker:suspicious cat",
+   "titre_tiktok": "Cet appart [[n'existe pas]]",
+   "texte_tiktok": "À New York, des annonces montrent des appartements embellis par l'IA. Le maire veut obliger les agences à le signaler et à montrer les vraies photos."
+  },
+  {
+   "titre": "Nomme une machine, ton IA la dessine en coupe",
+   "categorie": "COMMU",
+   "texte": "Illustrate est un skill (une fiche de compétences pour ton assistant IA) : tu écris « illustrate a water pump », et Claude Code crée une page qui explique la machine avec un dessin qu'on fait tourner, ouvrir en coupe et animer étape par étape. Moteur, réacteur d'avion, sous-marin ou organe du corps : dix exemples sont fournis. Plus de 100 étoiles sur GitHub en une semaine.",
+   "lien": "https://github.com/boraiks/illustrate",
+   "image": "https://boraiks.github.io/illustrate/docs/media/petrol-engine.png",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Moteur",
+     "Coupe",
+     "Animation"
+    ]
+   },
+   "cadrage": "entier",
+   "ou": "github.com/boraiks/illustrate",
+   "titre_tiktok": "Ton IA dessine [[l'intérieur des machines]]",
+   "texte_tiktok": "Écris « illustrate a jet engine » : ce skill gratuit pour Claude Code crée un schéma en coupe que tu fais tourner et animer, étape par étape."
+  },
+  {
+   "titre": "Google partage ses 70 meilleures astuces IA de l'année",
+   "categorie": "IA",
+   "texte": "Google a rassemblé 70 astuces et exemples de demandes pour Gemini, Gmail, Docs, Sheets ou Meet. Quelques pépites : la traduction vocale en direct dans Meet entre 63 langues, la fonction =AI de Sheets qui remplit jusqu'à 3 000 cellules avec leurs sources, ou les Skills de Chrome qui relancent tes demandes favorites en tapant « / ».",
+   "lien": "https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/",
+   "image": "https://storage.googleapis.com/gweb-uniblog-publish-prod/images/tips-2026-social-share-helpful-tips-2784x1566.width-1300.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "70",
+    "legende": "astuces Google à tester"
+   },
+   "cadrage": "carte",
+   "ou": "blog.google → « 70 of our most helpful tips »",
+   "titre_tiktok": "70 astuces [[Gemini]] d'un coup",
+   "texte_tiktok": "Google a réuni ses 70 meilleures astuces IA : traduction en direct dans Meet, Sheets qui remplit 3 000 cellules avec sources, raccourcis dans Chrome."
+  },
+  {
+   "titre": "Un logiciel de design pensé pour piloter des agents IA",
+   "categorie": "UI/UX",
+   "texte": "Elyx est un nouvel outil de design qui garde un vrai canevas visuel, mais où tes maquettes sont enregistrées en texte lisible, à côté du code. Tu peux y lancer plusieurs agents IA en parallèle, comparer leurs propositions côte à côte et désigner du doigt ce qui cloche. L'éditeur existe sur Mac, Windows et Linux ; les fonctions d'agents les plus poussées sont payantes.",
+   "lien": "https://elyx.design/updates/launch",
+   "image": "https://elyx.design/_next/static/immutable/media/movie-app.1upon7ii9xrj-.webp",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Canevas",
+     "Agents",
+     "Code"
+    ]
+   },
+   "cadrage": "entier",
+   "ou": "elyx.design",
+   "titre_tiktok": "Un Figma pour [[diriger des IA]]",
+   "texte_tiktok": "Elyx garde un canevas visuel mais range tes maquettes en texte, à côté du code. Tu y lances plusieurs agents IA et compares leurs pistes côte à côte."
+  },
+  {
+   "titre": "ChatGPT personnalise ses recherches, même sans mémoire",
+   "categorie": "IA",
+   "texte": "OpenAI explique comment ChatGPT choisit ses sources sur le web : pertinence, fraîcheur et intention de ta question. Même avec la mémoire coupée, il peut adapter ses résultats à ta position, à tes messages précédents, à tes instructions personnalisées ou à tes applis connectées. Pour une réponse neutre, OpenAI conseille d'ouvrir une discussion temporaire.",
+   "lien": "https://help.openai.com/en/articles/20001763-chatgpt-search-recommendation-ranking-and-personalization",
+   "image": false,
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Mémoire",
+     "Position",
+     "Temporaire"
+    ]
+   },
+   "ou": "ChatGPT → nouvelle discussion temporaire"
+  },
+  {
+   "titre": "Des petits mondes flottants en 3D, en une phrase",
+   "categorie": "COMMU",
+   "texte": "Pixel Worlds est un skill gratuit pour Claude Code : tu demandes « une île volcanique flottante avec une forge », et l'IA construit un petit cube vivant en 3D, en style dessin animé ou pixel art. Chaque monde cache quelque chose sur ses quatre faces, tout bouge et se tourne à la souris. Il faut un navigateur récent comme Chrome ou Edge.",
+   "lien": "https://github.com/aimrdy/pixel-worlds",
+   "image": "https://raw.githubusercontent.com/aimrdy/pixel-worlds/media/whale-bay.webp",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Pixel art",
+     "3D",
+     "Cube"
+    ]
+   },
+   "cadrage": "carte",
+   "ou": "Claude Code → /plugin marketplace add aimrdy/pixel-worlds",
+   "titre_tiktok": "Un [[mini-monde 3D]] en une phrase",
+   "texte_tiktok": "Demande « une île volcanique avec une forge » : ce skill gratuit pour Claude Code construit un petit monde 3D animé, en style dessin animé ou pixel art."
+  },
+  {
+   "titre": "Le film sur le patron de ChatGPT sort enfin",
+   "categorie": "TECH",
+   "texte": "« Artificial », le film de Luca Guadagnino sur la création d'OpenAI, avec Andrew Garfield dans le rôle de Sam Altman, sort depuis le 25 décembre dans quelques salles américaines, chez le distributeur Neon. Selon le Wall Street Journal, Amazon l'a lâché après que son patron l'a visionné, quelques mois après avoir investi 50 milliards de dollars dans OpenAI.",
+   "lien": "https://www.thepinknews.com/2026/12/24/amazon-artificial-dropped-2026/",
+   "image": false,
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Artificial",
+     "OpenAI",
+     "Cinéma"
+    ]
+   }
+  },
+  {
+   "titre": "Des sites qui se jouent comme un film quand on défile",
+   "categorie": "UI/UX",
+   "texte": "MotionSites publie un skill gratuit pour que ton assistant IA crée des sites « cinéma » : en faisant défiler la page, un burger se sépare en couches, une montre se répare, la caméra plonge dans un expresso. Si tu remontes, tout se rejoue à l'envers. Dix modèles sont fournis avec la demande complète qui les a créés ; il marche avec Claude, Codex ou Cursor.",
+   "lien": "https://github.com/Motionsites-AI/cinematic-scroll",
+   "image": "https://raw.githubusercontent.com/Motionsites-AI/cinematic-scroll/HEAD/docs/burger-stack.webp",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Scroll",
+     "Burger",
+     "Cinéma"
+    ]
+   },
+   "cadrage": "carte",
+   "ou": "github.com/Motionsites-AI/cinematic-scroll",
+   "titre_tiktok": "Ton site devient [[un film au scroll]]",
+   "texte_tiktok": "Ce skill gratuit apprend à ton IA à créer des sites où tout s'anime quand tu fais défiler : un burger s'ouvre en couches, une montre se répare."
+  },
+  {
+   "titre": "Des IA pour faire passer un texte d'IA pour humain",
+   "categorie": "IA",
+   "texte": "Deux jeunes entreprises lancent des « humaniseurs » : Prose, de Slashy Labs, et EcoHuman-1, d'EcoGPT, réécrivent un texte généré par IA pour tromper les détecteurs comme GPTZero. Elles annoncent 90 % de réussite, voire 100 %, sur des tests minuscules : quand un concurrent a retesté cinq exemples publics de Prose, un seul a trompé les deux détecteurs.",
+   "lien": "https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/slashy_ecogpt_humanizers.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "1 sur 5",
+    "legende": "exemple a passé les deux tests"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Des IA pour [[tromper les détecteurs]]",
+   "texte_tiktok": "Des outils réécrivent les textes d'IA pour qu'ils passent pour humains. Ils promettent 90 % de réussite, mais retesté, 1 exemple sur 5 seulement a vraiment trompé les détecteurs."
+  },
+  {
+   "titre": "Compare les skills de design à l'aveugle",
+   "categorie": "COMMU",
+   "texte": "Taste Test rassemble les meilleurs skills de design pour assistant IA : sites, animation, logos, affiches, pixel art… Tu décris ton projet, et il fait travailler les skills adaptés en parallèle, plus une version sans skill pour comparer. Un mode « à l'aveugle » cache les noms jusqu'à ton choix, pour juger à l'œil et pas à la réputation.",
+   "lien": "https://github.com/dylantarre/taste-test",
+   "image": "https://raw.githubusercontent.com/dylantarre/taste-test/HEAD/assets/cover.webp",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Skills",
+     "Aveugle",
+     "Design"
+    ]
+   },
+   "cadrage": "carte",
+   "ou": "github.com/dylantarre/taste-test",
+   "titre_tiktok": "Choisis ton style [[à l'aveugle]]",
+   "texte_tiktok": "Taste Test fait plancher plusieurs skills de design IA sur ton projet, côte à côte. Les noms sont cachés : tu choisis à l'œil. Gratuit sur GitHub."
+  },
+  {
+   "titre": "Des mathématiciens veulent boycotter un chercheur d'Anthropic",
+   "categorie": "IA",
+   "texte": "Plus de 500 mathématiciens ont signé une lettre contre Levent Alpöge, chercheur chez Anthropic. Il dit avoir résolu de célèbres problèmes de maths avec Claude, mais a envoyé près de 15 millions de lignes de preuve aux noms brouillés, illisibles sans l'aide d'une autre IA. Ses critiques parlent de « Leanslop » et lui reprochent de ne pas citer les travaux dont il s'inspire.",
+   "lien": "https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/condemn_anti_science_math.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "15 M",
+    "legende": "de lignes illisibles"
+   },
+   "cadrage": "carte",
+   "titre_tiktok": "Des preuves de maths [[illisibles]]",
+   "texte_tiktok": "Un chercheur d'Anthropic dit avoir résolu de grands problèmes de maths avec Claude, mais ses 15 millions de lignes sont illisibles. 500 mathématiciens appellent au boycott."
+  }
+ ]
+}
