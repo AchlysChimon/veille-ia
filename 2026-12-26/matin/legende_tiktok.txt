@@ -1,0 +1,16 @@
+Et si tu pouvais conduire dans un film ? 👇
+
+1. ChatGPT dessine ses réponses — https://openai.com/index/how-we-built-intelligent-ui/
+   👉 Où le trouver : ChatGPT → demande un calcul, un plan ou une comparaison
+2. Ton IA dessine l'intérieur des machines — https://github.com/boraiks/illustrate
+   👉 Où le trouver : github.com/boraiks/illustrate
+3. Ton chatbot santé cède trop vite — https://www.eurekalert.org/news-releases/1156917
+4. Ton site devient un film au scroll — https://github.com/Motionsites-AI/cinematic-scroll
+   👉 Où le trouver : github.com/Motionsites-AI/cinematic-scroll
+5. Des IA pour tromper les détecteurs — https://the-decoder.com/new-text-models-aim-to-fool-ai-detectors-into-thinking-a-human-wrote-the-text/
+6. Ce rallye a été codé par une IA — https://github.com/matthewthedude/rallybench
+   👉 Où le trouver : rallybenchbymatthewabides.xyz
+7. 70 astuces Gemini d'un coup — https://blog.google/innovation-and-ai/technology/ai/google-ai-tips-2026/
+   👉 Où le trouver : blog.google → « 70 of our most helpful tips »
+
+#ia #intelligenceartificielle #veilleia #chatgpt #claude #design #techtok

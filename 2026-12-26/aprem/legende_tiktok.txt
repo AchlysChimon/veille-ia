@@ -1,0 +1,13 @@
+Cet appart de rêve n'existe peut-être pas 👇
+
+1. 515 IA filment un rallye — https://the-decoder.com/nvidias-open-source-nano-code2video-agent-turns-code-into-editable-3d-scenes/
+2. Un mini-monde 3D en une phrase — https://github.com/aimrdy/pixel-worlds
+   👉 Où le trouver : Claude Code → /plugin marketplace add aimrdy/pixel-worlds
+3. Un Figma pour diriger des IA — https://elyx.design/updates/launch
+   👉 Où le trouver : elyx.design
+4. Choisis ton style à l'aveugle — https://github.com/dylantarre/taste-test
+   👉 Où le trouver : github.com/dylantarre/taste-test
+5. Cet appart n'existe pas — https://digitaltrends.com/cool-tech/new-york-city-wants-to-save-you-from-ai-slop-apartment-listings
+6. Des preuves de maths illisibles — https://the-decoder.com/mathematicians-call-for-boycott-of-anthropic-researcher-over-millions-spent-on-supposedly-historic-proofs-they-dismiss-as-leanslop/
+
+#ia #intelligenceartificielle #veilleia #chatgpt #claude #design #techtok

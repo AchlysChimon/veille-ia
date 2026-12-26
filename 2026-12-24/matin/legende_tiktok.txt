@@ -1,0 +1,14 @@
+Et si 400 robots faisaient ta vaisselle ? 👇
+
+1. ChatGPT fait les bruitages — https://help.openai.com/en/articles/6825453-chatgpt-release-notes
+   👉 Où le trouver : ChatGPT (web ou ordinateur) → mode Work
+2. Claude se connecte à ta place — https://claude.com/changelog/saved-logins-for-browser-tasks
+   👉 Où le trouver : Claude → tâche dans le navigateur → « Enregistrer pour la prochaine fois »
+3. Une police qui traque l'IA — https://github.com/context-dot-dev/slopsans
+   👉 Où le trouver : slopsans.vercel.app
+4. Ta vidéo devient un reel animé — https://github.com/aminulzisan/kinetic-reel-editor
+   👉 Où le trouver : github.com/aminulzisan/kinetic-reel-editor
+5. 400 robots font la vaisselle — https://www.humanoidsdaily.com/news/figure-the-loop-400-robots-real-world-reinforcement-learning
+6. Une entreprise fantôme d'IA — https://the-decoder.com/anthropics-shadow-company-of-ai-agents-shows-just-how-weird-the-future-of-work-could-get/
+
+#ia #intelligenceartificielle #veilleia #chatgpt #claude #design #techtok

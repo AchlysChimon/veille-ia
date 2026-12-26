@@ -1,0 +1,15 @@
+Et si cette vidéo n'avait jamais été filmée ? 👇
+
+1. L'IA anime un film entier — https://openai.com/index/animating-worlds/
+2. After Effects gratuit dans Blender — https://github.com/mysteropodes/nemo-for-blender
+   👉 Où le trouver : github.com/mysteropodes/nemo-for-blender
+3. Les lunettes de Meta interdites — https://techcrunch.com/2026/12/24/dutch-court-bans-sale-of-meta-pervert-glasses-citing-public-privacy-risks/
+4. La 3D en pixel art — https://github.com/aimrdy/dotta-experiments
+   👉 Où le trouver : github.com/aimrdy/dotta-experiments
+5. Mariage d'IA : un employé accusé — https://www.theverge.com/ai-artificial-intelligence/1062640/openai-eim-1-model-testing-security-incident
+6. Cette vidéo n'a jamais été filmée — https://github.com/garycaogan/gary-hometown-3d
+   👉 Où le trouver : github.com/garycaogan/gary-hometown-3d
+7. Ton IA remplit ta to-do list — https://techcrunch.com/2026/12/24/popular-to-do-app-things-now-works-with-chatgpt-and-claude/
+   👉 Où le trouver : Things 3.26 (bêta publique) → guide sur culturedcode.com
+
+#ia #intelligenceartificielle #veilleia #chatgpt #claude #design #techtok
