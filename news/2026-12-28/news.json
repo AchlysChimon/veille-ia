@@ -1,0 +1,309 @@
+{
+  "date": "28 décembre 2026",
+  "accroche": "Une photo devient un monde en 3D, Mistral se fait pirater et l'IA rate le concours d'humour du New Yorker",
+  "image_couverture": "https://the-decoder.com/wp-content/uploads/2026/12/hy-world-3-01-hero.jpg",
+  "items": [
+    {
+      "titre": "Une photo devient un monde en 3D qu'on modifie",
+      "categorie": "IA",
+      "texte": "Tencent, le géant chinois du jeu vidéo, a dévoilé Hy World 3 le 22 décembre. À partir d'un texte, d'une ou plusieurs images ou d'un panorama, l'IA fabrique une scène 3D où l'on se promène, puis on peut déplacer ou remplacer chaque objet, par exemple une chaise dans Blender. Tencent reconnaît que la géométrie n'atteint pas encore son propre niveau d'exigence.",
+      "lien": "https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/hy-world-3-01-hero.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Texte",
+          "Photo",
+          "Monde 3D"
+        ]
+      },
+      "cadrage": "carte",
+      "titre_tiktok": "Une photo devient [[un monde 3D]]",
+      "texte_tiktok": "Hy World 3, l'IA de Tencent, transforme un texte ou une image en scène 3D où l'on se balade. Et chaque objet se déplace, comme dans un vrai logiciel 3D."
+    },
+    {
+      "titre": "Mistral, l'IA française, s'est fait pirater",
+      "categorie": "IA",
+      "texte": "Le 24 décembre, Mistral a prévenu des utilisateurs de Vibe, son assistant (l'ex-Le Chat), qu'un intrus était entré les 3 et 4 novembre dans certains « bacs à sable », ces ordinateurs temporaires où l'IA travaille sur tes fichiers. Code, documents et conversations ont pu être vus, et Mistral ignore ce qui a été copié. Si tu es concerné·e, change mots de passe et clés d'accès.",
+      "lien": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3378151_mistral-ai-confirme-une-intrusion-et-reconnait-ignorer-ce-qui-a-ete-copie",
+      "image": "https://pic.clubic.com/v1/images/2489623/raw",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "50 jours",
+        "legende": "avant de prévenir les utilisateurs"
+      },
+      "cadrage": "carte",
+      "titre_tiktok": "Mistral s'est fait [[pirater]]",
+      "texte_tiktok": "Un intrus a fouillé certains espaces de travail de Vibe, l'assistant de Mistral, début novembre. Mistral ignore ce qui a été copié : change tes mots de passe si tu l'as utilisé.",
+      "meme": "sticker:this is fine"
+    },
+    {
+      "titre": "L'IA rate le concours d'humour du New Yorker",
+      "categorie": "IA",
+      "texte": "Chaque semaine, le magazine New Yorker publie un dessin sans légende et ses lecteurs proposent la plus drôle. Des chercheurs de Mercor ont fait écrire des légendes à GPT-6.2 Astra, l'IA d'OpenAI, pour 141 dessins. Jugée par 40 anciens finalistes, elle a perdu 74 % des duels face aux humains. Ironie : quand des IA jugent, elles préfèrent souvent les blagues d'IA.",
+      "lien": "https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/",
+      "image": "https://the-decoder.com/wp-content/uploads/2026/12/neural_networks_humor-1200x675.png",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "74 %",
+        "legende": "de duels perdus face aux humains"
+      },
+      "cadrage": "carte",
+      "titre_tiktok": "L'IA n'est [[pas drôle]] du tout",
+      "texte_tiktok": "Au concours de légendes du New Yorker, l'IA d'OpenAI perd 74 % des duels contre les humains. Mais les IA, elles, trouvent leurs blagues hilarantes.",
+      "meme": "sticker:cricket"
+    },
+    {
+      "titre": "Un streamer copie un jeu indé en direct avec Claude",
+      "categorie": "IA",
+      "texte": "Le 21 décembre, xQc, streamer canadien suivi par des millions de personnes, a testé la démo de Basement to the Sky, un jeu de construction de fusées, puis a demandé en direct à Claude d'en recréer une copie quasi identique. Son auteur, qui travaille seul dessus depuis plus d'un an, s'inquiète que d'autres copient les jeux indés avant même leur sortie, prévue en 2027.",
+      "lien": "https://www.frandroid.com/produits-android/3376199_et-si-je-volais-le-jeu-de-ce-type-xqc-recree-avec-claude-une-demo-de-jeu-inde-son-auteur-solo-repond",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/m2-res-1080p-0001.jpg",
+      "visuel": {
+        "type": "citation",
+        "source": "xQc, en direct",
+        "date": "21 déc. 2026",
+        "lignes": [
+          "“Et si je [[volais le jeu]] de ce type ?”"
+        ]
+      },
+      "cadrage": "plein",
+      "titre_tiktok": "Il copie un jeu indé [[en direct]]",
+      "texte_tiktok": "Le streamer xQc a fait recréer par Claude un jeu indé dont il venait de tester la démo. Son créateur, seul depuis plus d'un an, craint une vague de copies.",
+      "meme_aprem": "sticker:shocked pikachu"
+    },
+    {
+      "titre": "Le détecteur d'IA le plus connu se trompe facilement",
+      "categorie": "IA",
+      "texte": "Pangram est un outil qui dit si un texte a été écrit par une IA, très utilisé par des écoles et des médias. Pendant des semaines, Adam Conway, journaliste du site XDA, l'a piégé : un texte dicté à la voix puis corrigé à la main ressortait à 100 % « IA », alors qu'un article de ChatGPT écrit à la manière de 2001 passait pour humain. Ne juge jamais quelqu'un sur ce pourcentage.",
+      "lien": "https://the-decoder.com/pangrams-ai-detector-isnt-nearly-as-trustworthy-as-some-people-think-new-testing-shows/",
+      "image": "https://explainx.ai/images/blog-library/ai-detector-scanner-sheet.webp",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "100 %",
+        "legende": "« IA » pour un texte dicté"
+      },
+      "cadrage": "carte",
+      "titre_tiktok": "Le détecteur d'IA [[se fait piéger]]",
+      "texte_tiktok": "Un texte dicté puis corrigé à la main : 100 % « IA » pour Pangram. Un texte de ChatGPT façon 2001 : humain. Ne te fie jamais à ce score seul."
+    },
+    {
+      "titre": "Son appli codée par l'IA refuse d'éteindre ses LED",
+      "categorie": "IA",
+      "texte": "Un développeur, spa5k, a fait écrire par une IA toute une appli gratuite pour régler les lumières de son PC sous Windows 11 : Orlum. Un soir, l'appli affichait tout éteint… mais des LED brillaient encore. Deux petits bugs, découverts par un humain assis devant son bureau. L'appli est gratuite sur GitHub, en version de test : à installer avec prudence.",
+      "lien": "https://www.clubic.com/actualite-645829-orlum-application-rgb-windows-11-codee-par-ia-led-allumees.html",
+      "image": "https://pic.clubic.com/v1/images/2489458/raw",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Arrêt",
+          "Arrêt",
+          "Toujours allumé"
+        ]
+      },
+      "cadrage": "plein",
+      "ou": "GitHub · Orlum (Windows 11)",
+      "titre_tiktok": "Son PC [[refuse de s'éteindre]]",
+      "texte_tiktok": "Orlum, une appli de lumières pour PC entièrement codée par une IA, affichait tout éteint… alors que des LED brillaient encore. Gratuite, mais en version de test."
+    },
+    {
+      "titre": "Tes agents IA se pilotent depuis ton iPhone",
+      "categorie": "IA",
+      "texte": "LM Studio, connu pour faire tourner des IA sur ton ordinateur, lance Bionic sur iPhone et iPad. Depuis ton téléphone, tu confies des missions aux agents de ton Mac ou PC : lire des fichiers, créer des documents ou des présentations, sans envoyer tes données dans le cloud. Sans ordinateur, c'est un simple chatbot hors ligne. Gratuit ; les gros modèles sont payants.",
+      "lien": "https://www.numerama.com/tech/2407051-lm-studio-lance-bionic-une-application-gratuite-pour-piloter-des-agents-ia-sur-un-mac.html",
+      "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/bionic.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "iPhone",
+          "Mac",
+          "Agents"
+        ]
+      },
+      "cadrage": "carte",
+      "ou": "App Store → Bionic (LM Studio)",
+      "titre_tiktok": "Pilote tes agents IA [[depuis ton iPhone]]",
+      "texte_tiktok": "Avec Bionic, de LM Studio, tu envoies des missions aux agents IA de ton ordi depuis ton iPhone, sans passer par le cloud. Gratuit, gros modèles payants."
+    },
+    {
+      "titre": "Le Japon a un mot pour « perdre son job à cause de l'IA »",
+      "categorie": "IA",
+      "texte": "Le dictionnaire japonais Sanseido a élu « gyurareru » mot de l'année 2026. Il mélange « gyu », tiré de « singularité » (le moment où l'IA dépasserait l'humain), et « rareru », qui veut dire subir quelque chose de désagréable. Né sur les réseaux sociaux début 2025, il désigne quelqu'un dont le travail a été repris par une IA.",
+      "lien": "https://scmp.com/week-asia/lifestyle-culture/article/3378871/japan-has-term-losing-your-job-ai-and-its-new-word-year",
+      "image": "https://cdn.i-scmp.com/sites/default/files/styles/og_image_scmp_generic/public/d8/images/canvas/2026/12/21/3be4808c-4204-4084-afec-0a3b2d3871b9_f5754e24.jpg?itok=L_y6EY9q&v=1797850734",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Gyurareru",
+          "Mot de 2026"
+        ]
+      },
+      "cadrage": "carte",
+      "titre_tiktok": "Un mot pour [[remplacé par l'IA]]",
+      "texte_tiktok": "Au Japon, « gyurareru » est le mot de l'année 2026. Il désigne quelqu'un qui a perdu son travail à cause de l'IA.",
+      "meme_aprem": "sticker:sad cat"
+    },
+    {
+      "titre": "Ta PlayStation peut servir à entraîner des IA",
+      "categorie": "TECH",
+      "texte": "La règle de confidentialité de PlayStation publiée en France le dit noir sur blanc : Sony peut utiliser tes données pour entraîner des modèles d'IA. Sony l'a rappelé par mail la veille de Noël, sans dire quelles données sont concernées. Il n'existe aucun réglage pour refuser sur la console, et une demande écrite peut être rejetée dans certains cas.",
+      "lien": "https://www.clubic.com/actualite-645817-sony-entrainer-ia-donnees-joueurs-playstation-sans-reglage-refus.html",
+      "image": "https://pic.clubic.com/v1/images/2489443/raw",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "PlayStation",
+          "Tes données",
+          "IA"
+        ]
+      },
+      "cadrage": "plein",
+      "titre_tiktok": "Ta PlayStation [[nourrit l'IA]]",
+      "texte_tiktok": "Sony peut désormais entraîner ses IA avec les données des joueurs PlayStation. Aucun bouton pour refuser sur la console."
+    },
+    {
+      "titre": "Le fond d'écran de Windows XP revient, et fait débat",
+      "categorie": "UI/UX",
+      "texte": "Microsoft a sorti deux fonds d'écran pour Windows 11, de jour et de nuit, inspirés de Bliss, la célèbre colline verte de Windows XP. Sur Reddit, des internautes les accusent d'être générés par IA : colline déformée, nuages ratés. Un designer de Microsoft assure qu'une équipe y a mis du soin, et les fichiers ne portent aucune trace d'IA. À télécharger sur WallpaperHub.",
+      "lien": "https://www.clubic.com/actualite-645841-microsoft-dement-avoir-cree-les-nouveaux-fonds-d-ecran-windows-xp-bliss-avec-l-ia.html",
+      "image": "https://pic.clubic.com/v1/images/2489470/raw",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "5K",
+        "legende": "en version jour et nuit"
+      },
+      "cadrage": "plein",
+      "ou": "Site WallpaperHub",
+      "titre_tiktok": "Le fond de Windows XP [[accusé d'IA]]",
+      "texte_tiktok": "Microsoft revisite Bliss, la colline de Windows XP. Des fans crient à l'image IA, Microsoft dément. À toi de juger."
+    },
+    {
+      "titre": "Ideogram relie toutes les IA créatives sur une seule planche",
+      "categorie": "UI/UX",
+      "texte": "Ideogram, une IA d'images connue pour bien écrire le texte, lance Canvas : une planche où tu relies des blocs comme des briques. Un bloc écrit le script, un autre dessine (Nano Banana 3, ChatGPT Image…), un autre anime (Kling) ou fait de la 3D (Meshy, Tripo). Tu enregistres la chaîne et tu la relances sur toute une campagne. Le coût en crédits s'affiche avant de lancer.",
+      "lien": "https://ideogram.ai/tools/canvas/",
+      "image": "https://storage.googleapis.com/ideogram-static/website/images/ba16d402d8d0b906.jpeg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Texte",
+          "Image",
+          "Vidéo",
+          "3D"
+        ]
+      },
+      "cadrage": "entier",
+      "ou": "ideogram.ai → Canvas",
+      "titre_tiktok": "Toutes les IA [[sur une seule planche]]",
+      "texte_tiktok": "Ideogram Canvas relie texte, image, vidéo et 3D en blocs à brancher entre eux. Tu enregistres ta chaîne et tu la relances sur toute une campagne."
+    },
+    {
+      "titre": "Une camionnette de livraison s'envole au-dessus de Londres",
+      "categorie": "UI/UX",
+      "texte": "Pour Noël, Sainsbury's, chaîne de supermarchés britannique, a suspendu à deux grues une vraie camionnette de livraison allégée, tirée par neuf rennes en fibre de verre et le traîneau du Père Noël, au-dessus d'un parking du sud de Londres. Illuminée la nuit, elle se voit depuis le pont de Waterloo. L'idée vient des carottes peintes sur les camionnettes de la marque.",
+      "lien": "https://www.creativebloq.com/news/how-sainsburys-sleighed-christmas-advertising-with-its-stunning-flying-van-stunt",
+      "image": "https://cdn.mos.cms.futurecdn.net/FXTjZdNu6MsRp3iiJtdgpY-1920-80.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "9 rennes",
+        "legende": "et une camionnette suspendue"
+      },
+      "cadrage": "plein",
+      "titre_tiktok": "Une camionnette [[s'envole]] sur Londres",
+      "texte_tiktok": "Sainsbury's a suspendu une vraie camionnette à des grues, tirée par neuf rennes. Illuminée la nuit, elle semble voler au-dessus de la Tamise."
+    },
+    {
+      "titre": "Un skill qui enlève le « look IA » de tes interfaces",
+      "categorie": "UI/UX",
+      "texte": "Les interfaces faites par IA se ressemblent toutes : trop de texte, des bordures partout, des cartes en vrac. Le skill deslop-ui, des règles prêtes à l'emploi pour les agents qui codent comme Claude Code, leur apprend à faire plus simple : moins de texte, moins de bordures, une meilleure mise en page. Il a dépassé 800 étoiles sur GitHub en une semaine.",
+      "lien": "https://github.com/gwevans/skills",
+      "image": false,
+      "recherche_image": "minimal clean dashboard ui design dribbble",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Moins de texte",
+          "Moins de bordures"
+        ]
+      },
+      "cadrage": "entier",
+      "ou": "github.com/gwevans/skills",
+      "titre_tiktok": "Enlève [[le look IA]] de ton site",
+      "texte_tiktok": "Le skill deslop-ui apprend aux agents qui codent à faire des interfaces plus sobres : moins de texte, moins de bordures. 800 étoiles en une semaine."
+    },
+    {
+      "titre": "Dis à Claude que ta forêt fait cheap, il répare ton jeu",
+      "categorie": "COMMU",
+      "texte": "Gamedev est un skill pour Claude Code (l'agent qui code d'Anthropic) qui améliore l'image, l'animation, le son et la fluidité d'un jeu vidéo. Tu dis ce qui cloche en mots simples, comme « ma forêt fait cheap », et Claude lance le jeu, prend des photos, change une chose à la fois et montre l'avant/après. Testé sur Godot et Unity, plus de 200 étoiles.",
+      "lien": "https://github.com/Serion89/gamedev",
+      "image": "https://raw.githubusercontent.com/Serion89/gamedev/main/images/hero_godot.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Godot",
+          "Unity",
+          "Avant/après"
+        ]
+      },
+      "cadrage": "carte",
+      "ou": "github.com/Serion89/gamedev",
+      "titre_tiktok": "Claude [[embellit ton jeu vidéo]]",
+      "texte_tiktok": "Dis « ma forêt fait cheap » : le skill gamedev fait tourner ton jeu, corrige une chose à la fois et te montre l'avant/après. Testé sur Godot et Unity."
+    },
+    {
+      "titre": "Décris un lieu, Claude le construit et le rend dans Blender",
+      "categorie": "COMMU",
+      "texte": "Krea, un site de création par IA, propose un connecteur (serveur MCP) qui donne à Claude ou ChatGPT son propre ordinateur dans le cloud avec Blender, le logiciel 3D gratuit. Tu décris une scène, un tram sous la pluie par exemple, l'IA la modélise et fait le rendu, sans rien installer. C'est payant à l'heure, en crédits Krea : fixe un plafond de dépense avant de lancer.",
+      "lien": "https://www.krea.ai/features/gpus",
+      "image": "https://www.krea.ai/_app/b29300ef6cb4eef5/immutable/assets/hero-city.1ZBDZNq-.webp",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Claude",
+          "Blender",
+          "Rendu 3D"
+        ]
+      },
+      "cadrage": "plein",
+      "ou": "krea.ai/features/gpus → Add to Claude",
+      "titre_tiktok": "Claude fait [[tes rendus 3D]]",
+      "texte_tiktok": "Avec le connecteur Krea, Claude ou ChatGPT construit ta scène dans Blender sur un ordi loué dans le cloud. Payant à l'heure : fixe un plafond."
+    },
+    {
+      "titre": "Le créateur de Claude Code partage ses 12 astuces",
+      "categorie": "COMMU",
+      "texte": "Boris Cherny, qui a créé Claude Code chez Anthropic, a publié le 23 décembre sur X sa façon de l'utiliser, un fil vu plus de 12 millions de fois. Son astuce clé : donner à Claude un moyen de vérifier son travail tout seul, un navigateur ou un simulateur d'iPhone, et un skill qui explique comment tester le projet. Il ne surveille plus chaque session.",
+      "lien": "https://www.numerama.com/tech/2408415-jespere-que-ce-sera-utile-le-createur-de-claude-code-affirme-avoir-transforme-sa-facon-dutiliser-son-propre-outil-et-partage-ses-conseils-pour-lui-deleguer-presque-tout.html",
+      "image": "https://img.numerama.com/www.numerama.com/wp-content/uploads/2026/12/virements-2.png",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "12 M",
+        "legende": "de vues pour son fil"
+      },
+      "cadrage": "carte",
+      "ou": "X · compte de Boris Cherny, fil du 23 décembre"
+    }
+  ],
+  "tiktok": [
+    1,
+    6,
+    3,
+    10,
+    14,
+    12,
+    2
+  ],
+  "couverture_tiktok": "Et si une simple photo [[devenait un décor de jeu]] ?",
+  "teaser": 1,
+  "tiktok_aprem": [
+    9,
+    15,
+    5,
+    11,
+    7,
+    8,
+    4
+  ],
+  "couverture_tiktok_aprem": "Il a [[volé un jeu]] en direct ?",
+  "teaser_aprem": 4
+}
