@@ -1,0 +1,274 @@
+{
+  "date": "29 décembre 2026",
+  "accroche": "Un fan sort un film d'animation IA de 103 minutes, Claude Desktop fouillait certains PC et des robots construisent des robots",
+  "image_couverture": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/demonslayer.webp",
+  "tiktok": [
+    1,
+    3,
+    4,
+    10,
+    13,
+    9,
+    2
+  ],
+  "couverture_tiktok": "Un fan a fait [[un film de 103 minutes]] tout seul ?",
+  "teaser": 1,
+  "tiktok_aprem": [
+    5,
+    6,
+    8,
+    11,
+    14,
+    15,
+    7
+  ],
+  "couverture_tiktok_aprem": "Les robots savent déjà [[se fabriquer eux-mêmes]] ?",
+  "teaser_aprem": 6,
+  "items": [
+    {
+      "titre": "Un fan réalise seul un film Demon Slayer de 103 minutes",
+      "categorie": "IA",
+      "texte": "Le 26 décembre, un créateur nommé Ezjie a publié sur X un film de 103 minutes qui adapte la fin du manga Demon Slayer, jamais portée à l'écran. Il l'a fait seul en 5 jours avec Kling (vidéo), Claude et Suno (musique) : 1 519 plans, environ 2 000 dollars. Sony Music Japon a fait retirer les liens originaux, mais des copies circulent.",
+      "lien": "https://www.comingsoon.net/movies/news/2252842-sony-takes-down-ai-generated-demon-slayer-fan-film",
+      "image": "https://www.comingsoon.net/wp-content/uploads/sites/3/2026/12/demonslayer.webp",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "103 min",
+        "legende": "de film fait seul en 5 jours"
+      },
+      "cadrage": "carte",
+      "titre_tiktok": "Un film IA de [[103 minutes]], fait seul",
+      "texte_tiktok": "Un fan a adapté la fin du manga Demon Slayer en 5 jours avec Kling, Claude et Suno : 1 519 plans pour 2 000 dollars. Sony a fait retirer la vidéo."
+    },
+    {
+      "titre": "Claude Desktop inspectait en douce certains PC",
+      "categorie": "IA",
+      "texte": "Un utilisateur de X a découvert « Umber Finch », un module caché dans Claude Desktop, l'appli d'Anthropic pour ordinateur. Il lançait 153 requêtes et relevait 136 infos : matériel, réseau, activité du clavier et de la souris. Anthropic parle d'un test sur certains comptes pour repérer les reventes d'accès, assure qu'il ne lisait pas les chats, et l'a coupé.",
+      "lien": "https://www.frandroid.com/culture-tech/intelligence-artificielle/anthropic-claude-ai/3378487_claude-desktop-inspectait-en-douce-certains-pc-anthropic-sexplique",
+      "image": "https://raw.githubusercontent.com/LiteLoaderCC/LiteloaderCC-AntiCheck/HEAD/docs/images/anti-check-panel.png",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "136",
+        "legende": "infos relevées sur le PC"
+      },
+      "cadrage": "entier",
+      "titre_tiktok": "Claude Desktop [[fouillait]] certains PC",
+      "texte_tiktok": "Un module caché relevait 136 infos sur l'ordinateur, dont l'activité du clavier et de la souris. Anthropic parle d'un test anti-fraude, désormais coupé.",
+      "meme": "sticker:suspicious cat"
+    },
+    {
+      "titre": "Ce serveur porte 5 caméras pour entraîner un robot",
+      "categorie": "IA",
+      "texte": "Dans un restaurant de Bangalore, en Inde, un serveur a apporté les plats en portant cinq caméras. Selon le client qui a filmé la scène, viral sur X depuis le 27 décembre, le restaurant serait payé à l'heure pour récolter des images qui serviront à entraîner des robots. Le débat est lancé : le serveur forme-t-il la machine qui le remplacera ?",
+      "lien": "https://www.deccanherald.com/india/karnataka/bengaluru/are-we-cooked-bengaluru-waiter-serves-food-wearing-five-cameras-brings-debate-over-ai-replacing-humans-to-the-dinner-table-4270859",
+      "image": "https://media.assettype.com/deccanherald%2F2026-12-29%2Fpcxl84my%2FShivani-2026-12-29T103642.961.png",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "5",
+        "legende": "caméras sur un serveur"
+      },
+      "cadrage": "carte",
+      "titre_tiktok": "Ton serveur filme [[pour un robot]]",
+      "texte_tiktok": "En Inde, un serveur porte 5 caméras pendant le service. D'après le client qui l'a filmé, ces images servent à entraîner des robots… qui pourraient le remplacer."
+    },
+    {
+      "titre": "Ta vidéo devient une scène d'anime",
+      "categorie": "IA",
+      "texte": "Higgsfield, une plateforme de création vidéo par IA, lance Genkai : tu envoies un clip de 3 à 44 secondes et l'IA le refait en anime, avec nouveaux angles de caméra, lignes de vitesse et plans d'impact. Styles au choix (années 90, shōjo, shōnen…), son d'origine ou nouvelle bande-son. Payant, avec des crédits.",
+      "lien": "https://higgsfield.ai/genkai",
+      "image": "https://static.higgsfield.ai/genkai/basket-1280-poster.webp",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Clip",
+          "Anime"
+        ]
+      },
+      "ou": "higgsfield.ai → Video → Genkai",
+      "cadrage": "carte",
+      "titre_tiktok": "Ta vidéo devient [[un anime]]",
+      "texte_tiktok": "Genkai, chez Higgsfield, refait ton clip de 44 secondes maximum en scène d'anime, avec angles dramatiques et lignes de vitesse. Payant, avec des crédits."
+    },
+    {
+      "titre": "Avec Claude, il fait tourner macOS sur un PC",
+      "categorie": "IA",
+      "texte": "Merck Hung, ingénieur logiciel, a publié le 27 décembre des vidéos de macOS 27 (le système des Mac) tournant sur un PC portable Asus doté de la nouvelle puce Nvidia, de même famille que celles d'Apple. Claude l'a aidé à obtenir un premier démarrage en moins de 24 heures, puis a refusé une partie du travail. Bluffant, mais il reste des bugs.",
+      "lien": "https://www.frandroid.com/marques/apple/3378547_il-installe-macos-27-sur-un-pc-portable-nvidia-avec-lia-et-ca-marche-presque-comme-sur-un-mac",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/ecran-portable-avec-bureau-macos-big-sur.jpeg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "< 24 h",
+        "legende": "pour un premier démarrage"
+      },
+      "cadrage": "carte",
+      "titre_tiktok": "macOS sur un PC, [[grâce à Claude]]",
+      "texte_tiktok": "Un ingénieur fait tourner macOS sur un PC portable à puce Nvidia. Claude l'a aidé à le démarrer en moins de 24 heures, mais il reste des bugs."
+    },
+    {
+      "titre": "Des robots construisent d'autres robots",
+      "categorie": "IA",
+      "texte": "À Pékin, X-Humanoid, un consortium chinois de robotique, fait travailler ses robots Tianyi (un buste humain sur roues) sur sa chaîne de montage : ils branchent des connecteurs, vissent et pressent des pièces du Tiangong 3.0, un humanoïde sur deux jambes. La vidéo fait le tour du web. Des humains restent sur la chaîne, et on ignore à quel point les robots sont autonomes.",
+      "lien": "https://www.humanoidsdaily.com/news/x-humanoid-tianyi-robots-assemble-tiangong-3-0-tianyi-3-0-launch",
+      "image": "https://7jopx6ax2qhwmgqx.public.blob.vercel-storage.com/images/x-humanoid-tianyi-robots-assembly-line-bMNW84EDWOjH7WnqX2KAzyHJs8WbZI.webp",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Robot",
+          "→ robot"
+        ]
+      },
+      "cadrage": "carte",
+      "titre_tiktok": "Des robots [[fabriquent des robots]]",
+      "texte_tiktok": "En Chine, des robots sur roues vissent et branchent les pièces d'un humanoïde sur une vraie chaîne de montage. Des humains restent à côté, pour l'instant."
+    },
+    {
+      "titre": "Monte tes vidéos IA sans quitter Claude ou ChatGPT",
+      "categorie": "IA",
+      "texte": "Higgsfield vient d'enrichir son connecteur pour Claude et ChatGPT. Dans la conversation, tu peux couper une vidéo sur une timeline ou décrire la modification d'un passage, créer un objet 3D depuis un texte ou une image, générer une musique de 3 secondes à 10 minutes, ou découper une image en 2 à 9 calques. Nécessite un compte Higgsfield.",
+      "lien": "https://higgsfield.ai/creator-hub/changelog/2026-12",
+      "image": "https://static.higgsfield.ai/mcp/mcp-og-chatgpt-claude-20260925.webp",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Vidéo",
+          "3D",
+          "Musique"
+        ]
+      },
+      "ou": "higgsfield.ai/mcp → connecter à Claude ou ChatGPT",
+      "cadrage": "entier",
+      "titre_tiktok": "Monte tes vidéos [[dans Claude]]",
+      "texte_tiktok": "Le connecteur Higgsfield pour Claude et ChatGPT coupe tes vidéos, crée des objets 3D, des musiques et des calques, sans quitter la conversation."
+    },
+    {
+      "titre": "Muse, l'IA de WhatsApp, partage tes envies d'achat",
+      "categorie": "IA",
+      "texte": "Muse, l'agent IA de Meta arrivé dans WhatsApp le 7 décembre, ne peut pas être masqué, mais il ne fait rien tant que tu ne crées pas de compte. Si tu t'es inscrit·e depuis le 22 décembre, un réglage activé d'office résume tes intérêts et envies d'achat pour Facebook et Instagram. Tu peux le couper, et déconnecter Muse.",
+      "lien": "https://www.frandroid.com/marques/meta/3378183_whatsapp-vous-empeche-de-supprimer-le-bouton-muse-mais-voici-comment-debrancher-lagent-ia",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/muse-whatsapp-meta.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Muse",
+          "Réglages"
+        ]
+      },
+      "ou": "Appli Muse → Paramètres → Connecteurs → Intérêts",
+      "cadrage": "carte",
+      "titre_tiktok": "Muse partage [[tes envies d'achat]]",
+      "texte_tiktok": "Inscrit·e à Muse, l'agent IA de WhatsApp, depuis le 22 décembre ? Un réglage activé d'office envoie tes envies d'achat à Facebook et Instagram. Tu peux le couper."
+    },
+    {
+      "titre": "Le code secret de Windows 3.1 fuite, 34 ans après",
+      "categorie": "TECH",
+      "texte": "Le jour de Noël, un internaute a publié sur Internet Archive la copie d'un CD de 1997 contenant le code source de Windows 3.1 : 15 071 fichiers écrits par Microsoft. Des passionnés ont déjà reconstruit un Windows 3.1 qui marche, et on y trouve même des mails de stagiaires sur l'organisation du déjeuner. Le code reste protégé par le droit d'auteur.",
+      "lien": "https://www.numerama.com/cyberguerre/2408941-deniche-sur-un-vieux-cd-lie-a-ibm-un-anonyme-a-publie-le-code-source-de-windows-3-1-34-ans-apres-sa-sortie.html",
+      "image": "https://www.raspberrypi.com/app/uploads/2022/05/Windows3dot1-Program-Manager-800x601.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "15 071",
+        "legende": "fichiers de Windows 3.1"
+      },
+      "cadrage": "carte",
+      "titre_tiktok": "Windows 3.1 [[fuite]] 34 ans après",
+      "texte_tiktok": "Un vieux CD publié à Noël contient tout le code de Windows 3.1, et même des mails de stagiaires sur le déjeuner. Des fans l'ont déjà fait redémarrer."
+    },
+    {
+      "titre": "Le meilleur logo de 2026 vient d'un wagon",
+      "categorie": "UI/UX",
+      "texte": "Le magazine Creative Bloq a élu le logo de The Train Factory, un lieu de restaurants et de culture installé dans une ancienne usine de locomotives à Helsinki. L'agence hasan & partners a repris un symbole peint sur les wagons pour indiquer où les soulever pendant l'entretien. Par chance, il dessine un T, comme Train.",
+      "lien": "https://www.creativebloq.com/news/the-best-logo-of-2026-shows-the-enduring-power-of-minimalist-design",
+      "image": "https://cdn.mos.cms.futurecdn.net/wkkjVtp5DGoon3CYNC3mFW-2000-80.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "T",
+          "Train"
+        ]
+      },
+      "cadrage": "carte",
+      "titre_tiktok": "Le meilleur logo de 2026 [[vient d'un wagon]]",
+      "texte_tiktok": "Ce T vient d'un signe peint sur les vieux wagons pour montrer où les soulever. Il est devenu le logo d'un lieu culturel d'Helsinki, élu meilleur logo de l'année."
+    },
+    {
+      "titre": "Le film d'animation de l'année est fait à la main",
+      "categorie": "UI/UX",
+      "texte": "Pour Creative Bloq, le meilleur film d'animation de 2026 est Wildwood, du studio Laika : du stop-motion avec des marionnettes ultra détaillées, faites à la main. Juste derrière, le nouveau Shaun le mouton d'Aardman garde son look en pâte à modeler, mais utilise le Gaussian splatting, une technique de scan 3D, pour ses forêts dans le brouillard.",
+      "lien": "https://www.creativebloq.com/news/the-best-animated-films-of-2026-from-pixars-hoppers-to-laikas-wildwood",
+      "image": "https://cdn.mos.cms.futurecdn.net/Y4pcDJw4mVDkKCjrSt2baN-2000-80.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Stop",
+          "motion"
+        ]
+      },
+      "cadrage": "carte",
+      "titre_tiktok": "Le film d'animation de l'année [[fait main]]",
+      "texte_tiktok": "Wildwood, du studio Laika, est élu meilleur film d'animation de 2026 par Creative Bloq : du stop-motion avec des marionnettes faites à la main."
+    },
+    {
+      "titre": "En 2027, l'IA chef d'orchestre des films d'animation",
+      "categorie": "UI/UX",
+      "texte": "Matt Sivertson, architecte en chef chez Autodesk (l'éditeur de Maya et 3ds Max), livre 7 tendances pour la 3D et l'animation en 2027. La première : faire travailler plusieurs IA et logiciels ensemble, comme dans Flow Studio, où personnages, décors et caméra générés restent modifiables en 3D. La deuxième : la confiance, avec la protection des œuvres.",
+      "lien": "https://www.creativebloq.com/features/the-big-cg-and-animation-trends-that-will-shape-2027-according-to-autodesk",
+      "image": "https://cdn.mos.cms.futurecdn.net/PqwbXNuZ9ip98DokHvCnnh-1920-80.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "7",
+        "legende": "tendances 3D pour 2027"
+      },
+      "cadrage": "carte"
+    },
+    {
+      "titre": "151 tutos After Effects transformés en skills pour ton IA",
+      "categorie": "COMMU",
+      "texte": "Un développeur a transformé 151 tutoriels du YouTubeur chinois AE胡老师 (avec son accord) en « skills », des fiches que ton assistant IA lit pour piloter After Effects : feu dessiné, texte qui se dissout en sable, bulles sous l'eau… 1 219 images et 79 scripts qui construisent l'effet tout seuls. Fiches en chinois, menus aussi en anglais.",
+      "lien": "https://github.com/MXINGXXX/aftereffects-tutorial-skills",
+      "image": "https://raw.githubusercontent.com/MXINGXXX/aftereffects-tutorial-skills/HEAD/skills/ae-anime-fire/images/01_overview_evolution.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "151",
+        "legende": "tutos After Effects"
+      },
+      "ou": "github.com/MXINGXXX/aftereffects-tutorial-skills",
+      "cadrage": "entier",
+      "titre_tiktok": "[[151 tutos After Effects]] pour ton IA",
+      "texte_tiktok": "Des tutos d'effets After Effects transformés en fiches que Claude ou Codex suivent pour créer l'effet à ta place, avec 79 scripts prêts à lancer."
+    },
+    {
+      "titre": "Des vidéos à la Kurzgesagt, en une phrase",
+      "categorie": "COMMU",
+      "texte": "Explainer Video est un skill gratuit qui imite le style de plus de 100 chaînes YouTube de vulgarisation (Vox, Kurzgesagt, 3Blue1Brown…). Tu décris ton sujet à ton assistant IA (Claude Code, Codex, Cursor), il choisit un style et rend sur ton ordinateur une vidéo 1080p avec voix, sous-titres et son, tout en code. Il a gagné 375 étoiles sur GitHub le 28 décembre.",
+      "lien": "https://github.com/doorlessai/explainer-video",
+      "image": "https://doorlessai.github.io/explainer-video/readme/trailer-hero.webp",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "100+",
+        "legende": "styles de chaînes YouTube"
+      },
+      "ou": "github.com/doorlessai/explainer-video",
+      "cadrage": "carte",
+      "titre_tiktok": "Des vidéos [[à la Kurzgesagt]] en une phrase",
+      "texte_tiktok": "Ce skill gratuit imite plus de 100 chaînes YouTube de vulgarisation et rend une vidéo 1080p avec voix et sous-titres. Il marche avec Claude Code ou Codex."
+    },
+    {
+      "titre": "Ton IA anime tes persos 3D dans Blender",
+      "categorie": "COMMU",
+      "texte": "Conceptual Smooth Rigging est un skill pour assistant IA qui prend en main Blender : créer une scène à partir d'une idée, transformer une vidéo de référence en mouvement modifiable, ou réparer un squelette qui déforme le personnage (une cuisse qui disparaît, un coude qui se pince). Démo : un orc qui fait du parkour pendant 3 min 42. 334 étoiles sur GitHub.",
+      "lien": "https://github.com/gokayfem/conceptual-smooth-rigging",
+      "image": "https://raw.githubusercontent.com/gokayfem/conceptual-smooth-rigging/HEAD/gallery/vault.webp",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Blender",
+          "Rigging"
+        ]
+      },
+      "ou": "npx skills add gokayfem/conceptual-smooth-rigging",
+      "cadrage": "carte",
+      "titre_tiktok": "Ton IA [[anime tes persos 3D]]",
+      "texte_tiktok": "Ce skill fait animer et réparer tes personnages Blender par ton IA, à partir d'une idée ou d'une vidéo. Démo : un orc qui fait du parkour."
+    }
+  ]
+}
