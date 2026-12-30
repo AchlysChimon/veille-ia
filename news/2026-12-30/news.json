@@ -1,0 +1,291 @@
+{
+  "date": "30 décembre 2026",
+  "accroche": "Un jeu de rallye codé pendant une nuit, Gemini piraté à Noël et des pâtissiers à bout face aux gâteaux IA",
+  "image_couverture": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/opus-56-built-this-game-in-7-hours-then-i-pushed-it-for-3-days-3-41-screenshot.jpg?resize=1600,900&key=eccc81bb",
+  "items": [
+    {
+      "titre": "Un jeu de rallye complet codé en une nuit",
+      "categorie": "IA",
+      "texte": "Avant d'aller se coucher, un youtubeur a demandé à Claude Opus 5.6 « un vrai jeu de rallye réaliste ». En 6 h 35, dix agents IA ont produit Scandinavian Flick : trois voitures, un copilote qui annonce les virages et six spéciales face à 14 rivaux, dans le navigateur. Il a ensuite fallu plus de 14 heures de retouches ; coût estimé : environ 14 euros.",
+      "lien": "https://www.frandroid.com/produits-android/console/3379383_il-code-un-jeu-de-rallye-complet-en-une-nuit-avec-claude-opus-5-6-pour-seulement-14-euros",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/opus-56-built-this-game-in-7-hours-then-i-pushed-it-for-3-days-3-41-screenshot.jpg?resize=1600,900&key=eccc81bb",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "6 h 35",
+        "legende": "pour coder un jeu de rallye"
+      },
+      "cadrage": "carte",
+      "titre_tiktok": "Un jeu de rallye [[codé en une nuit]]",
+      "texte_tiktok": "Claude Opus 5.6 a créé un jeu de rallye jouable dans le navigateur pendant que son auteur dormait. Il a quand même fallu 14 heures de retouches ensuite."
+    },
+    {
+      "titre": "Un pirate a volé du code de Gemini à Noël",
+      "categorie": "IA",
+      "texte": "Google confirme qu'un attaquant s'est introduit les 24 et 25 décembre dans un de ses environnements de test, grâce à une faille liée aux identifiants d'un employé. Il a copié du code de deux versions de Gemini 4, Hydrogen et Carbon. Google dit qu'aucune donnée d'utilisateur n'a été touchée, mais ne précise pas si les « poids », le cœur du modèle, ont été pris.",
+      "lien": "https://www.frandroid.com/culture-tech/intelligence-artificielle/google-gemini/3380135_google-pirate-a-noel-un-attaquant-a-vole-des-copies-du-code-de-gemini-4",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/google-piratage-gemini.jpg?resize=1600,900&key=32431d54",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "24-25 déc.",
+        "legende": "les dates de l'intrusion chez Google"
+      },
+      "titre_tiktok": "Gemini [[piraté]] à Noël",
+      "texte_tiktok": "Un pirate a copié du code de deux modèles Gemini 4 les 24 et 25 décembre. Google assure qu'aucune donnée d'utilisateur n'a fuité, et l'enquête continue."
+    },
+    {
+      "titre": "Crée une appli iPhone depuis ton iPhone",
+      "categorie": "IA",
+      "texte": "Dans l'appli ChatGPT, Codex, l'assistant de code d'OpenAI, affiche maintenant un aperçu jouable de l'appli iPhone qu'il fabrique : tu décris un changement, tu testes le bouton aussitôt, tu demandes une retouche. C'est réservé aux abonnés Plus, Pro et Business qui ont Codex Cloud, et il faut toujours un Mac avec Xcode pour installer l'appli pour de vrai.",
+      "lien": "https://www.frandroid.com/os/ios/3379355_chatgpt-permet-de-creer-une-app-iphone-depuis-son-iphone-sans-xcode-mais-le-mac-reste-indispensable",
+      "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/12/vlcsnap-2026-12-29-08h09m33s106.png?resize=1600,900&key=ef67e5ab",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Codex",
+          "iPhone",
+          "Aperçu"
+        ]
+      },
+      "ou": "Appli ChatGPT → Codex → environnement cloud",
+      "cadrage": "carte",
+      "titre_tiktok": "Code une appli [[depuis ton iPhone]]",
+      "texte_tiktok": "Dans ChatGPT, Codex montre un aperçu jouable de l'appli qu'il code pour toi. Réservé aux abonnés payants, et un Mac reste nécessaire pour l'installer."
+    },
+    {
+      "titre": "Ce robot court 5 minutes sur un lac de sel",
+      "categorie": "IA",
+      "texte": "L'entreprise 1X a publié une vidéo de 5 minutes où son robot humanoïde NEO court sans s'arrêter sur le lac salé de Bonneville, dans l'Utah, les deux pieds quittant le sol à chaque foulée. NEO est pourtant pensé comme un robot domestique, pour ranger ou plier le linge. 1X ne dit pas s'il était piloté à distance, et la vidéo aurait été tournée en septembre.",
+      "lien": "https://www.lebigdata.fr/video-ce-robot-humanoide-court-pendant-5-minutes-sur-un-lac-de-sel-sans-perdre-lequilibre",
+      "image": "https://www.lebigdata.fr/wp-content/uploads/2026/12/robot-humanoide-lac-de-sel-scaled.jpeg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "5 min 04",
+        "legende": "de course sans coupure"
+      },
+      "titre_tiktok": "Ce robot [[court 5 minutes]] sans tomber",
+      "texte_tiktok": "Le robot domestique NEO, de l'entreprise 1X, court sur un lac de sel de l'Utah, sans coupure apparente. On ne sait pas s'il était piloté à distance."
+    },
+    {
+      "titre": "Les pâtissiers craquent face aux gâteaux IA",
+      "categorie": "IA",
+      "texte": "Des pâtissiers du monde entier racontent au Guardian que leurs clients arrivent avec des gâteaux générés par IA, souvent impossibles à réaliser. Une pâtissière de Melbourne estime que 90 % des inspirations reçues sont faites par IA. Dans l'Ohio, un pâtissier a refusé un gâteau boîte à musique avec lumières et ballerine qui danse… pour un budget de 75 dollars.",
+      "lien": "https://www.digitaltrends.com/computing/ai-generated-cake-designs-frustrate-bakers/",
+      "image": "https://i0.wp.com/cdn.dtmg.xyz/uploads/2026/12/AI-generated-cake-design.jpg?resize=1200%2C630&ssl=1",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "90 %",
+        "legende": "des inspirations faites par IA"
+      },
+      "cadrage": "carte",
+      "meme": "sticker:this is fine",
+      "titre_tiktok": "Les gâteaux IA [[rendent fous]] les pâtissiers",
+      "texte_tiktok": "Les clients envoient des gâteaux générés par IA, impossibles à cuire. Un pâtissier a reçu une demande de gâteau boîte à musique avec ballerine… pour 75 dollars."
+    },
+    {
+      "titre": "Le chef de l'IA de Meta s'excuse après des propos choc",
+      "categorie": "IA",
+      "texte": "Lors d'un événement privé enregistré par le New York Times, Alexandr Wang, directeur de l'IA chez Meta (maison mère de Facebook et Instagram), a traité les humains de « stupides » et prédit que l'IA créerait de meilleures entreprises qu'eux. Loin du discours rassurant de Mark Zuckerberg. Il s'est excusé sur X, tout en jugeant ses phrases sorties de leur contexte.",
+      "lien": "https://techcrunch.com/2026/12/29/meta-has-been-selling-a-sunny-story-about-ai-but-in-private-its-chief-ai-officer-painted-a-different-picture/",
+      "image": false,
+      "visuel": {
+        "type": "citation",
+        "source": "Alexandr Wang · X",
+        "date": "29 déc. 2026",
+        "lignes": [
+          "“It was totally [[dumb and wrong]] and that’s on me.”"
+        ]
+      }
+    },
+    {
+      "titre": "Gemini va bientôt marcher sans Internet",
+      "categorie": "IA",
+      "texte": "Le site Android Authority a repéré dans l'appli Google une option « Discuter hors ligne » : elle télécharge Gemma 4, un modèle d'IA gratuit de Google qui tourne directement sur le téléphone. Tu pourrais commencer une conversation en ligne, la continuer sans réseau puis la reprendre au même endroit. C'est en test, sans date, et tous les téléphones ne seront pas assez puissants.",
+      "lien": "https://www.frandroid.com/marques/google/3379861_gemini-sans-internet-lia-de-google-va-bientot-tourner-en-local-sans-perdre-le-fil-de-vos-chats",
+      "image": "https://images.frandroid.com/wp-content/uploads/2026/12/gemini-ia-sans-connexion-internet-1200x675.jpg",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Gemini",
+          "Hors ligne",
+          "Gemma 4"
+        ]
+      },
+      "cadrage": "entier",
+      "titre_tiktok": "Gemini bientôt [[sans Internet]]",
+      "texte_tiktok": "Une option « Discuter hors ligne » a été repérée dans l'appli Google : Gemini continuerait ta conversation sans réseau. Encore en test, sans date."
+    },
+    {
+      "titre": "ChatGPT fabrique les bruitages de tes vidéos",
+      "categorie": "IA",
+      "texte": "OpenAI a amélioré la création de sons dans ChatGPT et Codex : effets sonores, ambiances, musique instrumentale et voix, en stéréo. Tu peux corriger dans le temps, par exemple « baisse la pluie et décale le tonnerre de deux secondes ». Pas de chansons avec paroles ni d'imitation d'artiste, et il faut un abonnement payant, sur le web ou l'appli pour ordinateur.",
+      "lien": "https://www.frandroid.com/marques/openai/3378681_chatgpt-et-codex-peuvent-generer-des-sons-des-musiques-ou-des-dialogues-sous-conditions",
+      "image": "https://x.com/OpenAIDevs/status/2135893530501685493",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Bruitages",
+          "Ambiances",
+          "Voix"
+        ]
+      },
+      "ou": "ChatGPT (web ou ordinateur) → mode Work",
+      "titre_tiktok": "ChatGPT crée [[tes bruitages]]",
+      "texte_tiktok": "Effets sonores, ambiances, musique instrumentale et voix : ChatGPT les génère en stéréo. Pas de chansons ni d'imitation d'artiste, et c'est réservé aux abonnés."
+    },
+    {
+      "titre": "Tes écouteurs Samsung deviennent des aides auditives",
+      "categorie": "TECH",
+      "texte": "Aux États-Unis, une mise à jour approuvée par la FDA, l'autorité de santé américaine, transforme les Galaxy Buds 3 Pro et 4 Pro en aides auditives pour une perte d'audition légère à modérée, dès 18 ans. Elle ajoute un test d'audition de 5 minutes et une protection qui réduit les bruits au-delà de 80 dB, pratique en concert. Pas encore d'annonce pour la France.",
+      "lien": "https://9to5google.com/2026/12/29/samsungs-latest-galaxy-buds-pro-update-introduces-hearing-aid-support/",
+      "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/02/galaxy-buds-4-pro-1.jpg?quality=82&strip=all&resize=1200,628",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "5 min",
+        "legende": "pour tester ton audition"
+      },
+      "cadrage": "carte",
+      "titre_tiktok": "Tes écouteurs deviennent [[des aides auditives]]",
+      "texte_tiktok": "Une mise à jour transforme les Galaxy Buds 3 Pro et 4 Pro en aides auditives, avec un test d'audition en 5 minutes. Pour l'instant, seulement aux États-Unis."
+    },
+    {
+      "titre": "Une police dessinée par 51 000 personnes",
+      "categorie": "UI/UX",
+      "texte": "Le Français Clément Rog a invité les gens sur X à dessiner chaque lettre au doigt sur leur téléphone : 51 000 personnes ont envoyé plus de 1,8 million de dessins. Un algorithme en fait la moyenne, sans lissage, pour garder le tremblé, et sans IA générative. Community Sans, gratuite pour tous les usages, doit sortir le 1er janvier ; on peut voter pour les lettres retenues.",
+      "lien": "https://www.creativebloq.com/news/50-000-people-helped-make-a-free-font-that-takes-the-average-of-their-handwriting",
+      "image": "https://cdn.mos.cms.futurecdn.net/adkCJRqnaiHXePPm2wEfuf-2000-80.jpg",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "51 000",
+        "legende": "écritures mélangées"
+      },
+      "ou": "communitysans.com",
+      "cadrage": "carte",
+      "titre_tiktok": "Une police écrite par [[51 000 personnes]]",
+      "texte_tiktok": "Un Français a fait la moyenne de 1,8 million de lettres dessinées au doigt. Résultat : Community Sans, une police gratuite qui sort le 1er janvier."
+    },
+    {
+      "titre": "Un logo d'où poussent de vraies plantes",
+      "categorie": "UI/UX",
+      "texte": "Pour ses 200 ans, la Société d'horticulture de Pennsylvanie (PHS) change d'identité, et un journaliste de Creative Bloq en fait la meilleure refonte de 2026. Les trois lettres deviennent des racines d'où poussent trois plantes locales, dessinées dans des rectangles qui rappellent le plan en damier de Philadelphie. Animées, elles poussent image par image, comme un timelapse.",
+      "lien": "https://www.creativebloq.com/news/the-best-rebrand-of-2026-was-a-beautiful-reminder-to-touch-grass",
+      "image": "https://cdn.mos.cms.futurecdn.net/wRCJ8CdtsRU9SpzswuhQ3a-2560-80.webp",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Logo",
+          "Racines",
+          "Timelapse"
+        ]
+      },
+      "cadrage": "carte",
+      "titre_tiktok": "Le logo qui [[pousse comme une plante]]",
+      "texte_tiktok": "Pour ses 200 ans, la Société d'horticulture de Pennsylvanie a un logo d'où poussent des plantes, animé image par image. Creative Bloq en fait la refonte de l'année."
+    },
+    {
+      "titre": "Des sites qui se jouent comme un film quand tu scrolles",
+      "categorie": "UI/UX",
+      "texte": "Cinematic Scroll est un skill gratuit (un mode d'emploi qu'on installe dans son IA) pour Claude Code, Codex ou Cursor : il fait construire des sites où le défilement sert de bouton lecture. Un burger se sépare en couches, une caméra plonge dans un expresso, et tout repart à l'envers quand tu remontes. Dix designs et leurs prompts sont fournis ; 522 étoiles sur GitHub.",
+      "lien": "https://github.com/Motionsites-AI/cinematic-scroll",
+      "image": "https://raw.githubusercontent.com/Motionsites-AI/cinematic-scroll/HEAD/docs/burger-stack.webp",
+      "visuel": {
+        "type": "mots",
+        "mots": [
+          "Scroll",
+          "Animation",
+          "Skill"
+        ]
+      },
+      "ou": "github.com/Motionsites-AI/cinematic-scroll",
+      "cadrage": "carte",
+      "titre_tiktok": "Des sites qui [[s'animent au scroll]]",
+      "texte_tiktok": "Ce skill gratuit fait coder à ton IA des sites où le scroll lance l'animation : un burger qui se sépare en couches, une caméra qui plonge dans un café."
+    },
+    {
+      "titre": "Des objets 3D en pixel art qui tournent",
+      "categorie": "COMMU",
+      "texte": "Dotta Experiments est un skill pour Claude Code : décris un objet, Claude le construit en vraie 3D puis le dessine en pixel art bien net, et vérifie le résultat sous tous les angles. Il est livré avec un katana sous les pétales, un pistolet qui se démonte en 80 pièces et un F-35 en combat. Ça tourne dans Chrome ou Edge ; 438 étoiles sur GitHub cette semaine.",
+      "lien": "https://github.com/aimrdy/dotta-experiments",
+      "image": "https://raw.githubusercontent.com/aimrdy/dotta-experiments/media/katana.webp",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "80",
+        "legende": "pièces pour un pistolet en pixel art"
+      },
+      "ou": "github.com/aimrdy/dotta-experiments",
+      "cadrage": "carte",
+      "titre_tiktok": "Du pixel art [[en vraie 3D]]",
+      "texte_tiktok": "Décris un objet, Claude le modélise en 3D et le rend en pixel art net qu'on fait tourner à la souris. Gratuit, pour Claude Code."
+    },
+    {
+      "titre": "Cette maison de campagne n'a jamais été filmée",
+      "categorie": "COMMU",
+      "texte": "Un créateur chinois a publié un plan-séquence de 46 secondes dans une vieille maison du Zhejiang : on se lève de table, on sort dans la cour, on lève les yeux vers un arbre à kakis. On dirait une vidéo de téléphone, mais tout est rendu dans Blender, avec une scène, une caméra et des sons écrits en code par Claude Opus 5.6, sans générateur d'images. Projet gratuit ; 458 étoiles.",
+      "lien": "https://github.com/garycaogan/gary-hometown-3d",
+      "image": "https://raw.githubusercontent.com/garycaogan/gary-hometown-3d/HEAD/docs/images/preview.webp",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "46 s",
+        "legende": "de plan-séquence 100 % code"
+      },
+      "ou": "github.com/garycaogan/gary-hometown-3d",
+      "titre_tiktok": "Ce n'est pas une vidéo, [[c'est du code]]",
+      "texte_tiktok": "Cette maison de campagne chinoise est une scène Blender entièrement écrite par Claude, sans générateur d'images. Tout le projet est gratuit sur GitHub."
+    },
+    {
+      "titre": "Une phrase devient une animation 3D en boucle",
+      "categorie": "COMMU",
+      "texte": "3D Animator Lite est un skill gratuit pour Claude Code : tu tapes une phrase comme « un petit bateau en papier devant une vague dorée géante », et l'IA écrit l'animation en code 3D, la regarde et la corrige. Résultat : une boucle de 6 à 10 secondes en 1920 × 1080, sans modèle vidéo ni crédits. Une version Pro est payante ; 191 étoiles sur GitHub.",
+      "lien": "https://github.com/codesiddhant/3d-animator-lite",
+      "image": "https://raw.githubusercontent.com/codesiddhant/3d-animator-lite/HEAD/media/paper-boat.webp",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "0",
+        "legende": "crédit de vidéo IA"
+      },
+      "ou": "github.com/codesiddhant/3d-animator-lite",
+      "cadrage": "carte",
+      "titre_tiktok": "Une phrase, [[une animation 3D]]",
+      "texte_tiktok": "Tape une phrase, Claude code une boucle 3D de 10 secondes : lanternes, tempête, bateau en papier. Gratuit, sans modèle vidéo ni crédits."
+    },
+    {
+      "titre": "Claude réalise des dessins animés de 15 secondes",
+      "categorie": "COMMU",
+      "texte": "Claude 2D Animation est un skill qui transforme une idée en petit dessin animé de 15 secondes, avec voix, synchronisation des lèvres et sons. Claude écrit le storyboard et crée le personnage, ton outil d'images fait les dessins, puis Claude les anime en code. Compte 30 à 45 images pour une première version ; 154 étoiles sur GitHub.",
+      "lien": "https://github.com/sanskarprajapati/claude-2D-animation",
+      "image": "https://raw.githubusercontent.com/sanskarprajapati/claude-2D-animation/HEAD/images/1-one-trip.gif",
+      "visuel": {
+        "type": "chiffre",
+        "valeur": "15 s",
+        "legende": "de dessin animé à partir d'une idée"
+      },
+      "ou": "github.com/sanskarprajapati/claude-2D-animation",
+      "cadrage": "entier",
+      "titre_tiktok": "Claude fait [[des dessins animés]]",
+      "texte_tiktok": "Donne une idée : Claude écrit le storyboard, anime les dessins de ton outil d'images et ajoute voix et sons. 15 secondes de cartoon, gratuit.",
+      "image_tiktok": "https://raw.githubusercontent.com/sanskarprajapati/claude-2D-animation/HEAD/skills/2d-animation/examples/one-shot/art/1_talk.png"
+    }
+  ],
+  "tiktok": [
+    5,
+    2,
+    3,
+    12,
+    15,
+    9,
+    1
+  ],
+  "couverture_tiktok": "Et si ton IA [[codait un jeu]] pendant que tu dors ?",
+  "teaser": 1,
+  "tiktok_aprem": [
+    4,
+    8,
+    7,
+    10,
+    11,
+    13,
+    16,
+    14
+  ],
+  "couverture_tiktok_aprem": "Cette maison de campagne [[n'existe pas]] ?",
+  "teaser_aprem": 14
+}
