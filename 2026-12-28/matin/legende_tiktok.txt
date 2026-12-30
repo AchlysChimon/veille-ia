@@ -1,0 +1,14 @@
+Et si une simple photo devenait un décor de jeu ? 👇
+
+1. Son PC refuse de s'éteindre — https://www.clubic.com/actualite-645829-orlum-application-rgb-windows-11-codee-par-ia-led-allumees.html
+   👉 Où le trouver : GitHub · Orlum (Windows 11)
+2. L'IA n'est pas drôle du tout — https://the-decoder.com/ai-models-think-gpt-6-2-astra-is-hilarious-humans-dont/
+3. Le fond de Windows XP accusé d'IA — https://www.clubic.com/actualite-645841-microsoft-dement-avoir-cree-les-nouveaux-fonds-d-ecran-windows-xp-bliss-avec-l-ia.html
+   👉 Où le trouver : Site WallpaperHub
+4. Claude embellit ton jeu vidéo — https://github.com/Serion89/gamedev
+   👉 Où le trouver : github.com/Serion89/gamedev
+5. Une camionnette s'envole sur Londres — https://www.creativebloq.com/news/how-sainsburys-sleighed-christmas-advertising-with-its-stunning-flying-van-stunt
+6. Une photo devient un monde 3D — https://the-decoder.com/tencents-hy-world-3-turns-text-or-images-into-editable-3d-worlds/
+7. Mistral s'est fait pirater — https://www.frandroid.com/culture-tech/intelligence-artificielle/3378151_mistral-ai-confirme-une-intrusion-et-reconnait-ignorer-ce-qui-a-ete-copie
+
+#ia #intelligenceartificielle #veilleia #chatgpt #claude #design #techtok

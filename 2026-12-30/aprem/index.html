@@ -1,0 +1,50 @@
+<!doctype html><html lang="fr"><head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1"><title>FLASH IA · 2026-12-30 aprem</title>
+<style>
+body{margin:0;background:#0b0b0b;color:#fff;font:16px/1.4 system-ui,sans-serif;padding:16px;max-width:640px;margin:auto}
+h1{font-size:22px;margin:4px 0 2px}.sub{color:#aaa;margin:0 0 14px}
+nav a{color:#FFE600;margin-right:12px}
+button{display:block;width:100%;margin:10px 0;padding:16px;border:0;border-radius:12px;font:700 18px system-ui;background:#FFE600;color:#000}
+button.sec{background:#222;color:#fff}
+.ok{color:#7CFC9A;min-height:1.4em;margin:4px 0}
+.grid{display:grid;grid-template-columns:repeat(3,1fr);gap:6px;margin-top:14px}.grid img{width:100%;border-radius:8px}
+pre{white-space:pre-wrap;background:#161616;padding:12px;border-radius:10px;font-size:13px;color:#ddd}
+</style></head><body>
+<nav><a href="../../2026-12-30/aprem/">30/12 17 h</a> <a href="../../2026-12-30/matin/">30/12 matin</a> <a href="../../2026-12-29/aprem/">29/12 17 h</a> <a href="../../2026-12-29/matin/">29/12 matin</a> <a href="../../2026-12-28/aprem/">28/12 17 h</a> <a href="../../2026-12-28/matin/">28/12 matin</a></nav>
+<h1>FLASH IA de l'après-midi</h1><p class="sub">2026-12-30 · 10 slides</p>
+<button onclick="copier()">1. Copier la légende</button>
+<button onclick="partager('photos')">2. Envoyer les 10 photos vers TikTok</button>
+<button class="sec" onclick="partager('video')">ou envoyer la vidéo</button>
+<button class="sec" onclick="telecharger()">Tout télécharger</button>
+<p class="ok" id="ok"></p>
+<pre id="leg">Cette maison de campagne n&#x27;existe pas ? 👇
+
+1. Ce robot court 5 minutes sans tomber — https://www.lebigdata.fr/video-ce-robot-humanoide-court-pendant-5-minutes-sur-un-lac-de-sel-sans-perdre-lequilibre
+2. ChatGPT crée tes bruitages — https://www.frandroid.com/marques/openai/3378681_chatgpt-et-codex-peuvent-generer-des-sons-des-musiques-ou-des-dialogues-sous-conditions
+   👉 Où le trouver : ChatGPT (web ou ordinateur) → mode Work
+3. Gemini bientôt sans Internet — https://www.frandroid.com/marques/google/3379861_gemini-sans-internet-lia-de-google-va-bientot-tourner-en-local-sans-perdre-le-fil-de-vos-chats
+4. Une police écrite par 51 000 personnes — https://www.creativebloq.com/news/50-000-people-helped-make-a-free-font-that-takes-the-average-of-their-handwriting
+   👉 Où le trouver : communitysans.com
+5. Le logo qui pousse comme une plante — https://www.creativebloq.com/news/the-best-rebrand-of-2026-was-a-beautiful-reminder-to-touch-grass
+6. Du pixel art en vraie 3D — https://github.com/aimrdy/dotta-experiments
+   👉 Où le trouver : github.com/aimrdy/dotta-experiments
+7. Ce n&#x27;est pas une vidéo, c&#x27;est du code — https://github.com/garycaogan/gary-hometown-3d
+   👉 Où le trouver : github.com/garycaogan/gary-hometown-3d
+8. Claude fait des dessins animés — https://github.com/sanskarprajapati/claude-2D-animation
+   👉 Où le trouver : github.com/sanskarprajapati/claude-2D-animation
+
+#ia #intelligenceartificielle #veilleia #chatgpt #claude #design #techtok</pre>
+<div class="grid"><img src="00.png" loading="lazy"><img src="01.png" loading="lazy"><img src="02.png" loading="lazy"><img src="03.png" loading="lazy"><img src="04.png" loading="lazy"><img src="05.png" loading="lazy"><img src="06.png" loading="lazy"><img src="07.png" loading="lazy"><img src="08.png" loading="lazy"><img src="09.png" loading="lazy"></div>
+<script>
+const PNG=["00.png", "01.png", "02.png", "03.png", "04.png", "05.png", "06.png", "07.png", "08.png", "09.png"], VIDEO="flash_ia.mp4";
+const ok=t=>document.getElementById('ok').textContent=t;
+async function copier(){const t=document.getElementById('leg').textContent;
+  try{await navigator.clipboard.writeText(t);ok('Légende copiée ✅ Colle-la dans TikTok.')}
+  catch(e){const r=document.createRange();r.selectNode(document.getElementById('leg'));getSelection().removeAllRanges();getSelection().addRange(r);ok('Sélectionnée : appuie sur Copier.')}}
+async function fichiers(noms,type){return Promise.all(noms.map(async n=>new File([await (await fetch(n)).blob()],n,{type})))}
+async function partager(q){try{ok('Préparation…');
+  const f=q==='video'?await fichiers([VIDEO],'video/mp4'):await fichiers(PNG,'image/png');
+  if(!navigator.canShare||!navigator.canShare({files:f})){ok('Partage impossible ici : ouvre la page sur ton téléphone, ou utilise « Tout télécharger ».');return}
+  await navigator.share({files:f});ok('Choisis TikTok dans le menu, puis colle la légende.')}catch(e){ok(e.name==='AbortError'?'':'Oups : '+e.message)}}
+async function telecharger(){for(const n of [...PNG,VIDEO]){const a=document.createElement('a');a.href=n;a.download=n.split('/').pop();document.body.appendChild(a);a.click();a.remove();await new Promise(r=>setTimeout(r,400))}}
+</script></body></html>

@@ -1,0 +1,15 @@
+Les robots savent déjà se fabriquer eux-mêmes ? 👇
+
+1. macOS sur un PC, grâce à Claude — https://www.frandroid.com/marques/apple/3378547_il-installe-macos-27-sur-un-pc-portable-nvidia-avec-lia-et-ca-marche-presque-comme-sur-un-mac
+2. Muse partage tes envies d'achat — https://www.frandroid.com/marques/meta/3378183_whatsapp-vous-empeche-de-supprimer-le-bouton-muse-mais-voici-comment-debrancher-lagent-ia
+   👉 Où le trouver : Appli Muse → Paramètres → Connecteurs → Intérêts
+3. Le film d'animation de l'année fait main — https://www.creativebloq.com/news/the-best-animated-films-of-2026-from-pixars-hoppers-to-laikas-wildwood
+4. Des vidéos à la Kurzgesagt en une phrase — https://github.com/doorlessai/explainer-video
+   👉 Où le trouver : github.com/doorlessai/explainer-video
+5. Ton IA anime tes persos 3D — https://github.com/gokayfem/conceptual-smooth-rigging
+   👉 Où le trouver : npx skills add gokayfem/conceptual-smooth-rigging
+6. Des robots fabriquent des robots — https://www.humanoidsdaily.com/news/x-humanoid-tianyi-robots-assemble-tiangong-3-0-tianyi-3-0-launch
+7. Monte tes vidéos dans Claude — https://higgsfield.ai/creator-hub/changelog/2026-12
+   👉 Où le trouver : higgsfield.ai/mcp → connecter à Claude ou ChatGPT
+
+#ia #intelligenceartificielle #veilleia #chatgpt #claude #design #techtok
