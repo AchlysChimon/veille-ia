@@ -53,7 +53,12 @@ jobs:
         run: |
           dir=$(git diff --name-only HEAD~1 HEAD -- 'news/*/news.json' 2>/dev/null | tail -1 | xargs -r dirname); dir=${dir:+$dir/}; [ -n "$dir" ] || dir=$(ls -d news/*/ | sort | tail -1)
           python render.py "${dir}news.json" "$dir"
-          python render_tiktok.py "${dir}news.json" "${dir}tiktok"
+          # TikTok seulement si la veille en prévoit un (champ "tiktok" dans news.json)
+          if python3 -c "import json,sys;sys.exit(0 if json.load(open(sys.argv[1])).get('tiktok') else 1)" "${dir}news.json"; then
+            python render_tiktok.py "${dir}news.json" "${dir}tiktok"
+          else
+            echo "Pas de TikTok prévu"
+          fi
       - uses: actions/upload-artifact@v4
         with:
           name: carrousel
