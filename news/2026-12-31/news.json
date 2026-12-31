@@ -1,0 +1,223 @@
+{
+ "date": "31 décembre 2026",
+ "accroche": "Un robot qui danse le flamenco et Musk accusé de copier Claude",
+ "image_couverture": "https://www.lebigdata.fr/wp-content/uploads/2026/12/NORA-scaled.png",
+ "items": [
+  {
+   "titre": "Ce robot danse le flamenco et ressemble à une vraie femme",
+   "categorie": "IA",
+   "texte": "Le fabricant chinois AGIBOT a présenté NORA, un robot humanoïde d'1,74 m qui porte de vrais vêtements et affiche plus de 30 micro-expressions. Il enchaîne une trentaine de styles de danse, du ballet au flamenco, et sait aussi défiler, chanter ou jouer du piano. C'est encore un prototype : une version commerciale est prévue en 2027, sans prix annoncé.",
+   "lien": "https://www.lebigdata.fr/cette-femme-est-en-realite-un-robot-humanoide-dagibot-et-elle-sait-danser",
+   "image": "https://www.lebigdata.fr/wp-content/uploads/2026/12/NORA-scaled.png",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "30",
+    "legende": "styles de danse"
+   }
+  },
+  {
+   "titre": "Une IA retouche ta photo 100 fois sans l'abîmer",
+   "categorie": "IA",
+   "texte": "Alibaba a sorti Qwen-Image-3.5, une IA qui crée et retouche des images. Tu peux enchaîner plus de 100 modifications sans que le reste de l'image bouge, mélanger jusqu'à 10 images de référence et obtenir directement des PNG détourés, sur fond transparent. Pour l'instant, elle est proposée en ligne aux développeurs, pour 1 à 2 centimes l'image environ.",
+   "lien": "https://www.lebigdata.fr/alibaba-lance-qwen-image-3-5-cette-ia-promet-100-retouches-sans-denaturer-limage",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/qwen_image_deom-scaled-1.png",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "100",
+    "legende": "retouches d'affilée"
+   },
+   "ou": "Alibaba Cloud → Model Studio → Qwen-Image-3.5"
+  },
+  {
+   "titre": "Musk aurait entraîné son IA avec les réponses de Claude",
+   "categorie": "IA",
+   "texte": "Selon le New York Times, des équipes de SpaceX, l'entreprise d'Elon Musk qui développe aussi le chatbot Grok, ont comparé Grok à Claude, l'IA d'Anthropic, pendant plus d'un an, et se sont parfois servies des réponses de Claude pour entraîner Grok. C'est interdit par les règles d'Anthropic. Après ses plaintes, SpaceX a coupé l'accès et arrêté ces projets.",
+   "lien": "https://the-decoder.com/elon-musks-spacexsi-reportedly-trained-grok-on-claudes-answers/",
+   "image": false,
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "+ d'1 an",
+    "legende": "à comparer Grok et Claude"
+   }
+  },
+  {
+   "titre": "Un logiciel de montage à qui tu dis quoi couper",
+   "categorie": "IA",
+   "texte": "Videoo est un logiciel de montage pour Mac et Windows avec un agent IA. Tu écris « fais un film de 30 secondes avec cette interview de 40 minutes » ou « trouve son premier sourire », et il choisit les plans, règle le son et cale les sous-titres, tout en restant modifiable sur la timeline. Ouverture par étapes dès le 31 décembre ; l'IA consomme des crédits.",
+   "lien": "https://finance.yahoo.com/technology/ai/articles/videoo-agentic-ai-video-editor-031000016.html",
+   "image": false,
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Plans",
+     "Son",
+     "Sous-titres"
+    ]
+   },
+   "ou": "videoo.ai"
+  },
+  {
+   "titre": "Les premiers robots NEO arrivent dans des maisons",
+   "categorie": "IA",
+   "texte": "1X, la start-up américaine qui fabrique le robot humanoïde NEO, a lancé ses premières livraisons le 29 décembre autour de San Francisco. Seuls des proches de l'équipe ayant précommandé sont servis ; les développeurs suivront en 2027. Le robot coûte 20 000 dollars et doit ranger ou manipuler des objets, mais 1X reconnaît que sa fiabilité varie encore selon les tâches.",
+   "lien": "https://www.lebigdata.fr/1x-officialise-les-premieres-livraisons-de-son-robot-humanoide-neo-mais-il-y-a-un-hic",
+   "image": "https://www.lebigdata.fr/wp-content/uploads/2026/12/robot-NEO-dans-des-foyers.png",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "20 000 $",
+    "legende": "le robot NEO"
+   }
+  },
+  {
+   "titre": "En Corée, on peut raccrocher au nez des IA",
+   "categorie": "IA",
+   "texte": "En Corée du Sud, les assistants IA qui téléphonent à ta place saturent les services publics : l'appli Pickle compte à elle seule 1,17 million d'utilisateurs par semaine, 50 fois plus que fin octobre. Le gouvernement autorise donc ses agents à raccrocher si une IA rappelle en boucle, insulte ou ne dit pas qu'elle est une IA. Une urgence vitale reste toujours prise en charge.",
+   "lien": "https://the-decoder.com/when-ai-agents-call-south-korea-says-its-ok-to-hang-up/",
+   "image": false,
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "x50",
+    "legende": "d'utilisateurs pour l'appli Pickle"
+   }
+  },
+  {
+   "titre": "Telegram offre une dictée vocale qui marche sans Internet",
+   "categorie": "IA",
+   "texte": "Telegram a rendu gratuit et libre TinyASR, son IA qui transcrit la voix directement sur l'appareil, sans connexion et sans envoyer l'audio sur un serveur. Chaque pack de langue pèse 30 à 38 Mo, et 75 langues sont couvertes, dont le français. C'est surtout pour les développeurs d'applis ; en français, la dictée d'Apple reste un peu plus précise sur certains tests.",
+   "lien": "https://www.lebigdata.fr/telegram-libere-tinyasr-son-ia-vocale-fonctionne-hors-ligne-et-transcrit-75-langues",
+   "image": "https://www.lebigdata.fr/wp-content/uploads/2026/12/TinyASR-Telegram.png",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "75",
+    "legende": "langues, sans Internet"
+   },
+   "ou": "huggingface.co/TelegramMessenger/TinyASR"
+  },
+  {
+   "titre": "Tes Souvenirs Snapchat ne seront pas effacés",
+   "categorie": "TECH",
+   "texte": "À partir de janvier 2027, Snapchat archivera une partie des Souvenirs des comptes qui dépassent 5 Go, sans les supprimer. Tu gardes l'accès gratuit à tes 5 Go de Souvenirs les plus anciens et à tout ce que tu as enregistré depuis moins d'un an. Pour ouvrir, modifier ou partager le reste dans l'appli, il faudra souscrire un forfait de stockage.",
+   "lien": "https://www.numerama.com/tech/2410057-snapchat-ne-supprimera-pas-les-souvenirs-au-dela-de-5-go-voila-ce-quil-va-arriver-a-vos-photos.html",
+   "image": false,
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "5 Go",
+    "legende": "de Souvenirs gratuits"
+   }
+  },
+  {
+   "titre": "Un emoji fait pleuvoir des confettis 2027 sur WhatsApp",
+   "categorie": "TECH",
+   "texte": "Réagis à un message avec l'emoji cotillon et une boule à facettes « 2027 » apparaît en haut de l'écran, pendant que des confettis traversent toute la conversation. Les autres participants voient aussi l'animation. Elle arrive peu à peu sur Android et iPhone, sans passer par la bêta, et devrait disparaître après les fêtes.",
+   "lien": "https://www.lebigdata.fr/essayez-cet-emoji-sur-whatsapp-une-animation-speciale-2027-vous-attend",
+   "image": "https://www.lebigdata.fr/wp-content/uploads/2026/12/WhatsApp-2027-1024x576.png",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "2027",
+    "legende": "confettis dans tes discussions"
+   },
+   "ou": "WhatsApp → réagir à un message avec l'emoji cotillon"
+  },
+  {
+   "titre": "Moquée pour son nouveau logo, une banque répond avec une pub",
+   "categorie": "UI/UX",
+   "texte": "La banque brésilienne Caixa a changé de logo et s'est fait chambrer sur les réseaux. Au lieu de se taire, elle a lancé une pub où des gens reçoivent les mêmes remarques : une ado à la nouvelle coiffure, une artiste à qui l'on dit que « l'IA ferait mieux »… avant de montrer qu'ils ont eu raison d'avancer. Le spot passe au Brésil jusqu'à début janvier.",
+   "lien": "https://www.creativebloq.com/news/this-brand-made-an-ingenious-comeback-after-people-roasted-its-new-logo-design",
+   "image": "https://cdn.mos.cms.futurecdn.net/ejRfKMMFUvDPsGTU8QoTud-1200-80.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Caixa",
+     "Rebrand",
+     "Pub"
+    ]
+   }
+  },
+  {
+   "titre": "Ikea cache ses prix pour montrer sa qualité",
+   "categorie": "UI/UX",
+   "texte": "Élue meilleure pub print de 2026 par le site Creative Bloq, la campagne d'Ikea, signée par l'agence Mother, montre une poêle en fonte ou un canapé en velours sur un fond de couleur vive, mais l'étiquette de prix est masquée. Le texte dit en substance « Si tu voyais le prix, tu n'y croirais pas… », suivi d'un détail comme « c'est du bois massif ».",
+   "lien": "https://www.creativebloq.com/news/the-best-print-advert-of-2026-saw-ikea-subvert-its-own-design-formula",
+   "image": "https://cdn.mos.cms.futurecdn.net/eqnRkW62Jybu6NPGpfWGbC-1920-80.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Ikea",
+     "Print",
+     "Prix caché"
+    ]
+   }
+  },
+  {
+   "titre": "Les réglages de Gmail font peau neuve sur Android",
+   "categorie": "UI/UX",
+   "texte": "Gmail pour Android range désormais ses réglages en six familles (compte, notifications, applis, boîte de réception, rédaction, général), chacune avec son icône, dans Material 3 Expressive, le style d'interface plus aéré de Google. Aucune option ne disparaît, c'est juste plus lisible. La refonte arrive aussi sur iPhone ; Docs, Drive et Sheets ne l'ont pas encore.",
+   "lien": "https://9to5google.com/2026/12/30/gmail-settings-redesign-android/",
+   "image": "https://9to5google.com/wp-content/uploads/sites/4/2026/12/Gmail-settings-redesign-1.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "6",
+    "legende": "familles de réglages"
+   },
+   "ou": "Gmail → menu → Paramètres"
+  },
+  {
+   "titre": "Monte tes vidéos en parlant à ton IA",
+   "categorie": "COMMU",
+   "texte": "ffmpeg-skill est un skill (un mode d'emploi que ton assistant IA sait suivre) qui monte tes vidéos avec FFmpeg, l'outil vidéo gratuit : tu demandes des sous-titres, un format vertical ou d'enlever les blancs, et c'est fait sur ton ordi, sans rien envoyer en ligne. La version 5.6 réunit 19 skills vidéo en un seul. 19 420 étoiles sur GitHub.",
+   "lien": "https://github.com/kajisho5/ffmpeg-skill",
+   "image": "https://raw.githubusercontent.com/kajisho5/ffmpeg-skill/HEAD/brand/example-1.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "19",
+    "legende": "skills vidéo en un seul"
+   },
+   "ou": "github.com/kajisho5/ffmpeg-skill · npx ffmpeg-skill setup"
+  },
+  {
+   "titre": "Filme ton visage, l'IA en fait une tête 3D",
+   "categorie": "COMMU",
+   "texte": "face-3d est un skill pour Claude Code, l'assistant de code d'Anthropic : tu filmes ton visage au téléphone, deux clips, environ deux minutes en tout, suffisent pour commencer, et il construit une tête 3D réaliste qui cligne des yeux, respire et suit ta souris. Tu obtiens une page web et, si tu veux, un fichier Blender avec tes expressions. 218 étoiles sur GitHub.",
+   "lien": "https://github.com/f/face-3d-skill",
+   "image": "https://raw.githubusercontent.com/f/face-3d-skill/HEAD/assets/readme/preview.webp",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Vidéo",
+     "3D",
+     "Blender"
+    ]
+   },
+   "ou": "github.com/f/face-3d-skill"
+  },
+  {
+   "titre": "Une vidéo de lancement de 7 secondes pour ton produit",
+   "categorie": "COMMU",
+   "texte": "Ce skill pour Claude Code fabrique un petit film de lancement : ton logo reste fixe au centre pendant que tout s'enchaîne autour en coupes sèches, chacune avec un petit « tic » sonore, jusqu'à ton nom. Il pose d'abord des questions sur ta marque et tes goûts, te propose deux ou trois versions, puis exporte en MP4 avec le son. 170 étoiles sur GitHub.",
+   "lien": "https://github.com/SiddDevZ/launch-video-skill",
+   "image": "https://raw.githubusercontent.com/SiddDevZ/launch-video-skill/HEAD/demo/sheet.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "7 s",
+    "legende": "de film de lancement"
+   },
+   "ou": "github.com/SiddDevZ/launch-video-skill · npx skills add SiddDevZ/launch-video-skill"
+  },
+  {
+   "titre": "Une phrase devient un film 3D dans Blender",
+   "categorie": "COMMU",
+   "texte": "Ce skill gratuit transforme une phrase, comme « un vieil homme va pêcher et attrape une voiture de sport », en film 3D fabriqué dans Blender, avec une musique originale et une narration avec ta propre voix, clonée en lisant 20 secondes de texte. Tu vois un aperçu animé avant le rendu final. Pensé pour Claude, il marche avec d'autres agents. 126 étoiles.",
+   "lien": "https://github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill",
+   "image": "https://raw.githubusercontent.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill/HEAD/assets/v2/teaser.webp",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Blender",
+     "3D",
+     "Voix"
+    ]
+   },
+   "ou": "github.com/Hash-7777/Opus-5.6_blender_motion_graphics_skill"
+  }
+ ]
+}
