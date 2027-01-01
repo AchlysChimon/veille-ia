@@ -1,0 +1,238 @@
+{
+ "date": "1er janvier 2027",
+ "accroche": "L'IA finit Super Mario en moins d'une minute et des robots plient 3 294 cartons",
+ "image_couverture": "https://en.kocpc.com.tw/wp-content/uploads/2026/12/20261228141134_0_bb6540.png",
+ "items": [
+  {
+   "titre": "Super Mario fini en moins d'une minute grâce à l'IA",
+   "categorie": "IA",
+   "texte": "Le programmeur Mikola Lysenko s'est fait aider par plusieurs IA, surtout Claude, pour fouiller Super Mario Bros., le jeu de 1985. Il a trouvé un bug : dans le niveau 1-2, une suite de gestes ultra-précis dérègle la mémoire du jeu et lance directement la fin, en 56,8 secondes. C'est une partie programmée image par image : aucun humain ne peut encore la jouer à la manette.",
+   "lien": "https://www.dexerto.com/gaming/ai-discovers-super-mario-bros-glitch-to-beat-41-year-old-nes-game-in-under-a-minute-3440205/",
+   "image": "https://en.kocpc.com.tw/wp-content/uploads/2026/12/20261228141134_0_bb6540.png",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "56,8 s",
+    "legende": "pour finir Super Mario"
+   }
+  },
+  {
+   "titre": "Entre dans un tableau et promène-toi dedans",
+   "categorie": "IA",
+   "texte": "ByteDance, la maison mère de TikTok, présente SeedWorld, une IA qui fabrique des mondes 3D animés, avec leur physique et leur son. Tu places les objets, la caméra et ce qui doit se passer : dans une démo, un garçon traverse un cadre et se balade dans des tableaux célèbres. C'est réservé pour l'instant à des entreprises invitées ; liste d'attente ouverte à tous.",
+   "lien": "https://the-decoder.com/bytedance-launches-seedworld-a-programmable-world-model-for-creating-interactive-4d-worlds/",
+   "image": "https://the-decoder.com/wp-content/uploads/2026/12/seedance_table_demo_screenshot-1200x675.png",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Physique",
+     "Caméra",
+     "Son"
+    ]
+   },
+   "ou": "Site officiel de SeedWorld (ByteDance Seed) → liste d'attente"
+  },
+  {
+   "titre": "Deux robots plient 3 294 cartons en 20 heures",
+   "categorie": "IA",
+   "texte": "Xiaomi, le géant chinois des smartphones, a testé sa nouvelle IA pour robots dans son usine de voitures électriques : deux robots ont plié 3 294 cartons en 20 heures, sans aucune aide. Cette IA a aussi réussi plus de 200 tâches jamais vues à l'entraînement, comme passer la serpillière ou coiffer quelqu'un. Xiaomi prévoit de la partager en accès libre.",
+   "lien": "https://interestingengineering.com/ai-robotics/xiaomi-robotics-2-general-purpose-robot-foundation-model",
+   "image": "https://cms.interestingengineering.com/wp-content/uploads/2026/12/xiaomi-robotics-2.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "3 294",
+    "legende": "cartons pliés en 20 h"
+   }
+  },
+  {
+   "titre": "Gemini va bientôt appuyer sur l'écran à ta place",
+   "categorie": "IA",
+   "texte": "Google prépare un mode où Gemini Live, la discussion à voix haute avec Gemini, pilote tes applis Android pendant que tu parles. Tu dis « commande mon café habituel » et il tape lui-même sur les bons boutons, sous tes yeux. Un bouton caché a été repéré dans l'appli Google, mais il ne fonctionne pas encore, et seules certaines applis seraient compatibles. Pas de date de sortie.",
+   "lien": "https://gagadget.com/en/740342-gemini-live-is-getting-a-mode-that-taps-through-android-apps-for-you/",
+   "image": "https://gagadget.com/media/cache/78/43/7843ab570abfb6415b7e0abd239dac15.webp",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Voix",
+     "Écran",
+     "Android"
+    ]
+   }
+  },
+  {
+   "titre": "Les titres de tes discussions Claude partaient chez un prestataire",
+   "categorie": "IA",
+   "texte": "Anthropic, l'entreprise derrière Claude, s'excuse pour deux incidents. Depuis juin 2024, les titres de tes discussions, projets et artéfacts étaient envoyés à Sift, un service anti-fraude, mais pas les conversations elles-mêmes. Et un test caché dans Claude Desktop a touché moins de 10 % des comptes. Son directeur technique promet d'auditer tous ses prestataires.",
+   "lien": "https://www.unite.ai/anthropic-cto-apologizes-for-claude-privacy-lapses-and-launches-audits/",
+   "image": false,
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "2",
+    "legende": "incidents de vie privée"
+   }
+  },
+  {
+   "titre": "Ta PlayStation peut servir à entraîner l'IA de Sony",
+   "categorie": "IA",
+   "texte": "Sony a prévenu ses joueurs juste après Noël : sa nouvelle politique de confidentialité lui permet d'utiliser leurs données personnelles pour entraîner ses IA. Le changement est pourtant en vigueur depuis fin septembre, et aucun réglage clair ne permet de dire non. Sony n'a pas précisé quelles données seraient utilisées.",
+   "lien": "https://www.theverge.com/games/1063188/sony-playstation-policy-update-ai-training",
+   "image": "https://platform.theverge.com/wp-content/uploads/sites/2/chorus/uploads/chorus_asset/file/22509875/acastro_210511_1777_psRestock_0006.jpg?quality=90&strip=all&w=1200",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Données",
+     "IA",
+     "Sans refus"
+    ]
+   }
+  },
+  {
+   "titre": "100 000 dollars pour le jeu vidéo le plus fun",
+   "categorie": "IA",
+   "texte": "Asmongold, l'un des plus gros streamers de Twitch, lance l'AI Game Jam : 28 jours pour créer un jeu entièrement nouveau, seul ou en équipe, avec 100 000 dollars à gagner. L'IA n'est pas obligatoire, mais il faut dire quels outils on a utilisés pour le code, les images ou le son. Ça démarre le 1er janvier ; les jeux sont à rendre avant le 28.",
+   "lien": "https://beebom.com/asmongold-100k-ai-game-jam-challenge/",
+   "image": false,
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "100 000 $",
+    "legende": "de prix à gagner"
+   },
+   "ou": "Annonce sur X (@Asmongold) · jeux à publier sur itch.io"
+  },
+  {
+   "titre": "Installer une appli hors Play Store se complique",
+   "categorie": "TECH",
+   "texte": "Dès ce mois de janvier, Google étend au monde entier la vérification des développeurs Android. Pour installer une appli normalement, même téléchargée sur un site, elle devra être enregistrée par un développeur dont l'identité a été vérifiée. Le déploiement se fera sur plusieurs mois ; pas encore de date précise pour la France.",
+   "lien": "https://www.techrepublic.com/article/news-android-developer-verification-january-2027/",
+   "image": "https://www.menow.fr/wp-content/uploads/2026/11/01-android-verification-apk.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Android",
+     "APK",
+     "Vérifié"
+    ]
+   }
+  },
+  {
+   "titre": "Il « menace » son iPhone pour libérer de la place",
+   "categorie": "TECH",
+   "texte": "La vidéo a fait plus de 272 000 vues sur X : un utilisateur ouvre l'appareil photo, choisit le format vidéo ProRes Log, très gourmand, et son iPhone se met à faire le ménage tout seul. La fonction existe vraiment chez Apple, mais le gain montré est minuscule : 110 Mo seulement.",
+   "lien": "https://www.frandroid.com/marques/apple/3382401_pour-liberer-de-lespace-il-menace-son-iphone-de-filmer-en-prores-cest-rigolo-mais-",
+   "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2026/09/18092026-dsc00540-1.jpg?resize=1600,900&key=689589ab",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "110 Mo",
+    "legende": "libérés"
+   }
+  },
+  {
+   "titre": "Un portfolio où l'on entre en traversant des murs",
+   "categorie": "UI/UX",
+   "texte": "Le nouveau portfolio de Tonami Komuro, conçu au Japon, se visite en passant à travers des murs. Plus on avance, plus la matière devient fragile : plâtre à l'accueil, vitre brisée sur la page À propos, puis papier tout au fond. Une façon de se dévoiler petit à petit, avec un simple scroll pour naviguer.",
+   "lien": "https://tympanus.net/codrops/2026/12/30/tonami-komuro-portfolio/",
+   "image": "https://tympanus.net/codrops/wp-content/uploads/2026/12/00-featured-home.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Plâtre",
+     "Verre",
+     "Papier"
+    ]
+   }
+  },
+  {
+   "titre": "Ta scène Blender devient un site web",
+   "categorie": "UI/UX",
+   "texte": "Blended Export est une appli pour Windows et Mac : tu déposes ton fichier Blender et elle en fait un site prêt à mettre en ligne, avec l'animation, la lumière et le son. Verre, fumée, particules et dessins Grease Pencil passent aussi. Sans IA, ton fichier reste intact. Limite : la scène n'est pas interactive, et les très grosses scènes ne passent pas.",
+   "lien": "https://tympanus.net/codrops/discover/blended-export/",
+   "image": "https://tympanus.net/codrops/wp-content/uploads/2026/12/blended-export-cover.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Blender",
+     "Web",
+     "Animation"
+    ]
+   },
+   "ou": "Codrops → Discover → Blended Export"
+  },
+  {
+   "titre": "Une marque dont les lettres s'étirent",
+   "categorie": "UI/UX",
+   "texte": "Le studio néerlandais Studio Dumbar a créé l'identité de Tempo, une plateforme de paiement. Son idée : des lettres qui s'étirent jusqu'à devenir très larges, comme de l'argent qui file d'un pays à l'autre. Le studio a aussi livré un logiciel maison, pour que l'équipe de Tempo crée elle-même de nouvelles compositions animées, avec un habillage sonore assorti.",
+   "lien": "https://abduzeedo.com/tempo-kinetic-brand-identity-studio-dumbar/",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_tempo-studiodumbar-com.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Typo",
+     "Motion",
+     "Étirer"
+    ]
+   }
+  },
+  {
+   "titre": "Instagram explique tes œuvres… de travers",
+   "categorie": "UI/UX",
+   "texte": "Dans le menu d'un post, Instagram affiche désormais un résumé écrit par l'IA de Meta, « À propos de ce post ». Des artistes râlent : l'IA invente le sens de leurs œuvres, prend une photo de fourmi pour un tatouage, et ajoute des liens vers d'autres sites, parfois des concurrents. Impossible de désactiver ces résumés ou d'en retirer les sources.",
+   "lien": "https://www.creativebloq.com/news/somehow-instagrams-found-yet-another-way-to-upset-artists",
+   "image": false,
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Résumé IA",
+     "Art",
+     "Erreurs"
+    ]
+   }
+  },
+  {
+   "titre": "Ton tableau de bord fait par l'IA devient beau",
+   "categorie": "COMMU",
+   "texte": "Le designer Yasir Noori a transformé les règles de sa maquette Figma en skill, des instructions toutes prêtes pour Claude. Tu lui montres un tableau de bord généré par IA (code, capture ou cadre Figma) et il corrige tout dans l'ordre : espacements, couleurs, icônes, typo, petits graphiques, sans toucher à tes données. 365 étoiles sur GitHub en une semaine.",
+   "lien": "https://github.com/yasirnoori/unslop-dashboard",
+   "image": "https://raw.githubusercontent.com/yasirnoori/unslop-dashboard/HEAD/images/fintrack-after.png",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Espace",
+     "Couleur",
+     "Typo"
+    ]
+   },
+   "ou": "github.com/yasirnoori/unslop-dashboard"
+  },
+  {
+   "titre": "Des films en pâte à modeler, écrits en une phrase",
+   "categorie": "COMMU",
+   "texte": "Claymation est un kit gratuit qui apprend à ton agent IA (Claude Code, Codex, Cursor) à faire de l'animation en pâte à modeler 3D, image par image, avec traces de doigts et lumière chaude. Une phrase suffit : « une fête de montgolfières au-dessus des collines » a pris 11 minutes. Une page web permet aussi de dessiner une créature qui prend vie, même sur téléphone.",
+   "lien": "https://tympanus.net/codrops/discover/claymation/",
+   "image": "https://tympanus.net/codrops/wp-content/uploads/2026/12/claymation-cover.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Pâte",
+     "Stop-motion",
+     "3D"
+    ]
+   },
+   "ou": "npx skills add fournarin/claymation"
+  },
+  {
+   "titre": "Claude t'aide à effacer tes infos des sites fouineurs",
+   "categorie": "COMMU",
+   "texte": "Ce skill pour Claude Desktop cherche les sites qui affichent tes infos personnelles (annuaires, courtiers en données), rédige une demande de suppression pour chacun, puis l'envoie via Chrome et ton e-mail après ton accord. Il est surtout pensé pour les sites américains et ne garantit pas le retrait. 367 étoiles sur GitHub en une semaine.",
+   "lien": "https://github.com/ghostayame/data-broker-opt-out-skill",
+   "image": false,
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Vie privée",
+     "Chrome",
+     "E-mail"
+    ]
+   },
+   "ou": "github.com/ghostayame/data-broker-opt-out-skill"
+  }
+ ]
+}
