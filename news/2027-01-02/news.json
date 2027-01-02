@@ -1,0 +1,228 @@
+{
+ "date": "2 janvier 2027",
+ "accroche": "Une vidéo de smartphone devient un décor 3D, et les robots de Tesla jouent au foot",
+ "image_couverture": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2027/01/image-14.png?resize=1600,900&key=f2cdcd1e",
+ "items": [
+  {
+   "titre": "Filme une rue, l'IA en fait un décor 3D",
+   "categorie": "IA",
+   "texte": "Nvidia présente SceneAnything : à partir d'une simple vidéo tournée au smartphone, des agents IA construisent dans Blender un décor 3D complet, où chaque immeuble ou objet peut être déplacé ou supprimé. Dans la démo, les toits de Prague deviennent une ville entière. Comptez environ 47 dollars de calcul par scène ; le code n'est pas encore publié.",
+   "lien": "https://www.frandroid.com/marques/nvidia/3382771_une-simple-video-tournee-au-smartphone-suffit-desormais-a-nvidia-pour-generer-un-decor-3d-modifiable",
+   "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2027/01/image-14.png?resize=1600,900&key=f2cdcd1e",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Vidéo",
+     "Blender",
+     "3D"
+    ]
+   }
+  },
+  {
+   "titre": "Les robots de Tesla jouent au foot (vraiment ?)",
+   "categorie": "IA",
+   "texte": "Pour le Nouvel An, Tesla a montré la 3e génération de son robot humanoïde Optimus : deux robots dribblent et se font un petit pont, d'autres portent un canapé ou rangent des courses. Tesla assure que tout est autonome, sans télécommande. Beaucoup d'internautes jurent pourtant voir des humains déguisés, et personne n'a encore pu vérifier.",
+   "lien": "https://www.trendingtopics.eu/tesla-optimus-3-robot-soccer-video/",
+   "image": "https://www.trendingtopics.eu/wp-content/uploads/2027/01/tesla-optimus-gen-3-soccer-scaled-social.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "4-1",
+    "legende": "score du match entre robots"
+   }
+  },
+  {
+   "titre": "L'appli ChatGPT envoyait ton code malgré tes réglages",
+   "categorie": "IA",
+   "texte": "L'application de bureau de ChatGPT et Codex, l'outil de code d'OpenAI, envoyait les modifications de tes fichiers à un serveur de statistiques, même avec le partage désactivé. Environ 1 Mo partait à chaque message, y compris des fichiers pouvant contenir des mots de passe. Seuls les projets de code (dossiers Git) sont concernés ; OpenAI a reconnu le bug.",
+   "lien": "https://the-decoder.com/openais-desktop-app-kept-sending-local-code-to-its-servers-despite-privacy-opt-outs/",
+   "image": false,
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "1 Mo",
+    "legende": "envoyé à chaque message"
+   }
+  },
+  {
+   "titre": "Elon Musk revient dans la course avec Grok 5",
+   "categorie": "IA",
+   "texte": "SpaceX, qui a absorbé xAI, a lancé le 31 décembre la bêta de Grok 5, son nouveau modèle d'IA pensé pour le code et l'ingénierie. Un organisme indépendant, Artificial Analysis, le classe 4e, juste derrière Claude et GPT, et il coûte bien moins cher. Mais presque personne ne peut l'utiliser : il est réservé aux abonnés Ultra et à des testeurs invités.",
+   "lien": "https://www.frandroid.com/culture-tech/intelligence-artificielle/3382639_grok-5-est-lance-elon-musk-revient-enfin-dans-la-course-a-lia",
+   "image": false,
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "4e",
+    "legende": "place du classement IA"
+   },
+   "ou": "Appli Grok → abonnement Ultra (bêta limitée)"
+  },
+  {
+   "titre": "Une IA négocie le prix de ta voiture",
+   "categorie": "IA",
+   "texte": "Aux États-Unis, des acheteurs confient à des agents IA la négociation de leur voiture neuve. L'un d'eux, baptisé « Marcus Kelley », a échangé des dizaines d'e-mails avec cinq concessions et obtenu environ 1 000 dollars de remise. Infatigable, il réclame le prix final par écrit et refuse les essais. Les vendeurs cherchent déjà comment les repérer.",
+   "lien": "https://www.frandroid.com/survoltes/voitures-electriques/3382739_son-travail-cest-dobtenir-le-meilleur-prix-les-concessionnaires-automobiles-desempares-face-aux-ia-qui-negocient-a-votre-place",
+   "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2027/01/image-10.png?resize=1600,900&key=8e0d83f9",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "1 000 $",
+    "legende": "de remise obtenue par l'IA"
+   }
+  },
+  {
+   "titre": "Claude peut te demander un selfie pour prouver ton âge",
+   "categorie": "IA",
+   "texte": "Depuis le 1er janvier, Anthropic, l'entreprise derrière Claude, peut vérifier l'âge de certains nouveaux inscrits en Californie, au Colorado et à New York, à cause de nouvelles lois. Le prestataire Persona analyse d'abord ton e-mail, puis peut demander un selfie, voire une pièce d'identité. Rien ne change pour la France pour l'instant.",
+   "lien": "https://support.claude.com/en/articles/15171100-age-assurance-on-claude",
+   "image": false,
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "E-mail",
+     "Selfie",
+     "Identité"
+    ]
+   }
+  },
+  {
+   "titre": "Les enregistrements de Plaud ont été piratés",
+   "categorie": "IA",
+   "texte": "Plaud vend des petits micros qui enregistrent tes réunions puis en font un résumé avec l'IA. La marque a confirmé le 31 décembre que des pirates ont accédé à une partie de ses serveurs et à des enregistrements, transcriptions et résumés de clients. Elle dit n'avoir aucune preuve d'utilisation des données, mais n'indique pas combien de personnes sont touchées.",
+   "lien": "https://www.frandroid.com/marques/plaud/3382667_plaud-pirate-des-intrus-ont-accede-a-des-enregistrements-et-des-transcriptions-de-clients",
+   "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2024/08/plaud-note-scaled.jpg?resize=1600,900&key=7384517d",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Audio",
+     "Résumés",
+     "Fuite"
+    ]
+   }
+  },
+  {
+   "titre": "Des logiciels Windows sur ton téléphone Android",
+   "categorie": "TECH",
+   "texte": "PocketNT est une appli gratuite et open source qui fait tourner de vrais logiciels Windows (Firefox, LibreOffice, VS Code) sur un smartphone Android, sans bidouiller le système. Une vidéo où un pliant affiche le bureau de Windows 11 circule sur X. C'est encore très bêta : 14 Go à prévoir, testé seulement sur deux Pixel, et sans les protections de sécurité de Windows.",
+   "lien": "https://www.frandroid.com/android/3382723_pocketnt-comment-installer-cette-appli-gratuite-qui-lance-des-logiciels-windows-11-directement-sur-un-smartphone-android",
+   "image": "https://img.frandroid.com/images.frandroid.com/wp-content/uploads/2027/01/image-9.png?resize=1600,900&key=5944ef03",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Android",
+     "Windows",
+     "Gratuit"
+    ]
+   },
+   "ou": "github.com/everettjf/PocketNT"
+  },
+  {
+   "titre": "Du texte qui réagit comme un aimant dans After Effects",
+   "categorie": "UI/UX",
+   "texte": "Motion Fields est une extension gratuite pour After Effects : tu poses une zone, et les lettres d'un titre s'en écartent, tournent ou changent de couleur, tout en restant du texte modifiable. Elle ajoute aussi des clones, des déformations, des particules et des formes qui tombent et s'empilent avec de la physique. Il faut After Effects 2024 ou plus récent.",
+   "lien": "https://tympanus.net/codrops/discover/motion-fields/",
+   "image": "https://tympanus.net/codrops/wp-content/uploads/2026/12/motion-fields-cover.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Texte",
+     "Physique",
+     "Clones"
+    ]
+   },
+   "ou": "github.com/LaraSpacesMX/motion-fields"
+  },
+  {
+   "titre": "Bose fait bouger son identité au rythme du son",
+   "categorie": "UI/UX",
+   "texte": "Pour ses 60 ans, Bose, la marque de casques et d'enceintes, a fait revoir son identité par le studio COLLINS. L'idée : « le son, c'est du pouvoir ». Les éléments de la marque deviennent animés, avec un style de mouvement reconnaissable sur tous les écrans, pour séduire un public plus jeune sans perdre les fidèles.",
+   "lien": "https://abduzeedo.com/bose-immersive-audio-brand-identity-collins",
+   "image": "https://cms.abduzeedo.com/sites/default/files/originals/hero_bose-collins.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Son",
+     "Motion",
+     "Marque"
+    ]
+   }
+  },
+  {
+   "titre": "La couverture de son roman copiée jusqu'au slogan",
+   "categorie": "UI/UX",
+   "texte": "Des fans de Stephanie Garber, autrice à succès de romans pour ados, ont repéré sur Amazon un livre autoédité dont la couverture copie presque à l'identique celle de A Curse of True Love, illustrée par Kailey Whitman, slogan compris. Pour Creative Bloq, 2026 a été l'année où le plagiat par l'IA est devenu un vrai problème pour les artistes.",
+   "lien": "https://www.creativebloq.com/news/2026-was-the-year-ai-plagiarism-became-a-real-problem-in-art-and-design",
+   "image": "https://cdn.mos.cms.futurecdn.net/r63J67npsv5ELaXHg49mAA-1000-80.jpg",
+   "visuel": {
+    "type": "mots",
+    "mots": [
+     "Couverture",
+     "Copie",
+     "IA"
+    ]
+   }
+  },
+  {
+   "titre": "Ton interface ne ressemble plus à du « fait par IA »",
+   "categorie": "UI/UX",
+   "texte": "unslop-ui est un skill, des instructions toutes prêtes pour les IA qui codent comme Claude Code. Il traque 50 tics qui trahissent une interface générée par IA : titres en dégradé, emojis en guise d'icônes, boutons concurrents, marges inégales… Il mesure tes écrans, corrige, et garde les choix faits exprès. Dans un test, il a réduit six tailles de texte à trois.",
+   "lien": "https://tympanus.net/codrops/discover/unslop-ui/",
+   "image": "https://tympanus.net/codrops/wp-content/uploads/2026/12/unslop-ui-cover.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "50",
+    "legende": "tics d'interface IA"
+   },
+   "ou": "npx skills add una/unslop-ui -g"
+  },
+  {
+   "titre": "Du pixel art avec de vraies lumières et de la pluie",
+   "categorie": "COMMU",
+   "texte": "Wet Pixels est un skill pour ton agent IA (Claude Code, Codex) qui crée du pixel art prêt pour un jeu vidéo. Les pixels réagissent ensuite à la lumière : lampes qui bougent, reflets dans les flaques, pluie, neige, heure de la journée, surtout dans le moteur de jeu gratuit Godot. Plus de 5 500 étoiles sur GitHub en moins de trois jours.",
+   "lien": "https://github.com/DeadInternetStudios/wet-pixels",
+   "image": "https://raw.githubusercontent.com/DeadInternetStudios/wet-pixels/HEAD/launch/last-train.png",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "5 500",
+    "legende": "étoiles en moins de 3 jours"
+   },
+   "ou": "github.com/DeadInternetStudios/wet-pixels → « Agent skill »"
+  },
+  {
+   "titre": "Ton jeu vidéo 2D, des persos aux décors",
+   "categorie": "COMMU",
+   "texte": "Agent Sprite Forge est le projet n° 1 des tendances GitHub cette semaine. Ces skills transforment une demande en art de jeu 2D dans le style voulu : personnages, animations, cartes et même un jeu jouable dans le navigateur. Ça marche avec Claude Code, Codex, Grok ou Antigravity, sans clé d'API : un seul abonnement IA suffit.",
+   "lien": "https://github.com/0x0funky/agent-sprite-forge",
+   "image": "https://raw.githubusercontent.com/0x0funky/agent-sprite-forge/media/src/bones/giant.webp",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "n° 1",
+    "legende": "des tendances GitHub"
+   },
+   "ou": "npx skills add 0x0funky/agent-sprite-forge -g"
+  },
+  {
+   "titre": "Crée un personnage 3D animé dans ton navigateur",
+   "categorie": "COMMU",
+   "texte": "Crayon Humans est un éditeur de personnages 3D gratuit et open source : tu choisis une personne, puis tu changes le corps, le visage, la peau, les cheveux et les vêtements, ou tu sculptes à la main. Plus de 2 000 animations, et un export vers Blender, Unity ou Unreal. Tout reste sur ton ordi, sans compte. Lancé le 1er janvier, il dépasse déjà 280 étoiles.",
+   "lien": "https://github.com/hyp3rclaw/crayon-humans",
+   "image": "https://raw.githubusercontent.com/hyp3rclaw/crayon-humans/HEAD/docs/images/crew.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "2 000",
+    "legende": "animations prêtes"
+   },
+   "ou": "github.com/hyp3rclaw/crayon-humans"
+  },
+  {
+   "titre": "Claude arrête de dessiner des phares",
+   "categorie": "COMMU",
+   "texte": "Demande à Claude de dessiner ce qu'il veut, et tu auras souvent un phare, un escargot ou une pieuvre : un test sur 1 000 dessins l'a prouvé. Le skill Undoodle l'oblige à puiser ses idées dans ta demande et à écarter ses premières trouvailles. Résultat : pour une planche de 12 stickers « au choix », il a dessiné une station de lavage auto.",
+   "lien": "https://tympanus.net/codrops/discover/undoodle/",
+   "image": "https://tympanus.net/codrops/wp-content/uploads/2027/01/undoodle-cover.jpg",
+   "visuel": {
+    "type": "chiffre",
+    "valeur": "1 000",
+    "legende": "dessins analysés"
+   },
+   "ou": "github.com/kevintngo/undoodle"
+  }
+ ]
+}
